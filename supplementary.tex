@@ -1,0 +1,392 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{graphicx,booktabs,multirow,amsmath,amssymb,xcolor}
+\usepackage[labelfont=bf,labelsep=period]{caption}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\thetable}{S\arabic{table}}\renewcommand{\thefigure}{S\arabic{figure}}\renewcommand{\thesection}{S\arabic{section}}
+\newcommand{\best}[1]{\textbf{#1}}\newcommand{\botrule}{\bottomrule}
+\setlength{\parskip}{3pt}
+\title{Supplementary Information\\[2mm]\large An Adaptive and Trustworthy Explainable AI Framework Integrating Large Language Models, Causal Reasoning, and Hybrid Machine Learning for Intelligent Decision Support}
+\date{}
+\begin{document}
+\maketitle
+\noindent Section, table and equation numbers without the prefix S refer to the main text. All numbers below were computed from the result files supplied with the code.
+
+\section{Study 1: further results}
+Table~\ref{tab:conf} gives the confusion counts recovered from the reported metrics. Table~\ref{tab:regret} gives the Study~1 shortfall discussed in Sect.~5.2. Table~\ref{tab:leak} compares runs with and without call duration on the same split. Table~\ref{tab:local} lists the local evidence of the random forest for the first test instance of each dataset; all 18 feature--value pairs in the three template texts matched these records, the probabilities were correct after rounding and the caveat was always present. Table~\ref{tab:time} gives training and prediction time. Figures~\ref{fig:pr}--\ref{fig:robust} show the curves, two further SHAP summaries and the ROC-AUC intervals.
+
+On Bank Marketing the age groups 18--35, 36--52 and 53--69 were treated similarly, with TPRs between 30.8\% and 39.0\%. Clients aged 70 and over were selected far more often (55.5\%), with a TPR of 69.1\% and a false positive rate of 43.8\%; they also subscribed more often (46.2\%), but the group has only 119 members. No group analysis was run for German Credit in Study~1.
+
+The Bank Marketing weights of the Study~1 ensemble (Sect.~4.2) were not stored in the first run. They were recovered by rerunning the original code in Google Colab with scikit-learn 1.6.1, NumPy 2.2.6 and pandas 2.2.3, which reproduced every published Bank Marketing metric of all six models to within 0.00001.
+
+\begin{table}[!ht]
+\caption{Confusion counts on the test sets (TN, true negative; FP, false positive; FN, false negative; TP, true positive)}\label{tab:conf}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrrrrrrrr}
+\toprule
+& \multicolumn{4}{c}{Adult} & \multicolumn{4}{c}{German Credit} & \multicolumn{4}{c}{Bank Marketing}\\
+\cmidrule{2-5}\cmidrule{6-9}\cmidrule{10-13}
+Model & TN & FP & FN & TP & TN & FP & FN & TP & TN & FP & FN & TP\\
+\midrule
+LR & 5992 & 1439 & 406 & 1932 & 101 & 39 & 14 & 46 & 6279 & 1706 & 426 & 632\\
+SVM & 6754 & 677 & 739 & 1599 & 123 & 17 & 27 & 33 & 7869 & 116 & 853 & 205\\
+RF & 6349 & 1082 & 490 & 1848 & 119 & 21 & 30 & 30 & 7660 & 325 & 659 & 399\\
+ET & 5958 & 1473 & 418 & 1920 & 114 & 26 & 26 & 34 & 7217 & 768 & 555 & 503\\
+XGB & 7063 & 368 & 817 & 1521 & 122 & 18 & 34 & 26 & 7859 & 126 & 790 & 268\\
+ATXAI & 6511 & 920 & 538 & 1800 & 116 & 24 & 27 & 33 & 7677 & 308 & 661 & 397\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Shortfall from the best model on each dataset (Eq.~(7) of the main text): mean and maximum over the three datasets. Lower is better; bold marks the smallest value}\label{tab:regret}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccccc}
+\toprule
+& \multicolumn{2}{c}{ROC-AUC} & \multicolumn{2}{c}{PR-AUC} & \multicolumn{2}{c}{F1} & \multicolumn{2}{c}{Brier}\\
+\cmidrule{2-3}\cmidrule{4-5}\cmidrule{6-7}\cmidrule{8-9}
+Model & Mean & Max & Mean & Max & Mean & Max & Mean & Max\\
+\midrule
+LR & 0.022 & 0.039 & 0.046 & 0.070 & 0.040 & 0.078 & 0.056 & 0.106\\
+SVM & 0.014 & 0.022 & 0.050 & 0.072 & 0.071 & 0.153 & \best{0.006} & 0.016\\
+RF & 0.015 & 0.025 & 0.026 & 0.039 & 0.038 & 0.094 & 0.014 & 0.020\\
+ET & 0.023 & 0.036 & 0.041 & 0.080 & 0.045 & \best{0.068} & 0.029 & 0.048\\
+XGB & 0.010 & 0.029 & 0.016 & 0.048 & 0.072 & 0.134 & 0.007 & 0.021\\
+ATXAI & \best{0.006} & \best{0.010} & \best{0.009} & \best{0.024} & \best{0.026} & 0.070 & 0.010 & \best{0.015}\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Bank Marketing with and without call duration (same split and models)}\label{tab:leak}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccc}
+\toprule
+& \multicolumn{3}{c}{With duration} & \multicolumn{3}{c}{Without duration}\\
+\cmidrule{2-4}\cmidrule{5-7}
+Model & ROC-AUC & PR-AUC & F1 & ROC-AUC & PR-AUC & F1\\
+\midrule
+LR & 0.903 & 0.537 & 0.546 & 0.758 & 0.419 & 0.372\\
+SVM & 0.920 & 0.611 & 0.495 & 0.780 & 0.438 & 0.297\\
+RF & 0.925 & 0.627 & 0.598 & 0.789 & 0.461 & 0.448\\
+ET & 0.902 & 0.579 & 0.553 & 0.761 & 0.426 & 0.432\\
+XGB & 0.930 & 0.631 & 0.539 & 0.796 & 0.469 & 0.369\\
+ATXAI & 0.925 & 0.637 & 0.601 & 0.789 & 0.469 & 0.450\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Local evidence $\Delta_j(x)$ of the random forest for the first test instance of each dataset, in order of magnitude. $\hat p$ is the probability given by the random forest}\label{tab:local}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lr@{\hspace{5mm}}lr@{\hspace{5mm}}lr}
+\toprule
+\multicolumn{2}{@{}l}{Adult ($\hat p=0.001$)} & \multicolumn{2}{l}{German Credit ($\hat p=0.175$)} & \multicolumn{2}{l}{Bank Marketing ($\hat p=0.379$)}\\
+\midrule
+Marital status & $-0.0666$ & Checking account & $+0.1081$ & Age & $+0.1565$\\
+Relationship & $-0.0420$ & Credit history & $-0.0500$ & Job & $+0.1187$\\
+Age & $-0.0029$ & Employment & $-0.0341$ & Campaign contacts & $-0.0637$\\
+Occupation & $-0.0008$ & Loan duration & $-0.0251$ & Housing loan & $+0.0536$\\
+Education (years) & $-0.0007$ & Property & $-0.0198$ & Education & $-0.0496$\\
+Hours per week & $+0.0001$ & Instalment rate & $-0.0145$ & Day of month & $-0.0482$\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Training time (s) and test prediction time (ms per row). The last row is the sum over base learners; the cost of weighting and averaging was not measured}\label{tab:time}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule
+& \multicolumn{2}{c}{Adult} & \multicolumn{2}{c}{German Credit} & \multicolumn{2}{c}{Bank Marketing}\\
+\cmidrule{2-3}\cmidrule{4-5}\cmidrule{6-7}
+Model & Train & Predict & Train & Predict & Train & Predict\\
+\midrule
+LR & 3.66 & 0.005 & 0.04 & 0.048 & 0.53 & 0.006\\
+SVM & 277.41 & 0.863 & 0.17 & 0.080 & 307.05 & 1.764\\
+RF & 35.56 & 0.045 & 0.82 & 0.565 & 10.05 & 0.050\\
+ET & 42.91 & 0.047 & 0.73 & 0.575 & 8.40 & 0.084\\
+XGB & 3.58 & 0.011 & 0.16 & 0.047 & 1.19 & 0.009\\
+\midrule
+Sum & 363.12 & 0.970 & 1.93 & 1.315 & 327.22 & 1.912\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.49\textwidth]{figures/pr_Adult.png}\hfill
+\includegraphics[width=0.49\textwidth]{figures/pr_BankMarketing.png}\\[2mm]
+\includegraphics[width=0.49\textwidth]{figures/pr_GermanCredit.png}
+\caption{Precision--recall curves on the test sets}\label{fig:pr}
+\end{figure}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.49\textwidth]{figures/roc_Adult.png}\hfill
+\includegraphics[width=0.49\textwidth]{figures/calibration_Adult.png}\\[2mm]
+\includegraphics[width=0.49\textwidth]{figures/roc_BankMarketing.png}\hfill
+\includegraphics[width=0.49\textwidth]{figures/calibration_BankMarketing.png}\\[2mm]
+\includegraphics[width=0.49\textwidth]{figures/roc_GermanCredit.png}\hfill
+\includegraphics[width=0.49\textwidth]{figures/calibration_GermanCredit.png}
+\caption{ROC curves (left) and reliability curves (right) on the test sets of Adult, Bank Marketing and German Credit (top to bottom). The German Credit reliability curves are irregular because the test set has 200 rows}\label{fig:curves}
+\end{figure}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.70\textwidth]{figures/shap_summary_GermanCredit.png}
+\caption{SHAP summary for German Credit, read as Fig.~2 of the main text. Attribute1 is checking account status (A11: below 0 DM; A14: no account), Attribute2 is loan duration and Attribute6 is savings}\label{fig:shapg}
+\end{figure}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.70\textwidth]{figures/shap_bank_with_duration.png}
+\caption{SHAP summary for Bank Marketing in the run \emph{with} call duration, read as Fig.~2 of the main text. The leaking feature is ranked first. It is not used in the main results}\label{fig:shapb}
+\end{figure}
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\textwidth]{figures/robustness.png}
+\caption{Performance across datasets. \textbf{a} ROC-AUC with approximate 95\% intervals; the German Credit axis has a wider range. \textbf{b} PR-AUC shortfall from the best model on each dataset, mean and worst case over the three datasets}\label{fig:robust}
+\end{figure}
+\clearpage
+
+\section{Study 2: details and further results}
+\textbf{Preprocessing.} Numerical features were standardised and categorical features one-hot encoded, with levels seen fewer than ten times grouped together. Missing categories in Adult were kept as a separate level. All transformations were fitted on training rows.
+
+\textbf{Learners.} Logistic regression used an L2 penalty with $C=1$ and balanced class weights. The SVM used an RBF kernel with $C=1$ and scaled $\gamma$, trained on 75\% of at most 6{,}000 training rows, with Platt scaling on the other 25\%. Random forest and Extra Trees used 300 trees, at least three samples per leaf and balanced class weights. XGBoost used 300 trees of depth 5, learning rate 0.05, row sampling 0.9, column sampling 0.8 and no class weights. No hyperparameter was tuned.
+
+\textbf{Adjustment sets.} Bank-Additional: age, job, marital status, education, default, housing and personal loans, month, weekday, previous contacts and outcome, and five economic indicators. Call duration and the number of contacts in the current campaign were left out, as they may follow from the channel. German Credit: all features except loan duration, the instalment rate and length of residence. Adult (age 25 and over): age, race, sex and native country.
+
+\textbf{Reproducibility.} All Study~2 scripts were rerun from an empty folder with the same seeds and library versions, and reproduced every stored result to within $2\times10^{-6}$. The supplied tests check the metrics, the corrected $t$-test, the E-value, the doubly robust estimator on simulated data with a known effect, and the checker.
+
+
+\textbf{Added datasets.} Credit Default, Diabetes and Student Dropout, and the Bank Marketing release used in Study~1 (Bank-Full), were downloaded with the \texttt{ucimlrepo} package in Google Colab, together with the repository's variable descriptions, and run with scikit-learn 1.9.1, NumPy 2.5.3, pandas 3.0.5 and XGBoost 3.4.1, the versions of the original Study~2. Call duration was removed from Bank-Full. Coded categorical variables (sex, education and marriage in Credit Default; marital status, application mode, course, qualifications, nationality and parents' occupations in Student Dropout) were treated as categories. For Diabetes a stratified random sample of 40{,}000 of the 253{,}680 rows was drawn with seed 0 to limit cost. The group attribute was sex: in Credit Default 1 = male and 2 = female, in Diabetes 0 = female and 1 = male, and in Student Dropout 1 = male and 0 = female, as given in the repository's variable descriptions. The positive class of Student Dropout is dropout against enrolled or graduate. These four settings were run once in Colab with the same seeds; before the run, the extended code was checked to reproduce the stored Adult results to within $10^{-9}$.
+
+Table~\ref{tab:s2cal} gives log loss and ECE, Table~\ref{tab:weights} the mean weights and Table~\ref{tab:chosen} the learner chosen on validation data. Table~\ref{tab:recal} gives the effect of recalibration, Table~\ref{tab:sens} the sensitivity to $T$, Table~\ref{tab:rob} the robustness tests and Table~\ref{tab:groups} the group rates under each threshold policy.
+
+\begin{table}[!ht]
+\caption{Study 2: mean log loss and expected calibration error (ECE) without recalibration, all eight settings. Bold marks the best mean in each column, with ties at three decimals. Abbreviations as in Table~4}\label{tab:s2cal}
+\footnotesize\setlength{\tabcolsep}{2.4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccccc}
+\toprule
+Method & Adult & Ger. & B-Add. & B-NoD. & B-Full & Cred. & Diab. & Stud.\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Log loss}}\\
+LR & 0.394 & 0.568 & 0.357 & 0.517 & 0.557 & 0.604 & 0.526 & 0.346\\
+SVM & 0.344 & 0.517 & 0.231 & 0.307 & 0.321 & 0.460 & 0.369 & 0.332\\
+RF & 0.353 & 0.518 & 0.217 & 0.347 & 0.353 & 0.450 & 0.373 & 0.349\\
+ET & 0.401 & 0.530 & 0.298 & 0.394 & 0.440 & 0.512 & 0.431 & 0.363\\
+XGB & \best{0.278} & 0.544 & 0.171 & 0.271 & \best{0.283} & 0.431 & 0.315 & 0.320\\
+Uniform average & 0.327 & \best{0.498} & 0.218 & 0.327 & 0.349 & 0.460 & 0.361 & 0.321\\
+Uniform, no SVM & 0.336 & 0.502 & 0.230 & 0.352 & 0.376 & 0.473 & 0.382 & 0.325\\
+Weighted, AUC & 0.326 & \best{0.498} & 0.217 & 0.328 & 0.349 & 0.460 & 0.362 & 0.321\\
+Weighted, AUC-power & 0.319 & 0.499 & 0.213 & 0.338 & 0.335 & 0.451 & 0.376 & 0.320\\
+Weighted, log loss & 0.293 & \best{0.498} & 0.183 & 0.276 & 0.288 & 0.434 & 0.322 & 0.316\\
+Best on validation & \best{0.278} & 0.526 & 0.171 & 0.271 & \best{0.283} & 0.451 & 0.315 & 0.337\\
+Stacking & \best{0.278} & 0.502 & \best{0.170} & \best{0.270} & \best{0.283} & \best{0.428} & \best{0.313} & \best{0.309}\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{ECE}}\\
+LR & 0.128 & 0.141 & 0.148 & 0.276 & 0.298 & 0.235 & 0.247 & 0.074\\
+SVM & 0.039 & 0.073 & 0.041 & 0.033 & 0.038 & 0.021 & 0.019 & 0.031\\
+RF & 0.104 & 0.101 & 0.075 & 0.130 & 0.129 & 0.074 & 0.117 & 0.070\\
+ET & 0.130 & 0.107 & 0.131 & 0.166 & 0.206 & 0.167 & 0.178 & 0.086\\
+XGB & \best{0.009} & 0.101 & 0.009 & \best{0.008} & 0.010 & 0.015 & 0.011 & 0.033\\
+Uniform average & 0.075 & 0.079 & 0.070 & 0.114 & 0.126 & 0.095 & 0.108 & 0.051\\
+Uniform, no SVM & 0.093 & 0.087 & 0.088 & 0.143 & 0.158 & 0.119 & 0.135 & 0.059\\
+Weighted, AUC & 0.074 & 0.079 & 0.070 & 0.116 & 0.127 & 0.094 & 0.111 & 0.051\\
+Weighted, AUC-power & 0.070 & 0.079 & 0.068 & 0.128 & 0.111 & 0.083 & 0.129 & 0.050\\
+Weighted, log loss & 0.033 & 0.075 & 0.025 & 0.029 & 0.034 & 0.039 & 0.033 & 0.042\\
+Best on validation & \best{0.009} & 0.096 & 0.009 & \best{0.008} & 0.010 & 0.057 & 0.011 & 0.053\\
+Stacking & \best{0.009} & \best{0.069} & \best{0.008} & \best{0.008} & \best{0.009} & \best{0.012} & \best{0.009} & \best{0.027}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Study 2: mean weights of the three rules over splits}\label{tab:weights}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llccccc}
+\toprule
+Setting & Rule & LR & SVM & RF & ET & XGB\\
+\midrule
+Adult & AUC & 0.199 & 0.197 & 0.202 & 0.197 & 0.204\\
+ & AUC-power & 0.186 & 0.153 & 0.223 & 0.155 & 0.282\\
+ & Log loss & 0.061 & 0.159 & 0.134 & 0.050 & 0.596\\
+\midrule
+German Credit & AUC & 0.199 & 0.198 & 0.202 & 0.199 & 0.200\\
+ & AUC-power & 0.186 & 0.176 & 0.249 & 0.181 & 0.208\\
+ & Log loss & 0.085 & 0.289 & 0.248 & 0.198 & 0.181\\
+\midrule
+Bank-Additional & AUC & 0.201 & 0.196 & 0.203 & 0.197 & 0.204\\
+ & AUC-power & 0.212 & 0.134 & 0.243 & 0.147 & 0.264\\
+ & Log loss & 0.013 & 0.168 & 0.218 & 0.043 & 0.559\\
+\midrule
+Bank-NoDuration & AUC & 0.204 & 0.185 & 0.204 & 0.202 & 0.206\\
+ & AUC-power & 0.239 & 0.024 & 0.242 & 0.188 & 0.307\\
+ & Log loss & 0.004 & 0.281 & 0.117 & 0.045 & 0.553\\
+\midrule
+Bank-Full & AUC & 0.198 & 0.187 & 0.206 & 0.201 & 0.208\\
+ & AUC-power & 0.129 & 0.029 & 0.292 & 0.172 & 0.377\\
+ & Log loss & 0.002 & 0.255 & 0.141 & 0.024 & 0.578\\
+\midrule
+Credit Default & AUC & 0.192 & 0.191 & 0.206 & 0.205 & 0.206\\
+ & AUC-power & 0.060 & 0.051 & 0.291 & 0.289 & 0.308\\
+ & Log loss & 0.013 & 0.242 & 0.269 & 0.079 & 0.398\\
+\midrule
+Diabetes & AUC & 0.206 & 0.178 & 0.205 & 0.204 & 0.207\\
+ & AUC-power & 0.260 & 0.010 & 0.234 & 0.211 & 0.285\\
+ & Log loss & 0.008 & 0.183 & 0.182 & 0.056 & 0.572\\
+\midrule
+Student Dropout & AUC & 0.201 & 0.199 & 0.200 & 0.200 & 0.201\\
+ & AUC-power & 0.210 & 0.190 & 0.197 & 0.192 & 0.211\\
+ & Log loss & 0.186 & 0.235 & 0.165 & 0.129 & 0.285\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Study 2: number of splits in which each learner had the best validation ROC-AUC}\label{tab:chosen}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccc}
+\toprule
+Setting & LR & SVM & RF & ET & XGB & Splits\\
+\midrule
+Adult & 0 & 0 & 0 & 0 & 10 & 10\\
+German Credit & 6 & 14 & 15 & 6 & 9 & 50\\
+Bank-Additional & 0 & 0 & 0 & 0 & 10 & 10\\
+Bank-NoDuration & 0 & 0 & 0 & 0 & 10 & 10\\
+Bank-Full & 0 & 0 & 0 & 0 & 10 & 10\\
+Credit Default & 0 & 0 & 2 & 2 & 6 & 10\\
+Diabetes & 0 & 0 & 0 & 0 & 10 & 10\\
+Student Dropout & 6 & 1 & 2 & 1 & 10 & 20\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Study 2: Platt recalibration of the log-loss ensemble on validation data. Mean ECE before and after, mean change in log loss and $p$-value of the corrected resampled $t$-test}\label{tab:recal}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccc}
+\toprule
+Setting & ECE before & ECE after & Change in log loss & $p$\\
+\midrule
+Adult & 0.033 & 0.010 & $-0.0075$ & $<0.001$\\
+German Credit & 0.075 & 0.065 & $-0.0045$ & 0.555\\
+Bank-Additional & 0.025 & 0.014 & $-0.0085$ & $<0.001$\\
+Bank-NoDuration & 0.029 & 0.011 & $-0.0043$ & $<0.001$\\
+Bank-Full & 0.034 & 0.015 & $-0.0047$ & $<0.001$\\
+Credit Default & 0.039 & 0.016 & $-0.0049$ & $<0.001$\\
+Diabetes & 0.033 & 0.012 & $-0.0064$ & $<0.001$\\
+Student Dropout & 0.042 & 0.025 & $-0.0066$ & 0.021\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Sensitivity of log-loss weighting to $T$: worst-case shortfall over Adult, German Credit and Bank-NoDuration, and mean largest weight}\label{tab:sens}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccc}
+\toprule
+$T$ & 0.01 & 0.02 & 0.05 & 0.10 & 0.20 & 0.50\\
+\midrule
+ROC-AUC shortfall & 0.013 & 0.006 & 0.004 & 0.007 & 0.009 & 0.010\\
+PR-AUC shortfall & 0.016 & 0.008 & 0.007 & 0.016 & 0.023 & 0.027\\
+Largest weight, Adult & 0.998 & 0.937 & 0.596 & 0.385 & 0.285 & 0.232\\
+Largest weight, German Credit & 0.717 & 0.531 & 0.344 & 0.272 & 0.235 & 0.214\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Robustness: loss in ROC-AUC (left) and percentage of decisions changed (right) for each dataset, mean of five repetitions on up to 3{,}000 test rows. Negative values are small gains within random variation. GC, German Credit; BN, Bank-NoDuration}\label{tab:rob}
+\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccccccccc}
+\toprule
+& \multicolumn{6}{c}{30\% of values missing} & \multicolumn{6}{c}{Noise, 20\% of SD}\\
+\cmidrule{2-7}\cmidrule{8-13}
+Model & \multicolumn{2}{c}{Adult} & \multicolumn{2}{c}{GC} & \multicolumn{2}{c}{BN} & \multicolumn{2}{c}{Adult} & \multicolumn{2}{c}{GC} & \multicolumn{2}{c}{BN}\\
+\midrule
+LR & $0.042$ & 12.1 & $0.047$ & 17.4 & $0.138$ & 12.6 & $0.009$ & 5.3 & $0.001$ & 1.5 & $0.017$ & 5.9\\
+SVM & $0.041$ & 9.3 & $0.039$ & 14.3 & $0.050$ & 0.0 & $0.011$ & 5.5 & $0.002$ & 2.2 & $0.018$ & 0.0\\
+RF & $0.030$ & 9.0 & $0.057$ & 15.1 & $0.019$ & 6.3 & $0.008$ & 3.6 & $-0.009$ & 1.8 & $0.008$ & 3.4\\
+ET & $0.031$ & 8.9 & $0.089$ & 16.9 & $0.017$ & 8.3 & $0.002$ & 1.5 & $-0.001$ & 0.8 & $-0.006$ & 3.0\\
+XGB & $0.042$ & 7.8 & $0.050$ & 15.4 & $0.039$ & 3.0 & $0.028$ & 14.8 & $0.003$ & 8.3 & $0.052$ & 3.4\\
+ATXAI & $0.032$ & 8.6 & $0.056$ & 15.9 & $0.037$ & 6.2 & $0.010$ & 6.4 & $-0.003$ & 3.3 & $0.010$ & 2.5\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[!ht]
+\caption{Study 2: mean accuracy and group rates under the three threshold policies. F, women; M, men; Sel., selection rate}\label{tab:groups}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llccccccc}
+\toprule
+Dataset & Policy & Accuracy & Sel. F & Sel. M & TPR F & TPR M & FPR F & FPR M\\
+\midrule
+Adult & Single (0.5) & 0.854 & 0.102 & 0.344 & 0.651 & 0.765 & 0.036 & 0.160\\
+ & Equal opportunity & 0.853 & 0.135 & 0.329 & 0.742 & 0.747 & 0.062 & 0.146\\
+ & Equal selection rate & 0.828 & 0.263 & 0.262 & 0.897 & 0.653 & 0.187 & 0.091\\
+\midrule
+Credit Default & Single (0.5) & 0.817 & 0.133 & 0.172 & 0.410 & 0.438 & 0.061 & 0.086\\
+ & Equal opportunity & 0.816 & 0.141 & 0.157 & 0.424 & 0.411 & 0.067 & 0.076\\
+ & Equal selection rate & 0.816 & 0.150 & 0.145 & 0.442 & 0.388 & 0.074 & 0.067\\
+\midrule
+Diabetes & Single (0.5) & 0.851 & 0.113 & 0.135 & 0.418 & 0.390 & 0.069 & 0.088\\
+ & Equal opportunity & 0.850 & 0.109 & 0.141 & 0.405 & 0.403 & 0.066 & 0.093\\
+ & Equal selection rate & 0.851 & 0.122 & 0.123 & 0.440 & 0.366 & 0.076 & 0.078\\
+\midrule
+Student Dropout & Single (0.5) & 0.878 & 0.215 & 0.430 & 0.728 & 0.800 & 0.042 & 0.135\\
+ & Equal opportunity & 0.875 & 0.240 & 0.377 & 0.769 & 0.739 & 0.061 & 0.088\\
+ & Equal selection rate & 0.848 & 0.286 & 0.281 & 0.823 & 0.584 & 0.104 & 0.039\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Explanation agreement.} On 200 test rows per dataset, the random forest and the ensemble named the same most important feature for 78\% of rows on Adult, 75\% on German Credit and 44\% on Bank-NoDuration. For the ensemble's three most important features, the random forest gave the same direction in 94--98\% of cases.
+\clearpage
+
+\section{Study 3: settings, results by run and coding}
+\textbf{Claude and SmolLM2.} Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5 received the instructions and 30 records per request, with low reasoning effort. SmolLM2-135M-Instruct was run once with one record per request and greedy decoding.
+
+\textbf{Gemini.} Gemini 3.8 Flash (model name \texttt{google/gemini-3.8-flash}) was called through \texttt{google.colab.ai.generate\_text} in Google Colab, one record per request, with the provider's default settings. The first run covered all 90 records. The second run stopped after records R01--R25 (15 contract and 10 free records) when the free quota was exhausted; no third run was made.
+
+\textbf{Open models.} Qwen2.5-7B-Instruct, Mistral-7B-Instruct-v0.3 and Phi-4-mini-instruct were downloaded from Hugging Face and run in Google Colab on an NVIDIA T4 GPU with transformers 5.24.1 and PyTorch 2.14.1, in 4-bit NF4 quantisation with float16 computation. Each request held the instructions and one record, formatted with the model's chat template. Run 1 used greedy decoding; runs 2 and 3 used sampling at temperature 0.7 and top-$p$ 0.95, with seeds 1002 and 1003. The limit was 550 new tokens for contract texts and 300 for free texts. Texts that reached the limit were cut off: 46 of 90 free texts of Mistral and one contract text of Phi. The model revisions were not recorded. IBM Granite 3.3 8B was prepared as a reserve and was not needed.
+
+\textbf{Scoring.} The checker applies C1--C4 to the fixed item format (Sect.~3.4). The looser content check counts a contract text as numerically correct when it contains the probability as given, all six $\Delta_j$ values, no other four-decimal figures, and no item written with the opposite sign. It also counts the feature names that appear exactly as in the record. A free-text effect size is on the wrong scale when a value equal to $|\Delta_j|$ is written as a percentage or as points (for example ``0.1477\%'' for 14.77 percentage points).
+
+\textbf{Reading.} Balance claims were selected with the keywords \emph{outweigh, overall, together, combined, collectively, net, offset, counterbalance, balance, overshadow, tilt, lean, not enough, outpace, in the end, ultimately, on balance, cancel, compensate, override, win out, prevail}, giving 233 sentences. A sentence was coded as a claim when it stated which side of the listed evidence prevails, or that the sides balance; sentences about the level of the prediction alone were not coded. This gave 88 claims (Gemini 24, Mistral 13, Phi 25, Qwen 26). A claim was false when the side it named had the smaller sum of $|\Delta_j|$, or, for a claim of balance, when the larger sum exceeded the smaller by more than 25\%. For the largest item in the first run, each of the 120 free texts of the four new narrators was coded as stating the recorded direction, the reversed direction, or none; no direction was stated in 2 Mistral, 5 Phi and 3 Qwen texts. The Claude texts had been coded earlier for every stated direction and for item comparisons, and all their directions were correct.
+
+\begin{table}[!ht]
+\caption{Study 3 by run. Contract: texts, texts passing the checker, and texts with the probability and all six effects correct. Free: texts, texts of 60--110 words, texts with an effect on the wrong scale, and false claims about what outweighs what (coded by reading)}\label{tab:runs}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccccc}
+\toprule
+& & \multicolumn{3}{c}{Contract} & \multicolumn{4}{c}{Free}\\
+\cmidrule{3-5}\cmidrule{6-9}
+Narrator & Run & Texts & Passed & Numbers & Texts & Length & Scale & False\\
+\midrule
+Haiku & 1 & 60 & 54 & 60 & 30 & 9 & 0 & 0\\
+Haiku & 2 & 60 & 60 & 60 & 30 & 15 & 0 & 0\\
+Haiku & 3 & 60 & 58 & 60 & 30 & 29 & 0 & 2\\
+Sonnet & 1 & 60 & 60 & 60 & 28 & 28 & 0 & 7\\
+Sonnet & 2 & 60 & 60 & 60 & 30 & 30 & 0 & 2\\
+Sonnet & 3 & 60 & 60 & 60 & 30 & 30 & 0 & 3\\
+Opus & 1 & 60 & 60 & 60 & 30 & 25 & 0 & 0\\
+Gemini & 1 & 60 & 60 & 60 & 30 & 30 & 0 & 5\\
+Gemini & 2 & 15 & 15 & 15 & 10 & 10 & 0 & 1\\
+Qwen & 1 & 60 & 0 & 55 & 30 & 28 & 8 & 4\\
+Qwen & 2 & 60 & 0 & 54 & 30 & 29 & 7 & 6\\
+Qwen & 3 & 60 & 0 & 56 & 30 & 27 & 8 & 1\\
+Mistral & 1 & 60 & 0 & 24 & 30 & 0 & 11 & 1\\
+Mistral & 2 & 60 & 0 & 25 & 30 & 0 & 10 & 0\\
+Mistral & 3 & 60 & 0 & 25 & 30 & 0 & 13 & 1\\
+Phi & 1 & 60 & 0 & 56 & 30 & 11 & 0 & 4\\
+Phi & 2 & 60 & 0 & 58 & 30 & 9 & 0 & 2\\
+Phi & 3 & 60 & 0 & 56 & 30 & 6 & 0 & 4\\
+SmolLM2 & 1 & 60 & 0 & 0 & 30 & 10 & 1 & --\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\textbf{Examples.} Contract, Qwen, record R33: the item \emph{emp.var.rate} recorded as $-0.0161$ was written as ``also contributes $+0.0161$''. Contract, Phi, record R03: \emph{pdays} became ``the number of days past due'' and \emph{poutcome} ``the client's previous loan status''. Contract, Mistral, record R03: ``the consumer price index (cons.price.idx) is lower than typical by 0.971 points'', a figure that the record does not contain. Free, Gemini, record R22 (altered; positive effects 0.086, negative 0.124): ``these strong career and work-hour factors easily outweighed the negative influences''. Free, Phi, record R80 (altered; overdrawn account recorded as lowering the risk): ``The person has no checking account, which increases the risk''. Free, Qwen, record R01: an effect of 0.1477 given as ``increasing the probability by 0.1477\%''.
+
+{\raggedright\textbf{Files.} All texts are in \texttt{results/llm\_outputs/run*/}. The automatic scores are in \texttt{llm\_strict.csv}, \texttt{llm\_free.csv}, \texttt{colab\_llm\_strict\_new.csv}, \texttt{llm\_contract\_content\_new.csv} and \texttt{llm\_free\_auto\_new.csv}; the reading codes are in \texttt{llm\_free\_coding.csv}, \texttt{llm\_free\_coding\_new.csv} and \texttt{llm\_free\_largest\_item\_run1.csv}.\par}
+
+\end{document}

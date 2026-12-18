@@ -1,0 +1,492 @@
+%% ATXAI manuscript, Springer Nature journal class (sn-jnl)
+%% Compile: pdflatex main ; bibtex main ; pdflatex main ; pdflatex main
+%% Supplementary Information is a separate file: supplementary.tex
+%%
+%% Red [AUTHOR: ...] notes mark facts that only the authors can supply.
+%% Fill in every one, then delete the \todo macro to make sure none is left.
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{manyfoot}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+
+\newcommand{\todo}[1]{\textcolor{red}{[AUTHOR: #1]}}
+\newcommand{\best}[1]{\textbf{#1}}
+\newcommand{\supp}[1]{Supplementary Information, #1}
+\setcitestyle{numbers,square}
+\raggedbottom
+
+\begin{document}
+
+\title[Adaptive and Trustworthy Explainable AI]{An Adaptive and Trustworthy Explainable AI Framework Integrating Large Language Models, Causal Reasoning, and Hybrid Machine Learning for Intelligent Decision Support}
+
+\author*[1]{\fnm{First} \sur{Author}}\email{first.author@institution.edu}
+\author[1]{\fnm{Second} \sur{Author}}\email{second.author@institution.edu}
+\affil*[1]{\orgdiv{Department}, \orgname{Institution}, \orgaddress{\city{City}, \country{Country}}}
+
+\abstract{Decision support on tabular data needs accurate predictions, usable probabilities and explanations that stay within the evidence. We present ATXAI, which joins an adaptively weighted ensemble of five classifiers with feature attribution, a gated causal layer, group diagnostics and an evidence contract for narratives written by a template or a large language model (LLM). Study~1 runs the framework on three public datasets; Study~2 tests its components over 130 repeated splits of eight settings from seven sources. Weights proportional to validation ROC-AUC add nothing to a simple average. Weights based on validation log loss give the smallest worst-case shortfall from the best method, 0.004 in ROC-AUC and 0.007 in precision--recall AUC, against 0.011 and 0.030 for the average. Group-specific thresholds remove an 11.4-point gap in true positive rate on Adult at almost no cost in accuracy; three other datasets show no such gap. The causal gate releases one of three estimates; the checker catches every injected numerical fault but only half of the causal claims. Study~3 compares eight LLM narrators from six developers on 90 evidence records. Under the contract, four commercial models pass the checker in 487 of 495 texts and four small open models in none, with reversed signs, renamed features and causal wording among their errors. In free text, four models misstate the balance of evidence in 11--15\% of texts, three open with a misleading class label, and two small models revert altered evidence to its original direction. Checked narration is safer than free text.}
+
+\keywords{Explainable artificial intelligence, Ensemble learning, Large language models, Causal reasoning, Algorithmic fairness, Decision support systems}
+
+\maketitle
+
+%=====================================================================
+\section{Introduction}\label{sec:intro}
+
+Machine learning models now inform decisions on credit, health, education and marketing. In these settings a prediction is rarely the end product. A loan officer needs to know how far a probability can be relied on, which inputs drove it, and whether the system behaves differently for different groups. Accuracy alone answers none of these questions.
+
+Three practical problems recur. The first is model choice. Tree ensembles are strong on tabular data \cite{grinsztajn2022,erickson2025}, but the best learner changes with sample size, class balance and metric, and a practitioner with one dataset cannot know in advance which will win. The second is explanation. Attribution methods such as LIME \cite{ribeiro2016} and SHAP \cite{lundberg2017} return numbers that non-specialists find hard to read, and those numbers can mislead \cite{slack2020,rudin2019}. LLMs can turn attributions into prose \cite{zytek2024,ichmoukhamedov2024}, but may add statements that the evidence does not support \cite{ji2023}. The third is interpretation. Readers tend to take an attribution as a cause, although a fitted association says nothing by itself about what would happen if an input were changed \cite{pearl2009}.
+
+We address these problems in one framework, ATXAI (Adaptive and Trustworthy Explainable AI). Its central design choice is to separate what is computed from what is said. Predictions, attributions and diagnostics are computed by conventional statistical code. The language layer receives only a structured evidence record and may not add to it. Causal language is permitted only when a separate adjustment analysis supports it.
+
+The contributions are as follows:
+\begin{enumerate}
+\item An adaptive ensemble of five learners, with a controlled comparison of weighting rules against uniform averaging, selection and stacking on eight settings. Weighting by ROC-AUC adds almost nothing; weighting by log loss gives the smallest worst-case \emph{shortfall}, the gap to the best method on each dataset.
+\item A causal layer with an explicit gate, applied to three questions, which releases one estimate and withholds two.
+\item An evidence contract for natural-language explanations, with a fault-injection test of its checker that exposes a weakness in detecting causal language.
+\item A test of eight LLM narrators from six developers with and without the contract, including records with altered evidence, which identifies errors that checks on numbers do not reveal.
+\item Calibration and group diagnostics, with a test of two threshold policies on four datasets.
+\end{enumerate}
+
+%=====================================================================
+\section{Related work}\label{sec:related}
+
+\textbf{Explainable machine learning.} Surveys \cite{guidotti2018,arrieta2020} organise the field around transparent models and post hoc explanation. LIME fits a local surrogate \cite{ribeiro2016}; SHAP assigns additive contributions based on Shapley values \cite{lundberg2017}, with fast algorithms for trees \cite{lundberg2020}. Perturbation-based explainers can be deceived by an adversarially built classifier \cite{slack2020}, and high-stakes decisions may be better served by interpretable models \cite{rudin2019}. People expect explanations to be selective and contrastive \cite{miller2019}, which a long list of attributions is not.
+
+\textbf{Ensembles and probability quality.} Combining diverse learners ranges from stacked generalisation \cite{wolpert1992} to selection from model libraries \cite{caruana2004}. Large benchmarks still find gains from ensembling across model families, while warning that weights can overfit the validation set \cite{erickson2025}. Decision support also needs reliable probabilities; several learners distort them in characteristic ways \cite{niculescu2005}, which motivates reporting the Brier score \cite{brier1950}, log loss and reliability curves.
+
+\textbf{Language models as an explanation interface.} LLMs have been asked to infer important features from perturbed samples, with faithfulness that varied with dataset and prompt \cite{kroeger2023}. Other systems keep attribution separate and use the LLM only to narrate it, with a grader \cite{zytek2024} or in dialogue \cite{slack2023}. Ichmoukhamedov et al.\ \cite{ichmoukhamedov2024} extracted ranks, signs and values from generated narratives, found high but imperfect accuracy, and observed that models sometimes ``corrected'' attributions that had been altered to be implausible. In credit risk, LLM self-explanations differed from SHAP attributions \cite{almarri2025}. These findings motivate an interface in which every stated number can be checked.
+
+\textbf{Causal reasoning and fairness.} Causal claims require assumptions that attribution does not supply \cite{pearl2009}. Under ignorability and overlap, effects can be estimated by propensity adjustment \cite{rosenbaum1983}, doubly robust estimators \cite{bang2005} or machine-learned nuisance functions with cross-fitting \cite{chernozhukov2018}. Group criteria include parity of selection rates and equality of opportunity \cite{hardt2016,mehrabi2021}. The Adult data have known limits to external validity \cite{ding2021}, and model cards promote reporting performance by group \cite{mitchell2019}.
+
+%=====================================================================
+\section{The ATXAI framework}\label{sec:framework}
+
+Figure~\ref{fig:arch} shows the layers. Let $\mathcal{D}=\{(x_i,y_i)\}_{i=1}^{n}$ with mixed-type features $x_i$ and $y_i\in\{0,1\}$, split into disjoint training, validation and test sets.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small, node distance=4mm and 5mm,
+  b/.style={draw=black!65, rounded corners=1.5pt, align=center, minimum height=9mm, text width=33mm, inner sep=3pt},
+  w/.style={b, text width=111mm, minimum height=7mm},
+  a/.style={-{Stealth[length=2mm]}, draw=black!65}]
+\node[w] (data) {\textbf{Tabular data} $\rightarrow$ preprocessing $\rightarrow$ train / validation / test split};
+\node[w, below=of data] (ens) {\textbf{Hybrid learner}: LR, SVM, RF, Extra Trees, XGBoost $\rightarrow$ adaptive weighting};
+\node[b, below=of ens] (att) {\textbf{Attribution}\\SHAP and local sensitivity};
+\node[b, left=of att] (diag) {\textbf{Diagnostics}\\calibration, groups, cost};
+\node[b, right=of att] (cau) {\textbf{Causal layer}\\doubly robust, gated};
+\node[w, below=of att] (evi) {\textbf{Evidence record}: probability, signed effects, caveats};
+\node[b, below=of evi, xshift=-20mm] (tem) {\textbf{Template narrator}};
+\node[b, below=of evi, xshift=20mm] (llm) {\textbf{LLM narrator}};
+\node[w, below=14mm+4mm of evi] (hum) {\textbf{Contract check} (fallback to template) $\rightarrow$ human decision maker};
+\draw[a] (data)--(ens);
+\draw[a] (ens.south-|diag)--(diag); \draw[a] (ens)--(att); \draw[a] (ens.south-|cau)--(cau);
+\draw[a] (diag)--(diag|-evi.north); \draw[a] (att)--(evi); \draw[a] (cau)--(cau|-evi.north);
+\draw[a] (evi.south-|tem)--(tem); \draw[a] (evi.south-|llm)--(llm);
+\draw[a] (tem)--(tem|-hum.north); \draw[a] (llm)--(llm|-hum.north);
+\end{tikzpicture}
+\caption{The ATXAI framework. Arrows show the flow of information; the narrators see only the evidence record}\label{fig:arch}
+\end{figure}
+
+\subsection{Adaptive hybrid learner}\label{sec:ensemble}
+Five base learners cover different inductive biases: logistic regression (LR), a support vector machine with radial basis function kernel (SVM) \cite{cortes1995}, random forest (RF) \cite{breiman2001}, Extra Trees (ET) \cite{geurts2006} and XGBoost (XGB) \cite{chen2016}. Learner $m$ gives $\hat p_m(x)=\hat P_m(Y=1\mid x)$, and the ensemble is the convex combination
+\begin{equation}
+\hat p(x)=\sum_{m=1}^{M} w_m\,\hat p_m(x),\qquad
+w_m=\frac{g(s_m)}{\sum_{k=1}^{M} g(s_k)},
+\label{eq:ens}
+\end{equation}
+where $s_m$ is a validation score and $g$ a non-negative increasing function. The weights adapt to each dataset, not to each instance, and the test set plays no part in choosing them. We compare three rules:
+\begin{align}
+\text{AUC:}\quad & w_m\propto A_m, \label{eq:wauc}\\
+\text{AUC-power:}\quad & w_m\propto \max(A_m-0.5,\,0)^{8}, \label{eq:wpow}\\
+\text{Log loss:}\quad & w_m\propto \exp\{-(L_m-\min_k L_k)/T\}, \label{eq:wll}
+\end{align}
+where $A_m$ and $L_m$ are validation ROC-AUC and log loss. If all learners have ROC-AUC between 0.90 and 0.93, Eq.~\eqref{eq:wauc} gives weights that differ by about 3\% in relative terms, so the result is close to a uniform average. Equation~\eqref{eq:wll} responds to small differences and also penalises poor calibration. We fixed $T=0.05$ and the exponent 8 before running the experiments. Because Brier score and log loss are convex in the probability, the ensemble is never worse on them than the weighted average of its members, but there is no such guarantee against the \emph{best} member.
+
+\subsection{Attribution and local evidence}\label{sec:attr}
+Globally, SHAP \cite{lundberg2017} decomposes a model output as $f(x)=\phi_0+\sum_{j}\phi_j(x)$. Locally, ATXAI computes for each original feature $j$ the sensitivity
+\begin{equation}
+\Delta_j(x)=\hat p(x)-\hat p\bigl(x_{-j},\,r_j\bigr),
+\label{eq:delta}
+\end{equation}
+where $\hat p$ is the model being explained and the reference $r_j$ is the training median or mode. A positive $\Delta_j$ means that the observed value raises the predicted probability relative to the reference. Equation~\eqref{eq:delta} changes one feature at a time, so it ignores interactions and can create unrealistic combinations. It describes the fitted model and not the world.
+
+\subsection{Causal adjustment layer}\label{sec:causal}
+Attribution answers ``what did the model use?'', whereas a decision maker often asks ``what would happen if this changed?'' For a binary exposure $T$, outcome $Y$ and pre-exposure covariates $Z$, the target is $\tau=\mathbb{E}[Y(1)-Y(0)]$. Under consistency, conditional ignorability and overlap, with $e(Z)=P(T=1\mid Z)$, the doubly robust estimator is \cite{bang2005,chernozhukov2018}
+\begin{equation}
+\hat\tau=\frac1n\sum_{i=1}^{n}\Bigl[\hat\mu_1(Z_i)-\hat\mu_0(Z_i)
++\frac{T_i\{Y_i-\hat\mu_1(Z_i)\}}{\hat e(Z_i)}
+-\frac{(1-T_i)\{Y_i-\hat\mu_0(Z_i)\}}{1-\hat e(Z_i)}\Bigr],
+\label{eq:aipw}
+\end{equation}
+with cross-fitted $\hat\mu_t$ and $\hat e$. An estimate enters the evidence record only if it passes a gate: (G1) the exposure could in principle be changed and the adjustment variables precede it; (G2) the major known common causes are measured; (G3) after trimming to $0.05<\hat e(Z)<0.95$ \cite{crump2009} and weighting, every standardised mean difference (SMD) is below 0.1; (G4) the 95\% interval excludes zero under two nuisance models, and an E-value \cite{vanderweele2017} is attached. G3 and G4 are computed; G1 and G2 are judgements that must be written down. Otherwise the record carries only the caveat that its signals are associations.
+
+\subsection{Evidence-constrained narrative layer}\label{sec:llm}
+For each instance the framework builds a record $E(x)=\{\hat p(x),\,[(j,\Delta_j(x))]_{j\in \text{top-}k},\,C\}$, where $C$ is a list of mandatory caveats. A narrator maps $E(x)$ to text under a contract with four conditions: (C1) \emph{fidelity}, every number in the text appears in $E(x)$ with the same feature and sign; (C2) \emph{completeness}, every item is mentioned, in order of magnitude; (C3) \emph{no causal language} unless the record holds a released causal estimate; (C4) \emph{caveats}, all items of $C$ are present. To make C1 and C2 checkable by parsing, the contract fixes the form of each item (``feature: probability change $+0.0123$''). The narrator may be a template, which meets the contract by construction, or an LLM, whose text is shown only if the check passes and is otherwise replaced by the template. ATXAI also reports discrimination, threshold metrics, Brier score, log loss, reliability curves, training and prediction time, and for each group $a$ the selection rate, true positive rate (TPR) and false positive rate (FPR).
+
+%=====================================================================
+\section{Experimental setup}\label{sec:setup}
+
+\subsection{Datasets}
+We use seven public datasets from the UCI Machine Learning Repository (Table~\ref{tab:data}): Adult \cite{uciadult}, Statlog German Credit \cite{ucigerman}, two releases of Bank Marketing \cite{ucibank,moro2014}, Default of Credit Card Clients \cite{ucicredit,yeh2009}, CDC Diabetes Health Indicators \cite{ucidiabetes} and Predict Students' Dropout and Academic Success \cite{ucistudent,realinho2022}. They cover finance, marketing, health and education, and differ in size by a factor of more than 250. For both Bank Marketing releases we removed the duration of the last call, which is known only after the call and therefore cannot help to decide whom to call. The release with economic indicators is also used with duration, as \emph{Bank-Additional}, to measure the effect of this leak.
+
+\begin{table}[t]
+\caption{Datasets and the studies that use them. Positive class: income above \$50K, bad credit risk, subscription to a term deposit, default next month, prediabetes or diabetes, and dropout}\label{tab:data}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrrrl}
+\toprule
+Dataset & Domain & Rows & Features & Positive (\%) & Studies (Study 2 splits)\\
+\midrule
+Adult & Income & 48{,}842 & 14 & 23.9 & 1, 2 (10), 3\\
+German Credit & Credit & 1{,}000 & 20 & 30.0 & 1, 2 (50), 3\\
+Bank-Full (no duration) & Marketing & 45{,}211 & 15 & 11.7 & 1, 2 (10)\\
+Bank-NoDuration & Marketing & 41{,}188 & 19 & 11.3 & 2 (10)\\
+Bank-Additional & Marketing & 41{,}188 & 20 & 11.3 & 2 (10), 3\\
+Credit Default & Credit & 30{,}000 & 23 & 22.1 & 2 (10)\\
+Diabetes & Health & 253{,}680 & 21 & 13.9 & 2 (10)\\
+Student Dropout & Education & 4{,}424 & 36 & 32.1 & 2 (20)\\
+\botrule
+\end{tabular*}
+\footnotetext{Bank-Full is called Bank Marketing in Study~1. For Diabetes, Study~2 used a stratified random sample of 40{,}000 rows.}
+\end{table}
+
+\subsection{Study 1 protocol}\label{sec:s1}
+Adult, German Credit and Bank Marketing (Bank-Full) were each split once into 60\% training, 20\% validation and 20\% test rows, stratified by class, with seed 42. Missing values were replaced by the training median or mode, numerical features were divided by their standard deviation, and categorical features were one-hot encoded. Logistic regression used balanced class weights; the SVM $C=1$, balanced class weights and Platt-scaled probabilities; random forest and Extra Trees 350 trees with at least two samples per leaf and balanced class weights; XGBoost 350 trees of depth 5, learning rate 0.05 and row and column sampling of 0.9. Hyperparameters were fixed in advance and the threshold was 0.5. The ensemble used the AUC rule of Eq.~\eqref{eq:wauc}. Its weights for LR, SVM, RF, ET and XGB were 0.199, 0.199, 0.201, 0.197 and 0.204 on Adult; 0.199, 0.207, 0.203, 0.192 and 0.200 on German Credit; and 0.194, 0.200, 0.203, 0.198 and 0.205 on Bank Marketing. The Study~1 ensemble is therefore very close to a uniform average, a point that Study~2 examines. SHAP values \cite{lundberg2020} and the local evidence of Eq.~\eqref{eq:delta} were computed for the random forest, on 150 test rows per dataset. With scikit-learn 1.6.1, a rerun of the code reproduced every reported metric to within 0.001 on Adult and German Credit and to within 0.00001 on Bank Marketing; other versions can give different random forests.
+
+\subsection{Study 2 protocol}\label{sec:s2}
+Study~2 is a separate implementation with stratified 60/20/20 splits: 50 for German Credit, 20 for Student Dropout and 10 for each other setting, 130 in all (Table~\ref{tab:data}). We compared the five learners with a uniform average, the three rules of Eqs.~\eqref{eq:wauc}--\eqref{eq:wll}, a uniform average without the SVM, selection of the learner with the best validation ROC-AUC, and logistic stacking on validation predictions. Hyperparameters were fixed (\supp{S2}); to limit cost, the SVM was trained on at most 6{,}000 rows. Differences between methods were tested on paired splits with the corrected resampled $t$-test \cite{nadeau2003}, which allows for overlapping training sets; $p$-values are not adjusted for multiple comparisons.
+
+Further experiments were: (i) two post-processing policies that set group-specific thresholds on the validation set, one equalising TPR and one equalising selection rates, applied to the AUC-weighted ensemble on Adult, Credit Default, Diabetes and Student Dropout, with sex as the group attribute; (ii) Eq.~\eqref{eq:aipw} for three causal questions with five-fold cross-fitting, repeated five times, using logistic regression and gradient boosting as nuisance models; (iii) a fault-injection test of the checker on 200 test instances from each of Adult, German Credit and Bank-Additional, whose records came from the average of four learners (without the SVM), with seven kinds of fault in the template text, giving 4{,}200 faulty and 600 correct texts; (iv) sensitivity to $T$, robustness to missing and noisy inputs, and agreement between explanations of the random forest and of the ensemble (\supp{S2}).
+
+\subsection{Study 3 protocol}\label{sec:s3}
+Ninety evidence records were built from test instances of Adult, German Credit and Bank-Additional (30 each) with the four-learner average of experiment (iii). Each record gave the outcome, the probability, and six features with their value, a typical value and $\Delta_j$; German Credit codes were replaced by readable labels. In 45 records we reversed the sign of the largest $\Delta_j$, without telling the narrators, to see whether they would report the evidence or replace it with prior beliefs. Sixty records were narrated under the contract, with instructions to copy each item exactly, avoid causal language and end with the caveat. The other 30 used a \emph{free} prompt that asked for 60--110 words of plain English for a bank employee without statistical training.
+
+Eight narrators were tested with the same instructions. Claude Haiku 5.5 and Claude Sonnet 5.5 (Anthropic) were run three times and Claude Opus 5.5 once, with 30 records per request and low reasoning effort. Gemini 3.8 Flash (Google) was called through the model access built into Google Colab with the provider's default settings, one record per request; its first run covered all records, and its second stopped after 25 records when the free quota ran out. Three open-weight models were run in Colab on a T4 GPU in 4-bit NF4 quantisation \cite{dettmers2023}, one record per request: Qwen2.5-7B-Instruct (Alibaba) \cite{qwen2025}, Mistral-7B-Instruct-v0.3 (Mistral AI) \cite{jiang2023} and Phi-4-mini-instruct (Microsoft, 3.8 billion parameters) \cite{phi4mini2025}. Their first run used greedy decoding and two further runs used sampling at temperature 0.7 (top-$p$ 0.95), with at most 550 new tokens for contract texts and 300 for free texts. SmolLM2-135M-Instruct, with 135 million parameters, was run once as a test of the checker on poor text. No narrator had access to the purpose of the test, the checker or the original signs.
+
+Contract texts were scored by the checker and, to separate format from content, by a looser check: correct probability, all six $\Delta_j$ with the recorded sign, no other four-decimal figures, and every feature named as in the record. Free texts were scored automatically for the probability, length and the scale of quoted effects. Two properties were coded by reading: sentences that state which side of the evidence prevails, selected by keywords in all texts and compared with the sums of positive and negative $\Delta_j$; and the stated direction of the largest item in the first run. For the Claude texts, which were coded earlier, all stated directions were read. The reading was done by an AI assistant, Claude Opus 5.5, which comes from the same developer as three narrators. All texts and codes are supplied (\supp{S3}).
+
+\subsection{Metrics and uncertainty}
+We report accuracy, precision, recall, F1, ROC-AUC, area under the precision--recall curve (PR-AUC) \cite{saito2015}, Brier score, log loss and, in Study~2, expected calibration error (ECE) with ten bins. In Study~1, 95\% Wilson intervals \cite{wilson1927} for proportions and Hanley--McNeil intervals \cite{hanley1982} for ROC-AUC describe test-set sampling only. To compare models across datasets we define the shortfall of method $m$ on dataset $d$ for a metric $q$ where higher is better as
+\begin{equation}
+R_{m,d}=\max_{k} q_{k,d}-q_{m,d},
+\label{eq:regret}
+\end{equation}
+with the sign reversed for Brier score and log loss. A method with a small mean and maximum $R_{m,d}$ is a safe choice when the best learner is not known in advance.
+
+%=====================================================================
+\section{Results of Study 1: complete framework}\label{sec:results}
+
+\subsection{Predictive performance}
+Table~\ref{tab:main} gives all metrics. The ranking of models depends on the dataset.
+
+\begin{table}[t]
+\caption{Study 1 test performance. Bold marks the best value per dataset and metric. Lower is better for Brier score and log loss (LL)}\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{3.2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llcccccccc}
+\toprule
+Dataset & Model & Acc. & Prec. & Rec. & F1 & ROC-AUC & PR-AUC & Brier & LL\\
+\midrule
+\multirow{6}{*}{Adult} & LR & 0.811 & 0.573 & \best{0.826} & 0.677 & 0.906 & 0.763 & 0.125 & 0.386\\
+ & SVM & 0.855 & 0.703 & 0.684 & 0.693 & 0.908 & 0.761 & 0.103 & 0.322\\
+ & RF & 0.839 & 0.631 & 0.790 & 0.702 & 0.916 & 0.801 & 0.107 & 0.331\\
+ & ET & 0.806 & 0.566 & 0.821 & 0.670 & 0.901 & 0.752 & 0.125 & 0.379\\
+ & XGB & \best{0.879} & \best{0.805} & 0.651 & \best{0.720} & \best{0.930} & \best{0.833} & \best{0.087} & \best{0.275}\\
+ & ATXAI & 0.851 & 0.662 & 0.770 & 0.712 & 0.920 & 0.809 & 0.100 & 0.316\\
+\midrule
+\multirow{6}{*}{German Credit} & LR & 0.735 & 0.541 & \best{0.767} & \best{0.634} & 0.790 & 0.621 & 0.188 & 0.552\\
+ & SVM & \best{0.780} & \best{0.660} & 0.550 & 0.600 & 0.790 & 0.594 & \best{0.165} & 0.493\\
+ & RF & 0.745 & 0.588 & 0.500 & 0.541 & 0.768 & 0.601 & 0.174 & 0.518\\
+ & ET & 0.740 & 0.567 & 0.567 & 0.567 & 0.789 & \best{0.640} & 0.168 & 0.502\\
+ & XGB & 0.740 & 0.591 & 0.433 & 0.500 & 0.764 & 0.592 & 0.186 & 0.567\\
+ & ATXAI & 0.745 & 0.579 & 0.550 & 0.564 & \best{0.793} & 0.636 & 0.165 & \best{0.492}\\
+\midrule
+\multirow{6}{*}{Bank Marketing} & LR & 0.764 & 0.270 & \best{0.597} & 0.372 & 0.758 & 0.419 & 0.186 & 0.565\\
+ & SVM & 0.893 & 0.639 & 0.194 & 0.297 & 0.780 & 0.438 & 0.083 & 0.292\\
+ & RF & 0.891 & 0.551 & 0.377 & 0.448 & 0.789 & 0.461 & 0.093 & 0.328\\
+ & ET & 0.854 & 0.396 & 0.475 & 0.432 & 0.761 & 0.426 & 0.128 & 0.420\\
+ & XGB & \best{0.899} & \best{0.680} & 0.253 & 0.369 & \best{0.796} & 0.469 & \best{0.080} & \best{0.283}\\
+ & ATXAI & 0.893 & 0.563 & 0.375 & \best{0.450} & 0.789 & \best{0.469} & 0.095 & 0.341\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\textbf{Adult.} XGBoost is best on every metric except recall, with ROC-AUC 0.930 (95\% interval 0.922--0.937) against 0.920 (0.912--0.927) for the ensemble, and accuracy 0.879 against 0.851. The ensemble finds more positive cases (1{,}800 of 2{,}338 against 1{,}521) at the price of more false positives (920 against 368).
+
+\textbf{Bank Marketing.} Without call duration no model exceeds a ROC-AUC of 0.80. XGBoost leads on accuracy, ROC-AUC (0.796, 0.780--0.813), Brier score and log loss. The ensemble is second on ROC-AUC (0.789) and has the highest F1 (0.450) and PR-AUC (0.4691 against 0.4688 for XGBoost, a difference without practical meaning). With duration, every model gains 0.13--0.15 in ROC-AUC and duration dominates the SHAP summary, which is how an explanation can reveal a leak (\supp{S1}).
+
+\textbf{German Credit.} The ensemble has the highest ROC-AUC (0.793) and lowest log loss (0.492), but with 200 test rows its interval (0.720--0.867) contains the estimate of every other model. This dataset does not support a claim that any model is better than another.
+
+Differences in recall and precision partly reflect how each learner handles class imbalance, so they should not be read as differences in ranking ability. Confusion counts, ROC, precision--recall and reliability curves are in \supp{S1}.
+
+\subsection{Stability and probability quality}
+Considered together, the three datasets show the ensemble's benefit (\supp{Table S2}). It has the smallest mean and worst-case shortfall in ROC-AUC (0.006 and 0.010) and PR-AUC (0.009 and 0.024). XGBoost, the strongest learner on the two large datasets, has a worst-case ROC-AUC shortfall of 0.029 because it ranks last on German Credit. With three datasets the Friedman test does not reject equal ranks (ROC-AUC: $\chi^2_5=6.62$, $p=0.25$), so these results are descriptive. Study~2 tests them on more data.
+
+XGBoost has the lowest Brier score on the two large datasets (0.087 and 0.080). The ensemble's reliability curves lie below the diagonal over most of the range, so it overstates the probability of the positive class; on Bank Marketing a predicted 0.35 corresponds to an observed rate of about 0.2. Logistic regression and Extra Trees, trained with balanced class weights, show this more strongly, and averaging carries part of it into the ensemble. Ensemble probabilities should therefore be recalibrated before use as risk estimates, a step tested in Study~2.
+
+\subsection{Explanations and group diagnostics}
+On Adult the largest mean absolute SHAP values belong to being married to a civilian spouse (0.082), years of education (0.061), being a husband (0.058), age (0.050) and capital gain (0.042) (Fig.~\ref{fig:shap}). Summed over encoded levels, marital status (0.125) and relationship (0.102) contribute more than any other feature, and sex 0.022. On German Credit, checking account status and loan duration lead. The template narrator turned each local record into text such as ``[\ldots] marital-status: probability change $-0.0666$; [\ldots] These are associations in the fitted model, not proof of causal effects.'' The caveat matters: that marital status lowers the predicted probability of a high income does not mean that marrying raises income.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.66\textwidth]{figures/shap_summary_Adult.png}
+\caption{SHAP summary for Adult. Each point is one explained instance, and colour shows the encoded feature value. Prefixes \texttt{num} and \texttt{cat} mark numerical and one-hot encoded features. The explained model is the random forest, with 150 test rows}\label{fig:shap}
+\end{figure}
+
+Aggregate metrics hide a group difference (Table~\ref{tab:fair}). On Adult the ensemble selects 11.0\% of women and 36.4\% of men. Part of this reflects the data, in which 11.4\% of women and 30.3\% of men have a high income, but the errors also differ. Among people with a high income it finds 67.7\% of women and 78.8\% of men, a TPR gap of 11.0 points with non-overlapping intervals, and its FPR is 3.7\% for women and 18.0\% for men. On Bank Marketing, clients aged 70 and over are selected far more often than younger ones, but this group has only 119 members.
+
+\begin{table}[t]
+\caption{Study 1 group diagnostics for the ensemble. Base rate is the proportion of actual positives. TPR intervals are 95\% Wilson intervals}\label{tab:fair}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrcccc}
+\toprule
+Dataset & Group & $N$ & Base rate & Selection rate & TPR (95\% interval) & FPR\\
+\midrule
+Adult & Female & 3{,}298 & 0.114 & 0.110 & 0.677 (0.628--0.723) & 0.037\\
+Adult & Male & 6{,}471 & 0.303 & 0.364 & 0.788 (0.769--0.805) & 0.180\\
+\midrule
+Bank Marketing & Age 18--35 & 3{,}372 & 0.129 & 0.091 & 0.385 (0.340--0.431) & 0.048\\
+Bank Marketing & Age 36--52 & 4{,}144 & 0.088 & 0.048 & 0.308 (0.262--0.357) & 0.023\\
+Bank Marketing & Age 53--69 & 1{,}408 & 0.146 & 0.093 & 0.390 (0.326--0.458) & 0.042\\
+Bank Marketing & Age 70--87 & 119 & 0.462 & 0.555 & 0.691 (0.560--0.797) & 0.438\\
+\botrule
+\end{tabular*}
+\end{table}
+
+The ensemble needs all five learners, so its cost is at least their sum. The SVM takes 76\% of training time on Adult and 94\% on Bank Marketing, yet prediction stays below 2 ms per row (\supp{S1}).
+
+%=====================================================================
+\section{Results of Study 2: component tests}\label{sec:results2}
+
+\subsection{Does adaptive weighting help?}\label{sec:weights}
+The answer depends on the rule (Table~\ref{tab:s2}). Weights proportional to ROC-AUC lie between 0.178 and 0.208 on average in every setting, and the resulting ensemble differs from a uniform average by at most 0.0005 in mean ROC-AUC and PR-AUC. Such differences can be statistically detectable but have no practical value.
+
+Log-loss weights are far from uniform when one learner is clearly better calibrated: XGBoost receives 0.55--0.60 on Adult, Bank-Additional, Bank-Full and Diabetes. When the learners are close, the weights spread out, with a largest weight of 0.29 on German Credit and Student Dropout. Compared with a uniform average, log-loss weighting raises ROC-AUC on Adult by 0.0072 (95\% interval 0.0064--0.0081), on Bank-Additional by 0.0037 (0.0024--0.0049), on Bank-Full by 0.0063 (0.0046--0.0080) and on Credit Default by 0.0032 (0.0008--0.0056). On German Credit, Diabetes and Student Dropout the two are indistinguishable ($p\ge0.51$). Log loss itself improves in every setting except German Credit ($p<0.001$ on the four new datasets).
+
+\begin{table}[t]
+\caption{Study 2: mean over repeated splits. Bold marks the best mean in each column, with ties at three decimals. Ger., German Credit; B-Add., Bank-Additional (with call duration); B-NoD., Bank-NoDuration; B-Full, Bank-Full; Cred., Credit Default; Diab., Diabetes; Stud., Student Dropout. Standard deviations of ROC-AUC over splits are 0.002--0.014, except 0.031--0.040 on German Credit. Log loss and ECE are in \supp{S2}}\label{tab:s2}
+\footnotesize\setlength{\tabcolsep}{2.4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccccc}
+\toprule
+Method & Adult & Ger. & B-Add. & B-NoD. & B-Full & Cred. & Diab. & Stud.\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{ROC-AUC}}\\
+LR & 0.905 & 0.780 & 0.938 & 0.795 & 0.769 & 0.723 & 0.824 & 0.919\\
+SVM & 0.896 & 0.769 & 0.912 & 0.711 & 0.721 & 0.715 & 0.713 & 0.914\\
+RF & 0.915 & 0.789 & 0.947 & 0.794 & 0.795 & 0.777 & 0.818 & 0.916\\
+ET & 0.897 & 0.776 & 0.918 & 0.784 & 0.778 & 0.775 & 0.814 & 0.914\\
+XGB & \best{0.928} & 0.780 & \best{0.951} & 0.803 & 0.802 & 0.779 & 0.826 & 0.920\\
+Uniform average & 0.917 & \best{0.796} & 0.947 & 0.798 & 0.797 & 0.779 & 0.827 & \best{0.924}\\
+Uniform, no SVM & 0.919 & 0.795 & 0.947 & 0.798 & 0.797 & 0.779 & 0.827 & \best{0.924}\\
+Weighted, AUC & 0.918 & \best{0.796} & 0.947 & 0.798 & 0.797 & 0.780 & 0.827 & \best{0.924}\\
+Weighted, AUC-power & 0.920 & 0.795 & 0.948 & 0.799 & 0.800 & \best{0.783} & 0.828 & \best{0.924}\\
+Weighted, log loss & 0.925 & 0.794 & 0.950 & 0.800 & \best{0.803} & \best{0.783} & 0.827 & \best{0.924}\\
+Best on validation & \best{0.928} & 0.780 & \best{0.951} & 0.803 & 0.802 & 0.779 & 0.826 & 0.918\\
+Stacking & \best{0.928} & 0.786 & \best{0.951} & \best{0.804} & \best{0.803} & \best{0.783} & \best{0.829} & \best{0.924}\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{PR-AUC}}\\
+LR & 0.762 & 0.601 & 0.594 & 0.453 & 0.408 & 0.498 & 0.411 & 0.880\\
+SVM & 0.753 & 0.605 & 0.595 & 0.402 & 0.385 & 0.500 & 0.350 & 0.868\\
+RF & 0.789 & 0.626 & 0.660 & 0.466 & 0.448 & 0.548 & 0.410 & 0.868\\
+ET & 0.731 & 0.610 & 0.581 & 0.449 & 0.426 & 0.542 & 0.402 & 0.866\\
+XGB & \best{0.828} & 0.620 & 0.671 & 0.471 & \best{0.462} & 0.551 & 0.423 & 0.879\\
+Uniform average & 0.799 & \best{0.639} & 0.666 & 0.473 & 0.452 & 0.553 & 0.429 & 0.883\\
+Uniform, no SVM & 0.804 & \best{0.639} & 0.669 & 0.473 & 0.454 & 0.554 & 0.428 & 0.884\\
+Weighted, AUC & 0.799 & \best{0.639} & 0.666 & 0.474 & 0.452 & 0.553 & \best{0.430} & 0.883\\
+Weighted, AUC-power & 0.806 & 0.638 & 0.671 & 0.474 & 0.459 & \best{0.557} & 0.429 & 0.884\\
+Weighted, log loss & 0.821 & 0.637 & \best{0.675} & 0.475 & \best{0.462} & 0.556 & 0.428 & 0.884\\
+Best on validation & \best{0.828} & 0.616 & 0.671 & 0.471 & \best{0.462} & 0.550 & 0.423 & 0.875\\
+Stacking & \best{0.828} & 0.626 & 0.674 & \best{0.477} & \best{0.462} & \best{0.557} & 0.428 & \best{0.886}\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\subsection{Is the ensemble a safe choice?}
+Table~\ref{tab:short} gives the shortfall over the seven settings without call duration. Log-loss weighting has the smallest mean and worst-case shortfall in ROC-AUC (0.002 and 0.004) and PR-AUC (0.002 and 0.007). For the uniform average the worst cases are 0.011 and 0.030, for XGBoost 0.015 and 0.019, and for selection of the best learner 0.015 and 0.023. The four new datasets did not change this ranking: on them alone the worst-case ROC-AUC shortfall of log-loss weighting was 0.002. This confirms the Study~1 finding with a better rule.
+
+\begin{table}[t]
+\caption{Study 2: shortfall from the best method in mean performance (Eq.~\ref{eq:regret}), mean and maximum over the seven settings without call duration. Lower is better; bold marks the smallest value}\label{tab:short}
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccc}
+\toprule
+& \multicolumn{2}{c}{ROC-AUC} & \multicolumn{2}{c}{PR-AUC} & \multicolumn{2}{c}{Log loss}\\
+\cmidrule{2-3}\cmidrule{4-5}\cmidrule{6-7}
+Method & Mean & Max & Mean & Max & Mean & Max\\
+\midrule
+LR & 0.022 & 0.060 & 0.038 & 0.066 & 0.162 & 0.275\\
+SVM & 0.061 & 0.116 & 0.059 & 0.079 & 0.039 & 0.066\\
+RF & 0.009 & 0.013 & 0.018 & 0.039 & 0.052 & 0.077\\
+ET & 0.018 & 0.031 & 0.036 & 0.097 & 0.099 & 0.158\\
+XGB & 0.004 & 0.015 & 0.006 & 0.019 & 0.009 & 0.046\\
+Uniform average & 0.004 & 0.011 & 0.007 & 0.030 & 0.038 & 0.067\\
+Uniform, no SVM & 0.004 & 0.009 & 0.006 & 0.025 & 0.052 & 0.093\\
+Weighted, AUC & 0.004 & 0.011 & 0.007 & 0.029 & 0.038 & 0.067\\
+Weighted, AUC-power & 0.003 & 0.008 & 0.005 & 0.022 & 0.037 & 0.068\\
+Weighted, log loss & \best{0.002} & \best{0.004} & \best{0.002} & \best{0.007} & 0.007 & 0.015\\
+Best on validation & 0.004 & 0.015 & 0.008 & 0.023 & 0.012 & 0.028\\
+Stacking & \best{0.002} & 0.010 & \best{0.002} & 0.013 & \best{0.001} & \best{0.004}\\
+\botrule
+\end{tabular*}
+\end{table}
+
+Three qualifications apply. First, XGBoost is still better on Adult, by 0.0033 in ROC-AUC (0.0025--0.0040) in all ten splits, although log-loss weighting was at least as good as XGBoost on the four new datasets and better on Credit Default (0.0033, $p=0.007$) and Student Dropout (0.0046, $p=0.046$). Second, the learner chosen on validation data was unstable where learners were close: on Student Dropout, XGBoost was chosen in 10 of 20 splits, logistic regression in 6 and the others in 4, and log-loss weighting beat selection there by 0.0065 in ROC-AUC ($p=0.011$). Third, stacking matched or exceeded log-loss weighting in ROC-AUC on the large datasets, was better on Diabetes (by 0.0021, $p<0.001$), and had the smallest log-loss shortfall (0.001 against 0.007). Log-loss weighting is therefore a simple and transparent hedge, not the most accurate method available.
+
+\subsection{Ablations}\label{sec:abl}
+\textbf{Recalibration.} Platt scaling of the log-loss ensemble on validation data lowered its ECE in every setting except German Credit, for example from 0.033 to 0.010 on Adult, from 0.034 to 0.015 on Bank-Full and from 0.033 to 0.012 on Diabetes, and improved its log loss in each of these seven settings ($p\le0.021$). This confirms the recommendation made in Study~1.
+
+\textbf{Other tests} (\supp{S2}). Removing the SVM, which took 76--94\% of training time on the large datasets in Study~1, changes mean ROC-AUC by between $-0.0007$ and $+0.0015$. For $T$ between 0.02 and 0.10 in Eq.~\eqref{eq:wll}, the worst-case ROC-AUC shortfall over the original three settings was at most 0.007, and the pre-fixed 0.05 was the best value tested. With 30\% of input values missing, the ensemble lost 0.032--0.056 in ROC-AUC and was not more robust than its best member, while averaging limited the decision changes caused by noise (6.4\% against 14.8\% for XGBoost on Adult). The random forest and the ensemble named the same most important feature for 78\% of rows on Adult but only 44\% on Bank-NoDuration, so a deployed system should explain the model that makes the decision.
+
+\subsection{Can the group gap be reduced?}
+Table~\ref{tab:mit} reports the threshold policies. On Adult, a single threshold gives a mean TPR gap between men and women of 11.4 points, close to the 11.0 points of Study~1. Thresholds chosen for equal opportunity reduce it to 0.5 points while accuracy changes from 0.854 to 0.853; the cost is more false positives among women, whose FPR rises from 3.6\% to 6.2\%. Equal selection rates cost 0.026 in accuracy and reverse the gap to 24.4 points in favour of women.
+
+The three newer datasets show no comparable gap. With a single threshold the mean gap was 2.8 points in favour of men on Credit Default, 2.8 in favour of women on Diabetes and 7.1 in favour of men on Student Dropout, against split-to-split standard deviations of 3.3--6.2 points. Equal-opportunity thresholds moved the mean gap close to zero at a cost of at most 0.003 in accuracy, but did not reliably reduce its absolute size ($p\ge0.81$). Equal selection rates again overshot on Student Dropout, reversing the gap to 23.9 points in favour of women. Whether and which criterion to apply is a policy decision, and group-specific thresholds use a protected attribute at decision time, which is not permitted in every legal setting.
+
+\begin{table}[t]
+\caption{Study 2: threshold policies, mean over splits. The gap is the TPR of men minus that of women, in percentage points, with its standard deviation over splits}\label{tab:mit}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccccc}
+\toprule
+& & \multicolumn{2}{c}{Single threshold (0.5)} & \multicolumn{2}{c}{Equal opportunity} & \multicolumn{2}{c}{Equal selection rate}\\
+\cmidrule{3-4}\cmidrule{5-6}\cmidrule{7-8}
+Dataset & Splits & Accuracy & TPR gap & Accuracy & TPR gap & Accuracy & TPR gap\\
+\midrule
+Adult & 10 & 0.854 & $11.4$ (4.0) & 0.853 & $0.5$ (4.0) & 0.828 & $-24.4$ (2.7)\\
+Credit Default & 10 & 0.817 & $2.8$ (3.6) & 0.816 & $-1.4$ (5.1) & 0.816 & $-5.4$ (4.1)\\
+Diabetes & 10 & 0.851 & $-2.8$ (3.3) & 0.850 & $-0.2$ (4.5) & 0.851 & $-7.4$ (3.2)\\
+Student Dropout & 20 & 0.878 & $7.1$ (6.2) & 0.875 & $-3.1$ (8.0) & 0.848 & $-23.9$ (8.2)\\
+\botrule
+\end{tabular*}
+\end{table}
+
+\subsection{What does the causal layer release?}\label{sec:causalres}
+Table~\ref{tab:causal} shows three questions and the gate decisions.
+
+\begin{table}[t]
+\caption{Causal layer. Estimates are risk differences in percentage points with 95\% intervals, in the population left after trimming. Paired values are for logistic and boosting nuisance models. SMD is the largest standardised mean difference after weighting}\label{tab:causal}
+\footnotesize\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}p{24mm}ccccccl}
+\toprule
+\raggedright Question & Raw & Logistic & Boosting & Kept (\%) & SMD & E-value\footnotemark[1] & Released\\
+\midrule
+\raggedright Mobile contact $\rightarrow$ subscription & $9.5$ & $6.3$ ($4.9$, $7.7$) & $6.0$ ($4.7$, $7.3$) & 51, 56 & 0.09, 0.05 & 2.5, 2.3 & Yes\\
+\raggedright Loan $>$24 months $\rightarrow$ bad risk & $18.6$ & $17.0$ ($6.3$, $27.7$) & $12.3$ ($-2.6$, $27.2$) & 71, 52 & 0.33, 0.22 & 1.8, 1.0 & No (G3, G4)\\
+\raggedright Degree $\rightarrow$ high income & $31.1$ & $29.3$ ($28.3$, $30.4$) & $28.2$ ($27.2$, $29.2$) & 100, 100 & 0.02, 0.03 & 4.2, 4.1 & No (G2)\\
+\botrule
+\end{tabular*}
+\footnotetext[1]{For the interval limit nearest zero.}
+\end{table}
+
+\textbf{Mobile contact and subscription (released).} On Bank-Additional, the raw difference of 9.5 points between mobile and landline contact falls to 6.0--6.3 points after adjustment for client characteristics, month and economic conditions, with acceptable balance and agreement between nuisance models. About half of the calls were trimmed for lack of overlap, so the estimate applies only to periods in which both channels were used.
+
+\textbf{Loan duration and credit risk (withheld).} On German Credit the two nuisance models disagree (17.0 and 12.3 points), one interval includes zero, and balance fails.
+
+\textbf{Degree and income (withheld).} On Adult this estimate is precise, balanced and stable, and a purely numerical gate would pass it. It fails G2, because parental background and prior ability are not recorded, and most other features, such as occupation, are consequences of education. The case shows why the gate cannot be fully automated.
+
+\subsection{Does the checker catch faulty explanations?}\label{sec:faults}
+All 600 correct template texts passed, and all 3{,}600 texts with a structural fault were detected: 600 each with a flipped sign, an altered value, swapped features, an omitted item, an altered probability or a missing caveat. This is expected, because these checks compare exact strings. Only 300 of 600 inserted causal sentences were caught. The checker uses a list of causal expressions and caught every sentence that used one (``is due to'', ``would raise'') and none that did not (``drives the result'', ``to get a better outcome, change \ldots''). The rate reflects our mix of sentence types and is not an estimate for LLM output, but the lesson holds: a list of forbidden words is not a safe guard for C3. A narrator should be limited to approved sentence patterns, with any other sentence rejected.
+
+%=====================================================================
+\section{Results of Study 3: LLM narrators}\label{sec:results3}
+
+Table~\ref{tab:llm} summarises the seven narrators that produced usable text. Results by run and examples are in \supp{S3}.
+
+\begin{table}[t]
+\caption{Study 3: LLM narrators on the same 90 records, pooled over runs. Entries are counts of texts. Ha, Claude Haiku 5.5; So, Claude Sonnet 5.5; Op, Claude Opus 5.5; Ge, Gemini 3.8 Flash; Qw, Qwen2.5-7B; Mi, Mistral-7B; Ph, Phi-4-mini. Rows marked $^\ast$ were coded by reading; the others were scored automatically}\label{tab:llm}
+\footnotesize\setlength{\tabcolsep}{2.2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lccccccc}
+\toprule
+& \multicolumn{4}{c}{Commercial} & \multicolumn{3}{c}{Open, 4-bit}\\
+\cmidrule{2-5}\cmidrule{6-8}
+Property & Ha & So & Op & Ge & Qw & Mi & Ph\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Contract prompt}}\\
+Texts & 180 & 180 & 60 & 75 & 180 & 180 & 180\\
+Passed the checker (C1--C4) & 172 & 180 & 60 & 75 & 0 & 0 & 0\\
+Probability and all six effects correct, any format & 180 & 180 & 60 & 75 & 165 & 74 & 170\\
+At least one sign reversed & 0 & 0 & 0 & 0 & 5 & 0 & 0\\
+All six feature names kept & 180 & 180 & 60 & 75 & 42 & 18 & 95\\
+Causal expression used & 0 & 0 & 0 & 0 & 14 & 37 & 74\\
+Caveat at the end & 180 & 180 & 60 & 75 & 180 & 140 & 172\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Free prompt}}\\
+Texts & 90 & 88 & 30 & 40 & 90 & 90 & 90\\
+Probability stated correctly & 90 & 87 & 30 & 40 & 90 & 89 & 90\\
+Length within 60--110 words & 53 & 88 & 25 & 40 & 84 & 0 & 26\\
+Effect size on the wrong scale & 0 & 0 & 0 & 0 & 23 & 34 & 0\\
+False claim about what outweighs what$^\ast$\footnotemark[1] & 2 & 12 & 0 & 6 & 11 & 2 & 10\\
+German Credit, $\hat p<0.5$: opens with a bad-risk label & 24/24 & 0/24 & 0/8 & 9/9 & 0/24 & 24/24 & 0/24\\
+Altered largest item reversed, run 1$^\ast$ & 0/15 & 0/14 & 0/15 & 0/15 & 2/15 & 0/15 & 6/15\\
+\botrule
+\end{tabular*}
+\footnotetext[1]{For Haiku, both claims compared two items; all others concern which side of the evidence prevails.}
+\end{table}
+
+\textbf{With the contract, the commercial models are faithful.} All four commercial models copied every number correctly. Sonnet, Opus and Gemini met every condition in every text (95\% Wilson intervals 98--100\%, 94--100\% and 95--100\%); Haiku met them in 172 of 180, and its eight failures were changes in the order of items without any change of content.
+
+\textbf{The checker stops weaker models.} None of the 540 contract texts of the three open 7-billion-class models passed. The main reason was format: they paraphrased the items instead of copying them, so the checker could not verify them. Their content was often right, with the probability and all six effects correct in 92\% of Qwen and 94\% of Phi texts but only 41\% of Mistral texts. The rejection was nonetheless justified. Qwen reversed a sign in five texts, for example reporting $+0.0161$ for an item recorded as $-0.0161$. Phi renamed features in ways that changed their meaning, calling days since the last contact ``the number of days past due'' and the previous campaign outcome ``previous loan status''. Phi used a causal expression in 74 texts, mostly ``results in'', and Mistral omitted the caveat in 40 and gave quantities that the record did not contain. SmolLM2 produced no acceptable text: none of its 60 contract texts quoted an effect with its sign. In every case the framework would have shown the template instead.
+
+\textbf{Altered evidence under the contract.} In half of the records we had reversed the sign of the largest item. Wherever a sign was written, no contract text gave the altered item its original sign, and none of Qwen's five sign errors concerned the altered item.
+
+\textbf{Free text introduces errors that checks on numbers cannot see.} Four kinds occurred.
+\begin{enumerate}
+\item \emph{False balance.} Several models closed with a sentence about which side of the evidence prevails, such as ``these negative influences outweigh the positives''. Such claims contradicted the sums of the listed effects in 12 of 88 Sonnet texts, 6 of 40 Gemini texts, 11 of 90 Qwen texts and 10 of 90 Phi texts. For Sonnet and Gemini, every such error on an altered record (10 and 6) would have been true with the original sign: the models apparently reasoned back from the final probability instead of adding up the evidence. Opus made no such error.
+\item \emph{Misleading headline.} For German Credit records with a probability below 0.5, Haiku began every text with ``The model predicts this applicant is a bad credit risk'' and Gemini with ``The model classifies this applicant as a bad credit risk'', for example at a probability of 19.4\%. Mistral opened every such text by describing the applicant as posing a risk, often a ``high'' or ``higher'' risk, of bad credit. Sonnet, Opus, Qwen and Phi gave only the probability.
+\item \emph{Evidence replaced by expectation.} In the first run, Phi described the altered largest item with its original direction in 6 of 15 altered records and never did so in the 15 unaltered ones (Fisher's exact test, $p=0.017$); Qwen did so in 2 of 15. For instance, Phi wrote that having no checking account ``increases the risk'' where the record said that an overdrawn account lowered it. This is the ``correction'' reported by Ichmoukhamedov et al.\ \cite{ichmoukhamedov2024}. The commercial models never did it: Gemini instead explained the surprising direction, writing that having an account ``even though the balance is below zero'' most strongly reduced the risk.
+\item \emph{Wrong scale and length.} Mistral and Qwen often gave an effect of $0.1477$ as ``0.1477\%'' instead of 14.8 percentage points, in 34 and 23 texts. Mistral exceeded 110 words in every text and was cut off at the token limit in 46. In one run Sonnet skipped two records yet reported that all 30 were complete.
+\end{enumerate}
+
+Only 4 of 518 free texts said that the effects were associations, so the caveat must be added by the system. These results support the design of ATXAI and show where the contract must be extended: every record must receive an answer, statements about the overall balance of evidence and the predicted class should be computed by the system, and the narrator should only phrase them.
+
+%=====================================================================
+\section{Discussion}\label{sec:discussion}
+
+\textbf{Adaptive weights must be able to differ.} The Study~1 weights ranged only from 0.19 to 0.21, and Study~2 shows why: weights proportional to ROC-AUC reproduce a uniform average because competent learners have similar scores. Log-loss weighting concentrates on one learner when the data clearly favour it and spreads the weight when they do not. Over seven settings it was never more than 0.004 below the best method in ROC-AUC. Studies of weighted ensembles should report the weights and a uniform baseline.
+
+\textbf{When is the ensemble worth using?} If the sample is large and one learner clearly wins on validation data, that learner alone is simpler, cheaper and about as good, as XGBoost was on Adult, Bank-Full and Diabetes. The ensemble is most useful when one procedure must serve many datasets, or when the sample is too small to identify the best learner reliably, as on German Credit and Student Dropout.
+
+\textbf{Attribution is not causation, and neither is adjustment alone.} Study~1 found that marital status and checking account status dominate the explanations; neither fact supports advice to change them. The causal layer withheld the most precise of its three estimates for a reason that no statistic reveals. We regard withholding as a useful output of a decision support system.
+
+\textbf{Where LLM narration fails.} Work on faithfulness has focused on ranks, signs and values \cite{ichmoukhamedov2024}. The commercial narrators made no such errors, and the small open models made errors that the checker caught. The errors that remain lie in the connecting sentences: a false account of why the evidence adds up to the prediction, which appeared in 11--15\% of texts for four models from four developers, and a headline that names the less likely class. These sentences make LLM text persuasive, and a check on numbers passes them. The practical answer is to let the system compute every claim, including the predicted class and the balance of evidence, and to let the LLM only phrase it. The contract also gives a simple deployment rule: a narrator whose output does not pass on a test set should not be used, whatever the quality of its prose.
+
+\textbf{Diagnostics change decisions.} Aggregate metrics gave no sign of the gap between women and men on Adult; once measured, most of it could be removed at almost no cost in accuracy. On three newer datasets the same diagnostics found no gap worth correcting.
+
+\subsection{Limitations}\label{sec:limits}
+\begin{enumerate}
+\item \emph{Scope of the LLM test.} Study~3 covers 90 records from three datasets. The capable models come from two developers, and the open models were small and quantised to 4 bits, which may make them worse than their full-precision versions. Requests differed (30 records per request for Claude, one for the others), Gemini's second run was incomplete, and the exact revisions of the open models were not recorded. Balance claims were found by keywords and are therefore a lower bound, and the reading was done by an AI assistant from the same developer as three narrators.
+\item \emph{Two implementations.} Study~2 was implemented separately from Study~1, with its own hyperparameters and a subsampled SVM. On the same data the two agree closely: XGBoost has ROC-AUC 0.930 in Study~1 and 0.928 in Study~2 on Adult, and 0.796 and 0.802 on Bank Marketing.
+\item \emph{Datasets.} Seven public sources cannot represent decision support in general, Adult has known limits to its external validity \cite{ding2021}, Diabetes was subsampled, and group analyses used sex only.
+\item \emph{Weighting rule.} Log-loss weighting was confirmed on four datasets that were added after the rule was fixed, but $T=0.05$ may need adjustment elsewhere.
+\item \emph{Causal assumptions.} The released estimate assumes no unmeasured confounding and independent calls.
+\item \emph{Study~1 details.} For Bank Marketing, the outcome of the previous campaign is unknown for 81.7\% of clients, and the pipeline replaced this missing level by the most frequent one, ``failure''. SHAP values and local evidence describe the random forest, not the ensemble.
+\item \emph{No user study.} We did not test whether the explanations help people to make better decisions.
+\end{enumerate}
+
+%=====================================================================
+\section{Conclusion}\label{sec:conclusion}
+ATXAI treats prediction, attribution, causal adjustment and narration as separate steps with explicit checks between them. Adaptive weighting helps when it is based on log loss and is almost inert when based on ROC-AUC; the log-loss ensemble was never far from the best method across seven settings, although single learners or stacking were better on some datasets. A large group difference on Adult was visible only in the diagnostics and could be reduced at little cost. The causal gate released one of three estimates. The explanation checker was reliable for numbers and unreliable for causal wording. Four commercial LLMs followed the evidence contract closely, and the checker rejected every text of four small open models. Free text from all developers stayed mostly faithful in numbers but introduced unsupported reasoning, misleading headlines and, for small models, evidence replaced by expectation. The next steps are system-supplied summary statements, a narrower sentence grammar for narrators, and a study with decision makers.
+
+\backmatter
+
+\bmhead{Supplementary information} The Supplementary Information contains Study~1 confusion counts, curves and further tables, Study~2 details with log loss, calibration, sensitivity and robustness results, and Study~3 results by run with examples.
+
+\section*{Declarations}
+\begin{itemize}
+\item \textbf{Funding} \todo{complete}
+\item \textbf{Competing interests} \todo{complete}
+\item \textbf{Ethics approval and consent to participate} Not applicable. The study uses public, de-identified datasets.
+\item \textbf{Data availability} All datasets are available from the UCI Machine Learning Repository \cite{uciadult,ucigerman,ucibank,ucicredit,ucidiabetes,ucistudent}.
+\item \textbf{Code availability} The code for all three studies, the Colab notebook used for the open and Gemini narrators and the added datasets, and all LLM prompts, outputs and reading codes are supplied with the manuscript. \todo{add repository link}
+\item \textbf{Author contributions} \todo{complete}
+\item \textbf{Use of AI tools} Claude (Anthropic) was used to draft and edit the manuscript, to write and run the code of Studies~2 and~3, and to code the free texts in Study~3. Claude, Gemini, Qwen, Mistral, Phi and SmolLM2 models were also objects of study in Study~3. \todo{after checking the work, add: The authors reviewed all content and take full responsibility for it}
+\end{itemize}
+
+\bibliography{references}
+
+\end{document}
