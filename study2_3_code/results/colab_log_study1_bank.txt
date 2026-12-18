@@ -1,0 +1,9 @@
+LogisticRegression                  ROC-AUC 0.7575  largest difference from published 0.00000
+RandomForest                        ROC-AUC 0.7889  largest difference from published 0.00000
+ExtraTrees                          ROC-AUC 0.7606  largest difference from published 0.00000
+XGBoost                             ROC-AUC 0.7964  largest difference from published 0.00000
+SVM_RBF                             ROC-AUC 0.7803  largest difference from published 0.00000
+Proposed_ATXAI_Adaptive_Ensemble    ROC-AUC 0.7893  largest difference from published 0.00000
+weights {'LogisticRegression': np.float64(0.194), 'RandomForest': np.float64(0.2027), 'ExtraTrees': np.float64(0.1984), 'XGBoost': np.float64(0.2047), 'SVM_RBF': np.float64(0.2002)}
+
+exit code 0

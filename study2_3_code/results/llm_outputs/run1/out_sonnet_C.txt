@@ -1,0 +1,83 @@
+### R01
+The model thinks this client is unlikely to subscribe to a term deposit, with only an 8.6% chance, so it leans fairly firmly toward "no". The biggest push upward came from very low interest rates in the market (the euribor3m rate), and from a weak job market indicator, which both raised the chance. Pulling the other way, and more strongly overall, were a low consumer price index, low consumer confidence, a previous marketing contact that did not work out, and the client's high school education. Together the downward factors outweigh the upward ones.
+
+### R02
+The model predicts this person is unlikely to earn more than $50K a year, giving it just an 8.2% chance, so it is quite confident in "no". Several factors pulled the chance down: being married but living apart from a spouse, having only a few years of schooling (4 years, with education listed as 7th to 8th grade), and not being in a family relationship role such as husband. Working in transport and moving jobs, plus working 45 hours a week, nudged the chance up, but those boosts were too small to change the overall picture.
+
+### R07
+The model predicts this person is unlikely to earn more than $50K a year, with only a 10.2% chance, so it is fairly confident in "no". The biggest factor was working in other services, which pulled the chance down compared with a typical professional role. Being just 18 years old also lowered it, as did a relatively low level of schooling (11th grade). Working 35 hours a week made a tiny downward difference, while one small background factor nudged it up very slightly. Overall, almost everything points the same direction.
+
+### R08
+The model predicts this person probably earns more than $50K a year, with an 81.0% chance, roughly 81%, so it is fairly confident. The strongest upward signal is the Master's degree, though the model's separate years-of-schooling figure pulled the chance down, so the two education items partly cancel each other. Being 46 years old helped push the chance up. Coming from the Philippines and working in tech support lowered it somewhat. Being Asian-Pacific Islander made almost no difference. Overall the upward factors clearly win out.
+
+### R09
+The model thinks this client is unlikely to subscribe to a term deposit, with only a 10.2% chance, so it leans toward "no". The one clear positive was a fairly long phone call of 360 seconds, which raised the chance. Several things pulled it down: the call happening on a Wednesday, a slightly higher employment variation rate, a high school education, being single, and a slightly higher number of people employed. None of these downward pushes is huge, but together they outweigh the long call.
+
+### R14
+The model thinks this client is unlikely to subscribe to a term deposit, with a 14.1% chance, so it leans toward "no" with moderate confidence. Low market interest rates (euribor3m) and a weak employment variation rate pushed the chance up. Pulling it down were a low consumer price index, the client's credit default status being unknown, a previous marketing contact that failed, and a high school education. The downward pushes, taken together, were stronger than the upward ones, leaving the final chance low.
+
+### R15
+The model predicts this applicant is probably not a bad credit risk, since the chance of a bad outcome is only 19.4%, so it leans toward "good". Having a critical account history, owning a telephone, and being 36 years old all lowered the risk estimate. On the other side, savings of 1000 DM or more, a checking account balance of 200 DM or more, and being a divorced male pushed the risk up compared with a typical applicant. Interestingly, the high savings and checking balance raised the estimate here, but the downward factors still win.
+
+### R20
+The model thinks this client is fairly unlikely to subscribe to a term deposit, with a 22.0% chance, so it leans toward "no" without great certainty. A long call of 362 seconds and a weak employment variation rate pushed the chance up. Pulling it down more strongly were a low consumer price index, a previous marketing attempt that failed, low market interest rates, and low consumer confidence. The downward pushes added up to more than the upward ones, leaving the chance below one in four.
+
+### R21
+The model thinks this client is fairly likely to subscribe to a term deposit, with a 69.2% chance, so it leans toward "yes". Several things raised the chance: a low number of people employed in the economy, the call taking place in June, low market interest rates, and a reasonably long call of 209 seconds. The employment variation rate, which is very low, pulled the chance down strongly, and so did the professional course education. Even so, the upward factors together are clearly larger.
+
+### R22
+The model predicts this person probably earns more than $50K a year, with an 83.4% chance, so it is quite confident in "yes". Having a Bachelor's degree, working 60 hours a week, and being 49 years old all pushed the chance up. The model's years-of-schooling figure, working in sales, and a small background factor pulled it down a bit. The education items partly cancel each other, but the long working week and degree keep the overall prediction high.
+
+### R27
+The model predicts this person is unlikely to earn more than $50K a year, with a 23.6% chance, so it leans toward "no" but not with great certainty. Being divorced gave a large boost compared with a typical married person, and more years of schooling and a small capital gain also helped. Pulling the chance down were working only 15 hours a week, not being in a family relationship role like husband, and being 29 years old. The downward factors together outweigh the boosts.
+
+### R31
+The model predicts this applicant is more likely a good credit risk, with a 34.7% chance of being a bad risk, so it leans toward "good" with moderate confidence. The biggest factor is a checking account that is overdrawn (below 0 DM), which pushed the risk up considerably. Several things lowered the risk: a short loan of 12 months, savings of 500 to 1000 DM, owning real estate, and seven or more years in the current job. Being a married man raised the risk slightly.
+
+### R35
+The model predicts this applicant is more likely a good credit risk, with a 35.9% chance of being a bad risk, so it leans toward "good" but not strongly. A very short loan of 6 months and an overdrawn checking account (below 0 DM) both pushed the risk up, as did a new car purchase and under one year in the current job. Owning real estate and having a telephone pulled the risk down. The upward and downward forces are fairly balanced, which is why the estimate is not extreme.
+
+### R38
+The model predicts this applicant is more likely a good credit risk, with a 29.3% chance of being a bad risk, so it leans toward "good". The biggest push up in risk came from a checking account with 0 to 200 DM, followed by renting a home and borrowing for furniture. Pulling the risk down were a critical account history, a short loan of 12 months, and a low instalment rate of 1. The downward factors are a little stronger, leaving the risk below one in three.
+
+### R39
+The model thinks this client is slightly more likely than not to subscribe to a term deposit, with a 51.5% chance, so it is close to a coin toss. A very low employment variation rate gave the biggest boost, along with the call being in June, a low number of people employed, and the client being 27 years old. A very short call of just 96 seconds pulled the chance down strongly, and a low consumer price index lowered it a little. The result is almost evenly balanced.
+
+### R40
+The model thinks this client is unlikely to subscribe to a term deposit, with a 14.4% chance, so it leans toward "no". A long call of 485 seconds was the one strong factor in favor, raising the chance. Pulling it down were contact by landline telephone instead of mobile, slightly higher consumer confidence, a professional course education, a slightly higher consumer price index, and the call being on a Tuesday. The downward factors, mainly the telephone contact, outweigh the long call.
+
+### R41
+The model thinks this client is fairly unlikely to subscribe to a term deposit, with a 27.9% chance, so it leans toward "no". The only strong upward factor was the contact month, April. Pulling the chance down were the employment variation rate, a high school education, low market interest rates, a low consumer price index, and working in services. These downward factors together are larger than the upward one, leaving the chance well under one in three.
+
+### R45
+The model thinks this client is unlikely to subscribe to a term deposit, with a 13.7% chance, so it leans toward "no" with fair confidence. Low market interest rates and a low consumer price index were the two biggest factors, both pulling the chance down. Low consumer confidence also lowered it. A weak employment variation rate, the call being on a Monday, and the client having no housing loan nudged the chance up a little, but not enough to offset the downward factors.
+
+### R49
+The model predicts this person probably earns more than $50K a year, with an 81.1% chance, so it is fairly confident in "yes". By far the largest factor was a capital loss of 1887, which raised the chance a lot, as did being 57 years old. Pulling it down a little were coming from Trinidad and Tobago, being Black, a slightly lower number of years of schooling, and working in tech support. These small negatives are well outweighed by the capital loss factor.
+
+### R55
+The model predicts this applicant is more likely a good credit risk, with a 43.0% chance of being a bad risk, so it is somewhat uncertain and leans slightly toward "good". A large loan of 11,590, a long 48-month term, and other instalment plans with a bank pushed the risk up. A critical account history, a used car purchase, and savings of 100 to 500 DM pulled it down. The two sides are fairly close, so this one is a borderline case.
+
+### R58
+The model predicts this applicant is more likely a good credit risk, with a 33.4% chance of being a bad risk, so it leans toward "good". Borrowing for a new car, having 4 to 7 years in the current job, and having unknown or no savings all lowered the risk. Being a woman who is not single, being 25 years old, and holding property in a savings agreement or insurance raised it. The downward factors together are somewhat stronger than the upward ones.
+
+### R60
+The model predicts this person is very unlikely to earn more than $50K a year, with only a 4.0% chance, so it is very confident in "no". The biggest factor by far was never having been married, which pulled the chance down strongly. Being listed as another relative, working in administrative clerical work, being female, and being 30 years old all lowered it further. A capital loss of 1974 pushed the chance up slightly, but not nearly enough to matter.
+
+### R62
+The model predicts this person is unlikely to earn more than $50K a year, with a 16.8% chance, so it leans toward "no". Never having been married was the dominant factor, pulling the chance down strongly. Being female, being 29 years old, and not being in a family relationship role like husband also lowered it. A Bachelor's degree and more years of schooling pushed the chance up somewhat, but not enough to outweigh the downward factors.
+
+### R73
+The model predicts this applicant is very likely a bad credit risk, with an 88.1% chance, so it is quite confident in "bad". A long 48-month loan, a loan amount of 7,119, no credits taken before, living in free housing, and owning no known property all pushed the risk up. An overdrawn checking account (below 0 DM) pulled the risk down a lot, which is surprising, but the many upward factors still dominate.
+
+### R80
+The model predicts this applicant is more likely a bad credit risk, with a 60.8% chance, so it leans toward "bad" with moderate confidence. All credits at this bank being paid and a furniture loan pushed the risk up. An overdrawn checking account (below 0 DM) strongly lowered the risk, along with 4 to 7 years in the current job, a moderate loan of 3,552, and being 27 years old. The upward factors still leave the overall risk above one half.
+
+### R81
+The model predicts this applicant is more likely a good credit risk, with a 28.5% chance of being a bad risk, so it leans toward "good". Being a woman who is not single, borrowing for appliances, being 24 years old, and having under one year in the current job all raised the risk. Unknown or no savings and a short 15-month loan lowered it. The downward factors win overall, leaving the risk below one in three.
+
+### R82
+The model predicts this applicant is more likely a good credit risk, with a 29.6% chance of being a bad risk, so it leans toward "good". A loan of 4,151, holding two existing credits, a furniture purchase, and property in a savings agreement or insurance all pushed the risk up slightly. A history of past payment delays and a 24-month loan term lowered it. None of the factors is very large, so the picture is mixed.
+
+### R84
+The model thinks this client is more likely than not to subscribe to a term deposit, with a 59.0% chance, so it leans toward "yes" with moderate confidence. A low number of people employed, the call being in June, and a call length of 239 seconds raised the chance. The employment variation rate, which is very low, pulled it down strongly, and a high school education and a low consumer price index lowered it further. The upward factors are somewhat stronger overall.

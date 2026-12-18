@@ -1,0 +1,89 @@
+### R03
+The model gives a 19.3% probability that the client subscribes to a term deposit. The largest item is cons.price.idx: probability change +0.0971, followed by emp.var.rate: probability change +0.0761, pdays: probability change +0.0719, and poutcome: probability change +0.0604. euribor3m: probability change -0.0579 works in the opposite direction, and day_of_week: probability change +0.0402 adds a smaller contribution. These are associations in the fitted model, not proof of causal effects.
+
+### R04
+The model gives a 47.5% probability that income is above $50K a year. The largest item is marital-status: probability change -0.2292, which works against the prediction. education-num: probability change +0.1797 and occupation: probability change +0.1166 add the most support, followed by hours-per-week: probability change +0.1148 and education: probability change +0.1057. sex: probability change -0.0265 is the smallest item. These are associations in the fitted model, not proof of causal effects.
+
+### R05
+The model gives a 5.9% probability that income is above $50K a year. occupation: probability change -0.0729 is the largest item and lowers the prediction, while hours-per-week: probability change +0.0458 pushes it up. marital-status: probability change -0.0429, education-num: probability change -0.0425, sex: probability change -0.0190, and native-country: probability change -0.0104 all work in the downward direction. These are associations in the fitted model, not proof of causal effects.
+
+### R06
+The model gives a 6.0% probability that income is above $50K a year. marital-status: probability change +0.2655 is by far the largest item and raises the prediction, which is offset by occupation: probability change -0.0552, age: probability change -0.0522, and relationship: probability change -0.0401. education-num: probability change +0.0226 and education: probability change +0.0096 add smaller support. These are associations in the fitted model, not proof of causal effects.
+
+### R10
+The model gives a 39.4% probability that the client is a bad credit risk. checking account status: probability change +0.2135 is the largest item and raises the prediction, while other debtors: probability change -0.1396 lowers it. age: probability change +0.0522 adds further support, and years in current job: probability change -0.0470 works the other way. personal status and sex: probability change +0.0349 and instalment rate: probability change +0.0301 complete the list. These are associations in the fitted model, not proof of causal effects.
+
+### R11
+The model gives a 55.2% probability that the client is a bad credit risk. checking account status: probability change -0.2241 and other debtors: probability change -0.1560 are the two largest items and both lower the prediction. credit history: probability change +0.0606, personal status and sex: probability change +0.0576, number of existing credits: probability change +0.0440, and loan amount: probability change +0.0426 all add support. These are associations in the fitted model, not proof of causal effects.
+
+### R12
+The model gives a 52.6% probability that the client is a bad credit risk. checking account status: probability change -0.2106 is the largest item and lowers the prediction, while loan purpose: probability change +0.1499 raises it. instalment rate: probability change -0.0904 and savings: probability change -0.0839 also work downward. age: probability change +0.0782 and personal status and sex: probability change +0.0769 add upward support. These are associations in the fitted model, not proof of causal effects.
+
+### R13
+The model gives a 33.6% probability that the client is a bad credit risk. checking account status: probability change +0.1253 is the largest item and raises the prediction, which is partly offset by loan duration in months: probability change -0.1236. credit history: probability change +0.0713 adds support, while telephone: probability change -0.0489 lowers it. number of existing credits: probability change +0.0243 and years in current job: probability change +0.0219 complete the list. These are associations in the fitted model, not proof of causal effects.
+
+### R16
+The model gives a 3.8% probability that income is above $50K a year. marital-status: probability change -0.1311 is the largest item and lowers the prediction, and occupation: probability change -0.0448, relationship: probability change -0.0278, sex: probability change -0.0221, and age: probability change -0.0182 all work in the same direction. fnlwgt: probability change +0.0051 is the only item that raises the prediction, and only slightly. These are associations in the fitted model, not proof of causal effects.
+
+### R17
+The model gives an 86.7% probability that income is above $50K a year. capital-loss: probability change -0.1986 is the largest item and lowers the prediction, while native-country: probability change -0.0776 also works downward. education-num: probability change +0.0656 is the main item that raises it. age: probability change -0.0126, education: probability change +0.0097, and fnlwgt: probability change -0.0007 complete the list. These are associations in the fitted model, not proof of causal effects.
+
+### R18
+The model gives an 8.9% probability that income is above $50K a year. education-num: probability change -0.1882 is the largest item and lowers the prediction, followed by occupation: probability change -0.1162, native-country: probability change -0.0570, and education: probability change -0.0424. age: probability change -0.0158 and fnlwgt: probability change -0.0010 are smaller items that also work downward. Every item in this list moves the prediction in the same direction. These are associations in the fitted model, not proof of causal effects.
+
+### R19
+The model gives a 53.0% probability that the client is a bad credit risk. checking account status: probability change +0.2956 is the largest item and raises the prediction, while loan duration in months: probability change -0.1662 and instalment rate: probability change -0.0523 lower it. loan amount: probability change +0.0375 and personal status and sex: probability change +0.0291 add support. years at current address: probability change -0.0153 is the smallest item. These are associations in the fitted model, not proof of causal effects.
+
+### R23
+The model gives an 88.8% probability that the client subscribes to a term deposit. emp.var.rate: probability change +0.2760 is the largest item, followed by duration: probability change +0.2084, euribor3m: probability change +0.1705, and nr.employed: probability change +0.1679, all of which raise the prediction. day_of_week: probability change -0.0244 and housing: probability change -0.0228 are small items that work in the opposite direction. These are associations in the fitted model, not proof of causal effects.
+
+### R24
+The model gives a 10.8% probability that the client is a bad credit risk. credit history: probability change +0.0682 and loan purpose: probability change +0.0444 are the main items raising the prediction, along with personal status and sex: probability change +0.0438. years in current job: probability change -0.0332, savings: probability change -0.0320, and loan duration in months: probability change -0.0320 work in the downward direction. These are associations in the fitted model, not proof of causal effects.
+
+### R25
+The model gives a 20.8% probability that the client subscribes to a term deposit. euribor3m: probability change -0.1799 and cons.price.idx: probability change -0.1707 are the two largest items, and both lower the prediction. emp.var.rate: probability change +0.0977 and duration: probability change +0.0634 raise it. cons.conf.idx: probability change -0.0477 and education: probability change -0.0471 work downward. These are associations in the fitted model, not proof of causal effects.
+
+### R26
+The model gives a 29.2% probability that income is above $50K a year. marital-status: probability change +0.2507 is the largest item and raises the prediction, followed by capital-loss: probability change +0.1683. age: probability change -0.0785 is the main item lowering it. education: probability change +0.0589, occupation: probability change +0.0318, and workclass: probability change +0.0261 add smaller support. These are associations in the fitted model, not proof of causal effects.
+
+### R28
+The model gives a 28.0% probability that the client subscribes to a term deposit. duration: probability change +0.2165 is the largest item and raises the prediction, and month: probability change +0.0564 adds further support. emp.var.rate: probability change -0.0420 works in the opposite direction. cons.price.idx: probability change +0.0138, marital: probability change -0.0103, and campaign: probability change +0.0046 complete the list. These are associations in the fitted model, not proof of causal effects.
+
+### R29
+The model gives a 28.2% probability that the client subscribes to a term deposit. duration: probability change -0.1404 and cons.price.idx: probability change -0.1297 are the largest downward items. pdays: probability change +0.1180, poutcome: probability change +0.1041, and emp.var.rate: probability change +0.1011 push the prediction up. euribor3m: probability change -0.1043 also works downward. These are associations in the fitted model, not proof of causal effects.
+
+### R30
+The model gives a 92.2% probability that the client subscribes to a term deposit. duration: probability change -0.2435 is the largest item and lowers the prediction, but it is outweighed by emp.var.rate: probability change +0.1243, euribor3m: probability change +0.1207, and nr.employed: probability change +0.0910. month: probability change +0.0190 and cons.price.idx: probability change +0.0084 add smaller support. These are associations in the fitted model, not proof of causal effects.
+
+### R32
+The model gives a 3.6% probability that the client is a bad credit risk. credit history: probability change +0.0736 is the largest item and raises the prediction. age: probability change -0.0115, loan duration in months: probability change -0.0112, and property: probability change -0.0100 work downward. number of existing credits: probability change +0.0081 adds a small upward push, and years at current address: probability change -0.0043 is the smallest item. These are associations in the fitted model, not proof of causal effects.
+
+### R33
+The model gives a 3.9% probability that the client subscribes to a term deposit. marital: probability change +0.0586 is the largest item and raises the prediction, and day_of_week: probability change +0.0180 and housing: probability change +0.0138 add smaller support. nr.employed: probability change -0.0303, emp.var.rate: probability change -0.0161, and cons.price.idx: probability change -0.0112 work in the downward direction. These are associations in the fitted model, not proof of causal effects.
+
+### R34
+The model gives an 11.7% probability that the client subscribes to a term deposit. Every item in this list lowers the prediction. duration: probability change -0.0902 is the largest, followed by marital: probability change -0.0390, education: probability change -0.0323, and emp.var.rate: probability change -0.0323. euribor3m: probability change -0.0262 and job: probability change -0.0252 are the smallest items. These are associations in the fitted model, not proof of causal effects.
+
+### R36
+The model gives a 33.4% probability that the client is a bad credit risk. checking account status: probability change -0.2397 is the largest item and lowers the prediction. job type: probability change -0.0707, telephone: probability change -0.0588, loan duration in months: probability change -0.0486, savings: probability change -0.0449, and years at current address: probability change -0.0411 also work downward, so the listed items together move the prediction in one direction. These are associations in the fitted model, not proof of causal effects.
+
+### R37
+The model gives an 11.4% probability that the client subscribes to a term deposit. euribor3m: probability change -0.1671 and cons.price.idx: probability change -0.1462 are the two largest items, and default: probability change -0.0974 also lowers the prediction. emp.var.rate: probability change +0.0562 and duration: probability change +0.0558 raise it. cons.conf.idx: probability change -0.0362 is the smallest item and works downward. These are associations in the fitted model, not proof of causal effects.
+
+### R42
+The model gives a 28.2% probability that the client is a bad credit risk. credit history: probability change -0.1355 is the largest item and lowers the prediction, while loan purpose: probability change +0.1324 raises it. personal status and sex: probability change +0.0565 adds further support. loan amount: probability change -0.0395 works downward, and property: probability change +0.0285 and years in current job: probability change +0.0218 add smaller upward contributions. These are associations in the fitted model, not proof of causal effects.
+
+### R43
+The model gives a 34.1% probability that the client subscribes to a term deposit. emp.var.rate: probability change -0.1852 is the largest item and lowers the prediction, but duration: probability change +0.1837 nearly offsets it. euribor3m: probability change -0.0952 and cons.price.idx: probability change -0.0824 also work downward. month: probability change +0.0614 raises the prediction, and job: probability change -0.0576 lowers it. These are associations in the fitted model, not proof of causal effects.
+
+### R44
+The model gives a 6.3% probability that the client subscribes to a term deposit. contact: probability change +0.0517 is the largest item and raises the prediction, followed by duration: probability change +0.0396. cons.price.idx: probability change -0.0211 and cons.conf.idx: probability change -0.0148 work downward. marital: probability change +0.0112 adds a small upward push, and day_of_week: probability change -0.0054 is the smallest item. These are associations in the fitted model, not proof of causal effects.
+
+### R46
+The model gives a 30.0% probability that income is above $50K a year. marital-status: probability change +0.2114 is the largest item and raises the prediction, followed by age: probability change +0.0832. relationship: probability change -0.0787 and education-num: probability change -0.0289 work downward. occupation: probability change +0.0166 adds a small upward push, and hours-per-week: probability change -0.0085 is the smallest item. These are associations in the fitted model, not proof of causal effects.
+
+### R47
+The model gives a 9.7% probability that income is above $50K a year. marital-status: probability change -0.1891 is the largest item and lowers the prediction, and sex: probability change -0.0759 and relationship: probability change -0.0519 also work downward. hours-per-week: probability change -0.0380 and occupation: probability change -0.0155 add further downward pressure. age: probability change +0.0125 is the only item that raises the prediction, and only slightly. These are associations in the fitted model, not proof of causal effects.
+
+### R48
+The model gives a 14.4% probability that the client is a bad credit risk. loan duration in months: probability change -0.0917 is the largest item and lowers the prediction, while checking account status: probability change +0.0805 raises it. other debtors: probability change -0.0762 and property: probability change -0.0667 work downward. instalment rate: probability change -0.0081 is a small downward item, and years at current address: probability change +0.0033 is the smallest item, adding a slight upward push. These are associations in the fitted model, not proof of causal effects.

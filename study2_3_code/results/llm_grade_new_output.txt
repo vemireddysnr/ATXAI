@@ -1,0 +1,66 @@
+CONTRACT PROMPT (Table 8)
+         texts  passed  numbers_ok  sign_error  names_kept  causal  caveat
+Model                                                                     
+haiku      180     172         180           0         180       0     180
+sonnet     180     180         180           0         180       0     180
+opus        60      60          60           0          60       0      60
+gemini      75      75          75           0          75       0      75
+qwen       180       0         165           5          42      14     180
+mistral    180       0          74           0          18      37     140
+phi        180       0         170           0          95      74     172
+smollm2     60       0           0           0           3       3       0
+
+FREE PROMPT (Table 8)
+         texts  prob_ok  in_range  wrong_scale  association  false_claims
+Model                                                                    
+haiku       90       90        53            0            0             2
+sonnet      88       87        88            0            0            12
+opus        30       30        25            0            0             0
+gemini      40       40        40            0            0             6
+qwen        90       90        84           23            0            11
+mistral     90       89         0           34            3             2
+phi         90       90        26            0            1            10
+smollm2     30       26        10            1            0             0
+
+German Credit, p < 0.5, opens with a bad-risk label (new narrators)
+          sum  size
+Model             
+gemini     9     9
+mistral   24    24
+phi        0    24
+qwen       0    24
+
+Largest item in run 1 (G as recorded, R reversed, N not stated)
+ stated            G  N  R
+Model   Flipped          
+gemini  False    15  0  0
+        True     15  0  0
+mistral False    15  0  0
+        True     13  2  0
+phi     False    13  2  0
+        True      6  3  6
+qwen    False    15  0  0
+        True     10  3  2
+
+BY RUN (Table S13)
+              numbers_ok  passed  free  in_range  wrong_scale  false_claims
+Model   Run                                                                
+gemini  run1          60      60    30        30            0             5
+        run2          15      15    10        10            0             1
+haiku   run1          60      54    30         9            0             0
+        run2          60      60    30        15            0             0
+        run3          60      58    30        29            0             2
+mistral run1          24       0    30         0           11             1
+        run2          25       0    30         0           10             0
+        run3          25       0    30         0           13             1
+opus    run1          60      60    30        25            0             0
+phi     run1          56       0    30        11            0             4
+        run2          58       0    30         9            0             2
+        run3          56       0    30         6            0             4
+qwen    run1          55       0    30        28            8             4
+        run2          54       0    30        29            7             6
+        run3          56       0    30        27            8             1
+smollm2 run1           0       0    30        10            1             0
+sonnet  run1          60      60    28        28            0             7
+        run2          60      60    30        30            0             2
+        run3          60      60    30        30            0             3

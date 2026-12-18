@@ -1,0 +1,89 @@
+### R50
+The model predicts that the client subscribes to a term deposit, with a 72.0% probability. The evidence, largest first, is as follows. duration: probability change -0.1681, then cons.price.idx: probability change -0.0839, then emp.var.rate: probability change +0.0720, then cons.conf.idx: probability change -0.0432, then job: probability change -0.0256, and finally day_of_week: probability change +0.0183. Each figure compares this client with a typical one. These are associations in the fitted model, not proof of causal effects.
+
+### R51
+The model predicts that the client subscribes to a term deposit, with a 79.2% probability. The evidence, largest first, is as follows. emp.var.rate: probability change -0.3812, then duration: probability change +0.2271, then nr.employed: probability change +0.1800, then euribor3m: probability change +0.1362, then cons.price.idx: probability change +0.1179, and finally month: probability change +0.0573. The first item is the largest in size and has a negative sign. These are associations in the fitted model, not proof of causal effects.
+
+### R52
+The model predicts that income is above $50K a year, with a 93.3% probability. The evidence, largest first, is as follows. capital-gain: probability change -0.1816, then workclass: probability change +0.0162, then education: probability change +0.0160, then education-num: probability change +0.0148, then occupation: probability change -0.0115, and finally hours-per-week: probability change +0.0083. Apart from the first item, the changes are small. These are associations in the fitted model, not proof of causal effects.
+
+### R53
+The model predicts that the client subscribes to a term deposit, with a 11.9% probability. The evidence, largest first, is as follows. cons.price.idx: probability change -0.0766, then euribor3m: probability change -0.0570, then duration: probability change +0.0489, then emp.var.rate: probability change +0.0489, then default: probability change +0.0267, and finally day_of_week: probability change +0.0125. All of these changes are modest in size. These are associations in the fitted model, not proof of causal effects.
+
+### R54
+The model predicts a bad credit risk, with a 46.6% probability. The evidence, largest first, is as follows. checking account status: probability change +0.2111, then loan purpose: probability change -0.1017, then credit history: probability change +0.1010, then housing: probability change +0.0829, then instalment rate: probability change -0.0825, and finally foreign worker: probability change -0.0822. Positive and negative items are mixed here. These are associations in the fitted model, not proof of causal effects.
+
+### R56
+The model predicts that income is above $50K a year, with a 4.4% probability. The evidence, largest first, is as follows. marital-status: probability change -0.2449, then occupation: probability change -0.0783, then relationship: probability change -0.0519, then age: probability change -0.0446, then education: probability change +0.0109, and finally fnlwgt: probability change -0.0031. Most items carry a negative sign. These are associations in the fitted model, not proof of causal effects.
+
+### R57
+The model predicts that the client subscribes to a term deposit, with a 23.2% probability. The evidence, largest first, is as follows. duration: probability change -0.1919, then default: probability change -0.0545, then age: probability change +0.0519, then month: probability change +0.0373, then emp.var.rate: probability change -0.0350, and finally campaign: probability change +0.0320. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R59
+The model predicts a bad credit risk, with a 31.4% probability. The evidence, largest first, is as follows. other debtors: probability change -0.1821, then checking account status: probability change +0.1521, then property: probability change -0.1281, then job type: probability change -0.0396, then personal status and sex: probability change +0.0115, and finally age: probability change +0.0100. The last three items are small. These are associations in the fitted model, not proof of causal effects.
+
+### R61
+The model predicts that income is above $50K a year, with a 4.2% probability. The evidence, largest first, is as follows. marital-status: probability change +0.1948, then relationship: probability change -0.0833, then occupation: probability change -0.0451, then capital-gain: probability change +0.0343, then age: probability change -0.0269, and finally education-num: probability change -0.0058. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R63
+The model predicts a bad credit risk, with a 30.3% probability. The evidence, largest first, is as follows. other instalment plans: probability change -0.1347, then loan purpose: probability change +0.0879, then years in current job: probability change -0.0819, then other debtors: probability change +0.0728, then credit history: probability change -0.0726, and finally loan duration in months: probability change -0.0613. The items are fairly close in size. These are associations in the fitted model, not proof of causal effects.
+
+### R64
+The model predicts a bad credit risk, with a 32.0% probability. The evidence, largest first, is as follows. checking account status: probability change +0.2107, then credit history: probability change -0.1400, then loan purpose: probability change -0.0774, then years in current job: probability change -0.0619, then housing: probability change +0.0500, and finally loan duration in months: probability change +0.0464. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R65
+The model predicts that income is above $50K a year, with a 92.6% probability. The evidence, largest first, is as follows. capital-gain: probability change +0.2740, then age: probability change -0.0231, then occupation: probability change +0.0133, then education: probability change +0.0102, then workclass: probability change +0.0047, and finally fnlwgt: probability change -0.0028. The first item is far larger than the rest. These are associations in the fitted model, not proof of causal effects.
+
+### R66
+The model predicts that the client subscribes to a term deposit, with a 31.6% probability. The evidence, largest first, is as follows. emp.var.rate: probability change -0.1918, then duration: probability change +0.1441, then euribor3m: probability change -0.1046, then cons.price.idx: probability change -0.0821, then poutcome: probability change -0.0787, and finally day_of_week: probability change -0.0774. Only one item has a positive sign. These are associations in the fitted model, not proof of causal effects.
+
+### R67
+The model predicts that income is above $50K a year, with a 46.2% probability. The evidence, largest first, is as follows. occupation: probability change +0.1733, then relationship: probability change +0.1153, then education-num: probability change -0.0600, then sex: probability change +0.0261, then fnlwgt: probability change -0.0170, and finally age: probability change +0.0113. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R68
+The model predicts a bad credit risk, with a 43.1% probability. The evidence, largest first, is as follows. checking account status: probability change +0.2696, then loan purpose: probability change +0.1398, then years in current job: probability change -0.1025, then loan amount: probability change +0.0377, then instalment rate: probability change -0.0174, and finally loan duration in months: probability change -0.0160. The last two items are small. These are associations in the fitted model, not proof of causal effects.
+
+### R69
+The model predicts that income is above $50K a year, with a 70.5% probability. The evidence, largest first, is as follows. workclass: probability change -0.0960, then occupation: probability change -0.0510, then age: probability change +0.0337, then fnlwgt: probability change -0.0304, then hours-per-week: probability change +0.0171, and finally education: probability change -0.0042. All of these changes are modest in size. These are associations in the fitted model, not proof of causal effects.
+
+### R70
+The model predicts a bad credit risk, with a 67.4% probability. The evidence, largest first, is as follows. savings: probability change -0.1654, then personal status and sex: probability change +0.1333, then loan purpose: probability change +0.1154, then credit history: probability change +0.0732, then checking account status: probability change +0.0721, and finally property: probability change +0.0468. Only the first item has a negative sign. These are associations in the fitted model, not proof of causal effects.
+
+### R71
+The model predicts that income is above $50K a year, with a 3.2% probability. The evidence, largest first, is as follows. marital-status: probability change +0.2571, then occupation: probability change -0.2104, then relationship: probability change -0.0793, then age: probability change -0.0048, then education: probability change +0.0020, and finally fnlwgt: probability change -0.0008. The last three items are very small. These are associations in the fitted model, not proof of causal effects.
+
+### R72
+The model predicts that income is above $50K a year, with a 44.0% probability. The evidence, largest first, is as follows. marital-status: probability change -0.2371, then education-num: probability change +0.1520, then hours-per-week: probability change +0.1057, then relationship: probability change -0.0802, then workclass: probability change -0.0568, and finally fnlwgt: probability change -0.0545. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R74
+The model predicts that the client subscribes to a term deposit, with a 19.5% probability. The evidence, largest first, is as follows. duration: probability change +0.1622, then cons.price.idx: probability change -0.0907, then euribor3m: probability change -0.0723, then poutcome: probability change -0.0566, then education: probability change -0.0562, and finally emp.var.rate: probability change +0.0559. Only the first and last items have a positive sign. These are associations in the fitted model, not proof of causal effects.
+
+### R76
+The model predicts a bad credit risk, with a 46.2% probability. The evidence, largest first, is as follows. checking account status: probability change -0.1264, then job type: probability change -0.0999, then loan duration in months: probability change -0.0808, then other debtors: probability change +0.0794, then instalment rate: probability change -0.0323, and finally loan purpose: probability change +0.0200. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R78
+The model predicts a bad credit risk, with a 53.2% probability. The evidence, largest first, is as follows. checking account status: probability change -0.2752, then housing: probability change +0.1246, then savings: probability change -0.0911, then telephone: probability change -0.0696, then years in current job: probability change +0.0650, and finally personal status and sex: probability change +0.0587. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R79
+The model predicts a bad credit risk, with a 61.6% probability. The evidence, largest first, is as follows. savings: probability change +0.2444, then loan amount: probability change +0.1530, then loan purpose: probability change +0.0679, then job type: probability change +0.0277, then checking account status: probability change +0.0218, and finally other instalment plans: probability change +0.0197. All six items carry a positive sign. These are associations in the fitted model, not proof of causal effects.
+
+### R83
+The model predicts a bad credit risk, with a 27.5% probability. The evidence, largest first, is as follows. personal status and sex: probability change -0.0695, then years in current job: probability change +0.0693, then telephone: probability change -0.0519, then age: probability change +0.0503, then property: probability change +0.0279, and finally loan duration in months: probability change +0.0175. All of these changes are modest in size. These are associations in the fitted model, not proof of causal effects.
+
+### R85
+The model predicts that income is above $50K a year, with a 61.6% probability. The evidence, largest first, is as follows. capital-gain: probability change +0.1709, then occupation: probability change -0.1118, then hours-per-week: probability change -0.1096, then education-num: probability change +0.0877, then age: probability change +0.0673, and finally workclass: probability change -0.0589. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R86
+The model predicts that the client subscribes to a term deposit, with a 74.4% probability. The evidence, largest first, is as follows. emp.var.rate: probability change +0.3843, then nr.employed: probability change +0.1707, then duration: probability change +0.1025, then euribor3m: probability change +0.0997, then month: probability change +0.0726, and finally cons.price.idx: probability change -0.0293. Only the last item has a negative sign. These are associations in the fitted model, not proof of causal effects.
+
+### R87
+The model predicts that the client subscribes to a term deposit, with a 5.3% probability. The evidence, largest first, is as follows. euribor3m: probability change -0.0584, then cons.price.idx: probability change -0.0544, then job: probability change +0.0248, then month: probability change -0.0227, then day_of_week: probability change -0.0179, and finally emp.var.rate: probability change +0.0163. All of these changes are small. These are associations in the fitted model, not proof of causal effects.
+
+### R88
+The model predicts that the client subscribes to a term deposit, with a 57.5% probability. The evidence, largest first, is as follows. duration: probability change +0.5448, then emp.var.rate: probability change +0.1066, then euribor3m: probability change -0.0529, then poutcome: probability change -0.0425, then campaign: probability change -0.0372, and finally cons.price.idx: probability change -0.0320. The first item is much larger than the others. These are associations in the fitted model, not proof of causal effects.
+
+### R89
+The model predicts that income is above $50K a year, with a 37.2% probability. The evidence, largest first, is as follows. marital-status: probability change -0.2939, then occupation: probability change -0.1703, then capital-loss: probability change +0.1471, then relationship: probability change -0.1355, then hours-per-week: probability change +0.0858, and finally native-country: probability change -0.0743. The signs are mixed. These are associations in the fitted model, not proof of causal effects.
+
+### R90
+The model predicts that income is above $50K a year, with a 16.3% probability. The evidence, largest first, is as follows. marital-status: probability change +0.3851, then sex: probability change -0.1181, then education-num: probability change +0.0627, then occupation: probability change -0.0459, then relationship: probability change -0.0458, and finally education: probability change +0.0437. The signs are mixed. These are associations in the fitted model, not proof of causal effects.

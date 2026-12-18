@@ -1,0 +1,31 @@
+CONTRACT PROMPT: texts that meet each condition
+              answered  C1  C2  C3  C4  All  C1_tidy  C2_tidy  All_tidy
+Model   Run                                                            
+gemini  run1        60  60  60  60  60   60       60       60        60
+        run2        15  15  15  15  15   15       15       15        15
+mistral run1        60  46   0  55  54    0       46        0         0
+        run2        60  40   0  45  43    0       40        0         0
+        run3        60  38   0  43  43    0       38        0         0
+phi     run1        60   2   0  40  59    0        2        0         0
+        run2        60  14   0  34  57    0       14        0         0
+        run3        60  16   0  32  56    0       16        0         0
+qwen    run1        60  50   0  58  60    0       50        0         0
+        run2        60  40   0  56  60    0       40        0         0
+        run3        60  45   0  52  60    0       45        0         0
+
+FREE PROMPT
+              answered  prob_ok  n_sizes  bad_sizes  wrong_class_opening  association  odd
+Model   Run                                                                               
+gemini  run1        30       30        0          0                    3            0    2
+        run2        10       10        0          0                    0            0    1
+mistral run1        30       30       11         11                    0            1    7
+        run2        30       30       24         18                    0            0    5
+        run3        30       29       23         17                    0            2    5
+phi     run1        30       30        0          0                    0            0    3
+        run2        30       30        0          0                    0            1    4
+        run3        30       30        0          0                    0            0    5
+qwen    run1        30       30        6          2                    0            0    0
+        run2        30       30        3          2                    0            0    0
+        run3        30       30        4          3                    0            0    1
+
+exit code 0

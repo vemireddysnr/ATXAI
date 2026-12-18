@@ -1,0 +1,756 @@
+
+== mean ROC_AUC
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration
+Method                                                              
+LR               0.905         0.780           0.938           0.795
+SVM              0.896         0.769           0.912           0.711
+RF               0.915         0.789           0.947           0.794
+ET               0.897         0.776           0.918           0.784
+XGB              0.928         0.780           0.951           0.803
+Uniform          0.917         0.796           0.947           0.798
+Uniform-noSVM    0.919         0.795           0.947           0.798
+Adaptive-AUC     0.918         0.796           0.947           0.798
+Adaptive-Excess  0.920         0.795           0.948           0.799
+Adaptive-LL      0.925         0.794           0.950           0.800
+Select-best      0.928         0.780           0.951           0.803
+Stacking         0.928         0.786           0.951           0.804
+shortfall with BankNoDuration (mean, worst)
+                    mean   worst
+Method                         
+LR               0.0157  0.0225
+SVM              0.0507  0.0932
+RF               0.0099  0.0128
+ET               0.0237  0.0309
+XGB              0.0055  0.0154
+Uniform          0.0054  0.0106
+Uniform-noSVM    0.0051  0.0091
+Adaptive-AUC     0.0053  0.0105
+Adaptive-Excess  0.0046  0.0083
+Adaptive-LL      0.0029  0.0036
+Select-best      0.0055  0.0153
+Stacking         0.0033  0.0100
+shortfall with BankAdditional (mean, worst)
+                    mean   worst
+Method                         
+LR               0.0173  0.0225
+SVM              0.0326  0.0388
+RF               0.0080  0.0128
+ET               0.0279  0.0326
+XGB              0.0053  0.0154
+Uniform          0.0050  0.0106
+Uniform-noSVM    0.0046  0.0091
+Adaptive-AUC     0.0049  0.0105
+Adaptive-Excess  0.0041  0.0083
+Adaptive-LL      0.0019  0.0034
+Select-best      0.0052  0.0153
+Stacking         0.0033  0.0100
+
+== mean PR_AUC
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration
+Method                                                              
+LR               0.762         0.601           0.594           0.453
+SVM              0.753         0.605           0.595           0.402
+RF               0.789         0.626           0.660           0.466
+ET               0.731         0.610           0.581           0.449
+XGB              0.828         0.620           0.671           0.471
+Uniform          0.799         0.639           0.666           0.473
+Uniform-noSVM    0.804         0.639           0.669           0.473
+Adaptive-AUC     0.799         0.639           0.666           0.474
+Adaptive-Excess  0.806         0.638           0.671           0.474
+Adaptive-LL      0.821         0.637           0.675           0.475
+Select-best      0.828         0.616           0.671           0.471
+Stacking         0.828         0.626           0.674           0.477
+shortfall with BankNoDuration (mean, worst)
+                    mean   worst
+Method                         
+LR               0.0428  0.0664
+SVM              0.0614  0.0752
+RF               0.0210  0.0392
+ET               0.0511  0.0970
+XGB              0.0082  0.0191
+Uniform          0.0111  0.0297
+Uniform-noSVM    0.0096  0.0245
+Adaptive-AUC     0.0109  0.0292
+Adaptive-Excess  0.0088  0.0219
+Adaptive-LL      0.0037  0.0071
+Select-best      0.0096  0.0232
+Stacking         0.0044  0.0132
+shortfall with BankAdditional (mean, worst)
+                    mean   worst
+Method                         
+LR               0.0619  0.0813
+SVM              0.0632  0.0804
+RF               0.0227  0.0392
+ET               0.0733  0.0970
+XGB              0.0078  0.0191
+Uniform          0.0131  0.0297
+Uniform-noSVM    0.0105  0.0245
+Adaptive-AUC     0.0128  0.0292
+Adaptive-Excess  0.0094  0.0219
+Adaptive-LL      0.0031  0.0071
+Select-best      0.0091  0.0232
+Stacking         0.0048  0.0132
+
+== mean LogLoss
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration
+Method                                                              
+LR               0.394         0.568           0.357           0.517
+SVM              0.344         0.517           0.231           0.307
+RF               0.353         0.518           0.217           0.347
+ET               0.401         0.530           0.298           0.394
+XGB              0.278         0.544           0.171           0.271
+Uniform          0.327         0.498           0.218           0.327
+Uniform-noSVM    0.336         0.502           0.230           0.352
+Adaptive-AUC     0.326         0.498           0.217           0.328
+Adaptive-Excess  0.319         0.499           0.213           0.338
+Adaptive-LL      0.293         0.498           0.183           0.276
+Select-best      0.278         0.526           0.171           0.271
+Stacking         0.278         0.502           0.170           0.270
+shortfall with BankNoDuration (mean, worst)
+                    mean   worst
+Method                         
+LR               0.1444  0.2471
+SVM              0.0407  0.0663
+RF               0.0575  0.0767
+ET               0.0933  0.1243
+XGB              0.0158  0.0459
+Uniform          0.0351  0.0563
+Uniform-noSVM    0.0482  0.0817
+Adaptive-AUC     0.0354  0.0576
+Adaptive-Excess  0.0369  0.0678
+Adaptive-LL      0.0071  0.0151
+Select-best      0.0098  0.0280
+Stacking         0.0014  0.0042
+shortfall with BankAdditional (mean, worst)
+                    mean   worst
+Method                         
+LR               0.1243  0.1868
+SVM              0.0488  0.0663
+RF               0.0474  0.0751
+ET               0.0945  0.1279
+XGB              0.0156  0.0459
+Uniform          0.0320  0.0489
+Uniform-noSVM    0.0408  0.0595
+Adaptive-AUC     0.0318  0.0485
+Adaptive-Excess  0.0285  0.0427
+Adaptive-LL      0.0093  0.0151
+Select-best      0.0097  0.0280
+Stacking         0.0014  0.0042
+
+== mean ECE
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration
+Method                                                              
+LR               0.128         0.141           0.148           0.276
+SVM              0.039         0.073           0.041           0.033
+RF               0.104         0.101           0.075           0.130
+ET               0.130         0.107           0.131           0.166
+XGB              0.009         0.101           0.009           0.008
+Uniform          0.075         0.079           0.070           0.114
+Uniform-noSVM    0.093         0.087           0.088           0.143
+Adaptive-AUC     0.074         0.079           0.070           0.116
+Adaptive-Excess  0.070         0.079           0.068           0.128
+Adaptive-LL      0.033         0.075           0.025           0.029
+Select-best      0.009         0.096           0.009           0.008
+Stacking         0.009         0.069           0.008           0.008
+
+== SD of ROC-AUC
+ Dataset           Adult  GermanCredit  BankAdditional  BankNoDuration
+Method                                                               
+LR               0.0034        0.0321          0.0029          0.0075
+SVM              0.0049        0.0397          0.0072          0.0128
+RF               0.0033        0.0317          0.0021          0.0105
+ET               0.0032        0.0308          0.0042          0.0096
+XGB              0.0029        0.0323          0.0020          0.0080
+Uniform          0.0033        0.0324          0.0025          0.0097
+Uniform-noSVM    0.0031        0.0312          0.0024          0.0097
+Adaptive-AUC     0.0033        0.0324          0.0024          0.0097
+Adaptive-Excess  0.0033        0.0320          0.0023          0.0098
+Adaptive-LL      0.0032        0.0337          0.0021          0.0097
+Select-best      0.0029        0.0336          0.0020          0.0080
+Stacking         0.0029        0.0337          0.0019          0.0087
+
+== paired differences: mean, 95% interval, p, share of splits where first is larger
+ROC_AUC  Adaptive-AUC - Uniform   Adult           +0.0001 (+0.0001, +0.0002) p=0.0000 100%
+ROC_AUC  Adaptive-AUC - Uniform   GermanCredit    -0.0000 (-0.0004, +0.0003) p=0.7971 40%
+ROC_AUC  Adaptive-AUC - Uniform   BankAdditional  +0.0001 (+0.0001, +0.0001) p=0.0002 100%
+ROC_AUC  Adaptive-AUC - Uniform   BankNoDuration  +0.0001 (+0.0000, +0.0001) p=0.0028 100%
+ROC_AUC  Adaptive-LL - Uniform   Adult           +0.0072 (+0.0064, +0.0081) p=0.0000 100%
+ROC_AUC  Adaptive-LL - Uniform   GermanCredit    -0.0017 (-0.0086, +0.0053) p=0.6304 40%
+ROC_AUC  Adaptive-LL - Uniform   BankAdditional  +0.0037 (+0.0024, +0.0049) p=0.0001 100%
+ROC_AUC  Adaptive-LL - Uniform   BankNoDuration  +0.0020 (-0.0001, +0.0041) p=0.0640 100%
+ROC_AUC  Adaptive-LL - XGB       Adult           -0.0033 (-0.0040, -0.0025) p=0.0000 0%
+ROC_AUC  Adaptive-LL - XGB       GermanCredit    +0.0137 (-0.0060, +0.0335) p=0.1690 78%
+ROC_AUC  Adaptive-LL - XGB       BankAdditional  -0.0003 (-0.0012, +0.0005) p=0.4006 30%
+ROC_AUC  Adaptive-LL - XGB       BankNoDuration  -0.0025 (-0.0058, +0.0009) p=0.1262 10%
+ROC_AUC  Adaptive-LL - Stacking  Adult           -0.0034 (-0.0042, -0.0025) p=0.0000 0%
+ROC_AUC  Adaptive-LL - Stacking  GermanCredit    +0.0083 (-0.0047, +0.0214) p=0.2065 78%
+ROC_AUC  Adaptive-LL - Stacking  BankAdditional  -0.0007 (-0.0012, -0.0002) p=0.0105 0%
+ROC_AUC  Adaptive-LL - Stacking  BankNoDuration  -0.0036 (-0.0070, -0.0002) p=0.0405 0%
+ROC_AUC  Uniform-noSVM - Uniform   Adult           +0.0015 (+0.0010, +0.0020) p=0.0000 100%
+ROC_AUC  Uniform-noSVM - Uniform   GermanCredit    -0.0007 (-0.0064, +0.0050) p=0.7988 38%
+ROC_AUC  Uniform-noSVM - Uniform   BankAdditional  +0.0003 (-0.0002, +0.0008) p=0.1784 90%
+ROC_AUC  Uniform-noSVM - Uniform   BankNoDuration  +0.0000 (-0.0002, +0.0003) p=0.6915 70%
+PR_AUC   Adaptive-AUC - Uniform   Adult           +0.0005 (+0.0004, +0.0005) p=0.0000 100%
+PR_AUC   Adaptive-AUC - Uniform   GermanCredit    -0.0001 (-0.0012, +0.0010) p=0.8568 38%
+PR_AUC   Adaptive-AUC - Uniform   BankAdditional  +0.0003 (+0.0001, +0.0006) p=0.0058 100%
+PR_AUC   Adaptive-AUC - Uniform   BankNoDuration  +0.0002 (-0.0002, +0.0007) p=0.2613 80%
+PR_AUC   Adaptive-LL - Uniform   Adult           +0.0226 (+0.0193, +0.0258) p=0.0000 100%
+PR_AUC   Adaptive-LL - Uniform   GermanCredit    -0.0020 (-0.0146, +0.0105) p=0.7449 44%
+PR_AUC   Adaptive-LL - Uniform   BankAdditional  +0.0095 (+0.0020, +0.0169) p=0.0182 100%
+PR_AUC   Adaptive-LL - Uniform   BankNoDuration  +0.0016 (-0.0021, +0.0053) p=0.3635 80%
+PR_AUC   Adaptive-LL - XGB       Adult           -0.0069 (-0.0086, -0.0052) p=0.0000 0%
+PR_AUC   Adaptive-LL - XGB       GermanCredit    +0.0171 (-0.0138, +0.0479) p=0.2710 76%
+PR_AUC   Adaptive-LL - XGB       BankAdditional  +0.0039 (-0.0031, +0.0109) p=0.2418 80%
+PR_AUC   Adaptive-LL - XGB       BankNoDuration  +0.0035 (-0.0035, +0.0104) p=0.2932 70%
+PR_AUC   Adaptive-LL - Stacking  Adult           -0.0071 (-0.0089, -0.0054) p=0.0000 0%
+PR_AUC   Adaptive-LL - Stacking  GermanCredit    +0.0112 (-0.0113, +0.0337) p=0.3240 74%
+PR_AUC   Adaptive-LL - Stacking  BankAdditional  +0.0011 (-0.0039, +0.0061) p=0.6239 70%
+PR_AUC   Adaptive-LL - Stacking  BankNoDuration  -0.0019 (-0.0078, +0.0040) p=0.4812 30%
+PR_AUC   Uniform-noSVM - Uniform   Adult           +0.0052 (+0.0032, +0.0071) p=0.0002 100%
+PR_AUC   Uniform-noSVM - Uniform   GermanCredit    -0.0004 (-0.0134, +0.0126) p=0.9518 54%
+PR_AUC   Uniform-noSVM - Uniform   BankAdditional  +0.0028 (-0.0029, +0.0085) p=0.2923 90%
+PR_AUC   Uniform-noSVM - Uniform   BankNoDuration  -0.0004 (-0.0055, +0.0046) p=0.8527 50%
+LogLoss  Adaptive-AUC - Uniform   Adult           -0.0004 (-0.0004, -0.0003) p=0.0000 0%
+LogLoss  Adaptive-AUC - Uniform   GermanCredit    +0.0000 (-0.0002, +0.0003) p=0.7961 58%
+LogLoss  Adaptive-AUC - Uniform   BankAdditional  -0.0002 (-0.0003, -0.0002) p=0.0000 0%
+LogLoss  Adaptive-AUC - Uniform   BankNoDuration  +0.0013 (+0.0010, +0.0016) p=0.0000 100%
+LogLoss  Adaptive-LL - Uniform   Adult           -0.0338 (-0.0361, -0.0315) p=0.0000 0%
+LogLoss  Adaptive-LL - Uniform   GermanCredit    +0.0003 (-0.0072, +0.0078) p=0.9353 50%
+LogLoss  Adaptive-LL - Uniform   BankAdditional  -0.0348 (-0.0373, -0.0322) p=0.0000 0%
+LogLoss  Adaptive-LL - Uniform   BankNoDuration  -0.0505 (-0.0531, -0.0480) p=0.0000 0%
+LogLoss  Adaptive-LL - XGB       Adult           +0.0147 (+0.0124, +0.0170) p=0.0000 100%
+LogLoss  Adaptive-LL - XGB       GermanCredit    -0.0456 (-0.0832, -0.0080) p=0.0185 4%
+LogLoss  Adaptive-LL - XGB       BankAdditional  +0.0119 (+0.0095, +0.0143) p=0.0000 100%
+LogLoss  Adaptive-LL - XGB       BankNoDuration  +0.0048 (+0.0036, +0.0059) p=0.0000 100%
+LogLoss  Adaptive-LL - Stacking  Adult           +0.0151 (+0.0127, +0.0175) p=0.0000 100%
+LogLoss  Adaptive-LL - Stacking  GermanCredit    -0.0039 (-0.0234, +0.0157) p=0.6929 46%
+LogLoss  Adaptive-LL - Stacking  BankAdditional  +0.0124 (+0.0103, +0.0146) p=0.0000 100%
+LogLoss  Adaptive-LL - Stacking  BankNoDuration  +0.0058 (+0.0044, +0.0073) p=0.0000 100%
+LogLoss  Uniform-noSVM - Uniform   Adult           +0.0095 (+0.0078, +0.0112) p=0.0000 100%
+LogLoss  Uniform-noSVM - Uniform   GermanCredit    +0.0045 (-0.0009, +0.0100) p=0.1015 86%
+LogLoss  Uniform-noSVM - Uniform   BankAdditional  +0.0123 (+0.0110, +0.0136) p=0.0000 100%
+LogLoss  Uniform-noSVM - Uniform   BankNoDuration  +0.0254 (+0.0243, +0.0265) p=0.0000 100%
+
+== recalibration of the log-loss ensemble
+Adult ECE [0.0334, 0.0104] log loss change -0.0075 p=0.0000
+GermanCredit ECE [0.0755, 0.0653] log loss change -0.0045 p=0.5552
+BankAdditional ECE [0.0254, 0.0141] log loss change -0.0085 p=0.0000
+BankNoDuration ECE [0.0292, 0.0115] log loss change -0.0043 p=0.0001
+
+== threshold policies
+ Policy      equal-opportunity  parity  single
+Acc                    0.8533  0.8281  0.8545
+F1                     0.7090  0.6575  0.7109
+Sel_Female             0.1351  0.2635  0.1022
+TPR_Female             0.7421  0.8973  0.6509
+FPR_Female             0.0617  0.1869  0.0359
+thr_Female             0.3873  0.1732  0.5000
+Sel_Male               0.3286  0.2622  0.3442
+TPR_Male               0.7470  0.6531  0.7648
+FPR_Male               0.1455  0.0911  0.1602
+thr_Male               0.5176  0.6086  0.5000
+gap                    0.0049 -0.2442  0.1139
+gap_sd                 0.0397  0.0270  0.0400
+
+== mean weights
+                                    LR    SVM     RF     ET    XGB
+Scheme          Dataset                                          
+Adaptive-AUC    Adult           0.199  0.197  0.202  0.197  0.204
+                BankAdditional  0.201  0.196  0.203  0.197  0.204
+                BankNoDuration  0.204  0.185  0.204  0.202  0.206
+                GermanCredit    0.199  0.198  0.202  0.199  0.200
+Adaptive-Excess Adult           0.186  0.153  0.223  0.155  0.282
+                BankAdditional  0.212  0.134  0.243  0.147  0.264
+                BankNoDuration  0.239  0.024  0.242  0.188  0.307
+                GermanCredit    0.186  0.176  0.249  0.181  0.208
+Adaptive-LL     Adult           0.061  0.159  0.134  0.050  0.596
+                BankAdditional  0.013  0.168  0.218  0.043  0.559
+                BankNoDuration  0.004  0.281  0.117  0.045  0.553
+                GermanCredit    0.085  0.289  0.248  0.198  0.181
+Uniform         Adult           0.200  0.200  0.200  0.200  0.200
+                BankAdditional  0.200  0.200  0.200  0.200  0.200
+                BankNoDuration  0.200  0.200  0.200  0.200  0.200
+                GermanCredit    0.200  0.200  0.200  0.200  0.200
+
+== learner chosen on validation data
+ Dataset         Selected
+Adult           XGB         10
+BankAdditional  XGB         10
+BankNoDuration  XGB         10
+GermanCredit    RF          15
+                SVM         14
+                XGB          9
+                LR           6
+                ET           6
+
+== causal
+                                               0                                    1                                   2                                   3                                            4                                            5
+Question    Bank: cellular vs telephone contact  Bank: cellular vs telephone contact  German: loan longer than 24 months  German: loan longer than 24 months  Adult: bachelor's degree or higher, age 25+  Adult: bachelor's degree or higher, age 25+
+Nuisance                               logistic                             boosting                            logistic                            boosting                                     logistic                                     boosting
+N                                         41188                                41188                                1000                                1000                                        40410                                        40410
+Treated                                  0.6347                               0.6347                                0.23                                0.23                                       0.2808                                       0.2808
+Naive                                    0.0951                               0.0951                              0.1863                              0.1863                                       0.3114                                       0.3114
+est                                      0.0631                               0.0601                              0.1698                              0.1231                                       0.2934                                       0.2822
+se                                       0.0071                               0.0065                              0.0546                              0.0759                                       0.0052                                       0.0051
+lo                                       0.0492                               0.0474                              0.0628                             -0.0257                                       0.2832                                       0.2722
+hi                                       0.0769                               0.0727                              0.2769                               0.272                                       0.3036                                       0.2922
+kept                                     0.5063                               0.5626                               0.714                               0.515                                       0.9996                                       0.9983
+smd_before                               0.2872                               0.2845                              1.2814                              0.8928                                       0.2028                                       0.2036
+smd_after                                0.0855                               0.0468                              0.3302                              0.2194                                       0.0204                                       0.0337
+naive_trim                               0.0431                               0.0444                              0.1826                              0.1919                                       0.3113                                       0.3112
+risk1                                    0.1507                               0.1662                              0.4222                              0.4215                                       0.4975                                       0.4887
+risk0                                    0.0869                               0.1059                              0.2523                              0.2806                                       0.2041                                       0.2066
+RR                                       1.7338                               1.5692                              1.6731                              1.5023                                       2.4375                                       2.3654
+Evalue                                   2.8618                               2.5143                              2.7343                              2.3709                                       4.3094                                       4.1626
+Evalue_CI                                2.5089                               2.2529                              1.8063                                 1.0                                       4.2073                                       4.0649
+
+== checker
+                        sum  size
+Fault                           
+Causal sentence added  300   600
+Caveat removed         600   600
+Features swapped       600   600
+Item omitted           600   600
+None (template)          0   600
+Probability altered    600   600
+Sign flipped           600   600
+Value altered          600   600
+
+== robustness
+                                                  ROC_loss    Flip     MAE
+Dataset        Kind    Level Model                                       
+Adult          Missing 0.10  Ensemble              0.0084  0.0269  0.0297
+                             ExtraTrees            0.0093  0.0306  0.0375
+                             LogisticRegression    0.0108  0.0397  0.0358
+                             RandomForest          0.0087  0.0287  0.0359
+                             SVM_RBF               0.0115  0.0307  0.0270
+                             XGBoost               0.0100  0.0228  0.0260
+                       0.20  Ensemble              0.0189  0.0585  0.0605
+                             ExtraTrees            0.0196  0.0637  0.0737
+                             LogisticRegression    0.0230  0.0813  0.0724
+                             RandomForest          0.0193  0.0608  0.0708
+                             SVM_RBF               0.0242  0.0655  0.0555
+                             XGBoost               0.0243  0.0533  0.0550
+                       0.30  Ensemble              0.0319  0.0858  0.0883
+                             ExtraTrees            0.0305  0.0891  0.1032
+                             LogisticRegression    0.0423  0.1209  0.1053
+                             RandomForest          0.0298  0.0901  0.1014
+                             SVM_RBF               0.0411  0.0930  0.0812
+                             XGBoost               0.0422  0.0779  0.0829
+               Noise   0.05  Ensemble              0.0043  0.0550  0.0370
+                             ExtraTrees            0.0002  0.0054  0.0046
+                             LogisticRegression    0.0004  0.0122  0.0114
+                             RandomForest          0.0021  0.0099  0.0084
+                             SVM_RBF               0.0006  0.0142  0.0087
+                             XGBoost               0.0166  0.1405  0.1763
+                       0.10  Ensemble              0.0056  0.0559  0.0391
+                             ExtraTrees            0.0003  0.0081  0.0082
+                             LogisticRegression    0.0020  0.0252  0.0231
+                             RandomForest          0.0029  0.0183  0.0157
+                             SVM_RBF               0.0031  0.0305  0.0177
+                             XGBoost               0.0188  0.1410  0.1777
+                       0.20  Ensemble              0.0103  0.0642  0.0466
+                             ExtraTrees            0.0020  0.0149  0.0150
+                             LogisticRegression    0.0094  0.0529  0.0456
+                             RandomForest          0.0078  0.0360  0.0301
+                             SVM_RBF               0.0110  0.0548  0.0344
+                             XGBoost               0.0280  0.1478  0.1826
+BankNoDuration Missing 0.10  Ensemble              0.0110  0.0272  0.0276
+                             ExtraTrees            0.0042  0.0364  0.0496
+                             LogisticRegression    0.0621  0.0568  0.0575
+                             RandomForest          0.0071  0.0267  0.0385
+                             SVM_RBF               0.0260  0.0000  0.0123
+                             XGBoost               0.0093  0.0135  0.0159
+                       0.20  Ensemble              0.0202  0.0471  0.0454
+                             ExtraTrees            0.0073  0.0645  0.0815
+                             LogisticRegression    0.1043  0.0943  0.0956
+                             RandomForest          0.0100  0.0453  0.0634
+                             SVM_RBF               0.0415  0.0000  0.0231
+                             XGBoost               0.0205  0.0231  0.0271
+                       0.30  Ensemble              0.0366  0.0617  0.0584
+                             ExtraTrees            0.0168  0.0831  0.1037
+                             LogisticRegression    0.1376  0.1261  0.1219
+                             RandomForest          0.0187  0.0628  0.0818
+                             SVM_RBF               0.0504  0.0000  0.0322
+                             XGBoost               0.0393  0.0305  0.0364
+               Noise   0.05  Ensemble              0.0041  0.0170  0.0245
+                             ExtraTrees           -0.0039  0.0210  0.0357
+                             LogisticRegression    0.0010  0.0084  0.0154
+                             RandomForest          0.0039  0.0203  0.0441
+                             SVM_RBF               0.0065  0.0000  0.0020
+                             XGBoost               0.0379  0.0267  0.0574
+                       0.10  Ensemble              0.0040  0.0203  0.0300
+                             ExtraTrees           -0.0067  0.0245  0.0454
+                             LogisticRegression    0.0046  0.0212  0.0307
+                             RandomForest          0.0025  0.0251  0.0570
+                             SVM_RBF               0.0132  0.0000  0.0040
+                             XGBoost               0.0421  0.0266  0.0627
+                       0.20  Ensemble              0.0096  0.0247  0.0404
+                             ExtraTrees           -0.0061  0.0300  0.0616
+                             LogisticRegression    0.0174  0.0592  0.0613
+                             RandomForest          0.0080  0.0340  0.0769
+                             SVM_RBF               0.0184  0.0000  0.0080
+                             XGBoost               0.0521  0.0345  0.0710
+GermanCredit   Missing 0.10  Ensemble              0.0133  0.0690  0.0417
+                             ExtraTrees            0.0270  0.0560  0.0412
+                             LogisticRegression    0.0064  0.0800  0.0538
+                             RandomForest          0.0147  0.0600  0.0351
+                             SVM_RBF               0.0065  0.0590  0.0386
+                             XGBoost               0.0090  0.0750  0.0589
+                       0.20  Ensemble              0.0532  0.1100  0.0699
+                             ExtraTrees            0.0677  0.1110  0.0706
+                             LogisticRegression    0.0515  0.1300  0.0912
+                             RandomForest          0.0537  0.1110  0.0592
+                             SVM_RBF               0.0451  0.1000  0.0645
+                             XGBoost               0.0426  0.1170  0.1000
+                       0.30  Ensemble              0.0563  0.1590  0.0983
+                             ExtraTrees            0.0894  0.1690  0.1037
+                             LogisticRegression    0.0470  0.1740  0.1264
+                             RandomForest          0.0572  0.1510  0.0862
+                             SVM_RBF               0.0387  0.1430  0.0890
+                             XGBoost               0.0499  0.1540  0.1315
+               Noise   0.05  Ensemble              0.0012  0.0270  0.0114
+                             ExtraTrees           -0.0002  0.0000  0.0024
+                             LogisticRegression    0.0004  0.0020  0.0034
+                             RandomForest          0.0008  0.0110  0.0051
+                             SVM_RBF               0.0005  0.0010  0.0031
+                             XGBoost               0.0143  0.0440  0.0528
+                       0.10  Ensemble             -0.0005  0.0350  0.0144
+                             ExtraTrees            0.0005  0.0020  0.0040
+                             LogisticRegression    0.0010  0.0090  0.0068
+                             RandomForest          0.0008  0.0150  0.0092
+                             SVM_RBF               0.0016  0.0150  0.0061
+                             XGBoost               0.0087  0.0650  0.0620
+                       0.20  Ensemble             -0.0033  0.0330  0.0199
+                             ExtraTrees           -0.0006  0.0080  0.0069
+                             LogisticRegression    0.0007  0.0150  0.0140
+                             RandomForest         -0.0086  0.0180  0.0166
+                             SVM_RBF               0.0017  0.0220  0.0122
+                             XGBoost               0.0033  0.0830  0.0758
+
+== explanation agreement with the ensemble
+                               top1  overlap3  sign3    rho
+Dataset        Model                                      
+Adult          RandomForest  0.775     0.863  0.970  0.784
+               XGBoost       0.750     0.762  0.917  0.725
+BankNoDuration RandomForest  0.440     0.627  0.943  0.741
+               XGBoost       0.310     0.468  0.795  0.510
+GermanCredit   RandomForest  0.750     0.745  0.975  0.762
+               XGBoost       0.495     0.633  0.962  0.747
+
+== weight sensitivity
+                               ROC_AUC  PR_AUC  MaxWeight
+Rule    Param Dataset                                   
+logloss 0.01  Adult            0.9279  0.8280     0.9979
+              BankAdditional   0.9508  0.6715     0.9883
+              BankNoDuration   0.8028  0.4724     0.9635
+              GermanCredit     0.7829  0.6239     0.7168
+        0.02  Adult            0.9276  0.8276     0.9371
+              BankAdditional   0.9510  0.6741     0.8718
+              BankNoDuration   0.8028  0.4746     0.8266
+              GermanCredit     0.7894  0.6317     0.5311
+        0.05  Adult            0.9246  0.8211     0.5965
+              BankAdditional   0.9504  0.6752     0.5592
+              BankNoDuration   0.8002  0.4749     0.5531
+              GermanCredit     0.7940  0.6374     0.3438
+        0.10  Adult            0.9215  0.8119     0.3851
+              BankAdditional   0.9491  0.6723     0.3851
+              BankNoDuration   0.7979  0.4738     0.3936
+              GermanCredit     0.7950  0.6389     0.2715
+        0.20  Adult            0.9195  0.8055     0.2851
+              BankAdditional   0.9481  0.6696     0.2906
+              BankNoDuration   0.7976  0.4734     0.2990
+              GermanCredit     0.7955  0.6393     0.2353
+        0.50  Adult            0.9182  0.8014     0.2319
+              BankAdditional   0.9473  0.6673     0.2351
+              BankNoDuration   0.7979  0.4734     0.2394
+              GermanCredit     0.7956  0.6397     0.2139
+power   1.00  Adult            0.9177  0.7996     0.2094
+              BankAdditional   0.9469  0.6664     0.2079
+              BankNoDuration   0.7984  0.4740     0.2172
+              GermanCredit     0.7956  0.6394     0.2128
+        2.00  Adult            0.9180  0.8006     0.2191
+              BankAdditional   0.9471  0.6671     0.2158
+              BankNoDuration   0.7986  0.4742     0.2331
+              GermanCredit     0.7956  0.6392     0.2258
+        4.00  Adult            0.9186  0.8026     0.2393
+              BankAdditional   0.9475  0.6686     0.2318
+              BankNoDuration   0.7989  0.4745     0.2611
+              GermanCredit     0.7954  0.6387     0.2525
+        8.00  Adult            0.9197  0.8063     0.2823
+              BankAdditional   0.9481  0.6707     0.2639
+              BankNoDuration   0.7994  0.4743     0.3067
+              GermanCredit     0.7945  0.6375     0.3069
+        16.00 Adult            0.9218  0.8131     0.3764
+              BankAdditional   0.9490  0.6735     0.3261
+              BankNoDuration   0.8004  0.4744     0.3819
+              GermanCredit     0.7933  0.6363     0.4115
+        32.00 Adult            0.9248  0.8217     0.5682
+              BankAdditional   0.9498  0.6752     0.4334
+              BankNoDuration   0.8019  0.4745     0.5201
+              GermanCredit     0.7905  0.6321     0.5714
+
+== mean ROC_AUC, eight settings
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration  BankFull  CreditDefault  Diabetes  StudentDropout
+Method                                                                                                                 
+LR               0.905         0.780           0.938           0.795     0.769          0.723     0.824           0.919
+SVM              0.896         0.769           0.912           0.711     0.721          0.715     0.713           0.914
+RF               0.915         0.789           0.947           0.794     0.795          0.777     0.818           0.916
+ET               0.897         0.776           0.918           0.784     0.778          0.775     0.814           0.914
+XGB              0.928         0.780           0.951           0.803     0.802          0.779     0.826           0.920
+Uniform          0.917         0.796           0.947           0.798     0.797          0.779     0.827           0.924
+Uniform-noSVM    0.919         0.795           0.947           0.798     0.797          0.779     0.827           0.924
+Adaptive-AUC     0.918         0.796           0.947           0.798     0.797          0.780     0.827           0.924
+Adaptive-Excess  0.920         0.795           0.948           0.799     0.800          0.783     0.828           0.924
+Adaptive-LL      0.925         0.794           0.950           0.800     0.803          0.783     0.827           0.924
+Select-best      0.928         0.780           0.951           0.803     0.802          0.779     0.826           0.918
+Stacking         0.928         0.786           0.951           0.804     0.803          0.783     0.829           0.924
+
+== mean PR_AUC, eight settings
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration  BankFull  CreditDefault  Diabetes  StudentDropout
+Method                                                                                                                 
+LR               0.762         0.601           0.594           0.453     0.408          0.498     0.411           0.880
+SVM              0.753         0.605           0.595           0.402     0.385          0.500     0.350           0.868
+RF               0.789         0.626           0.660           0.466     0.448          0.548     0.410           0.868
+ET               0.731         0.610           0.581           0.449     0.426          0.542     0.402           0.866
+XGB              0.828         0.620           0.671           0.471     0.462          0.551     0.423           0.879
+Uniform          0.799         0.639           0.666           0.473     0.452          0.553     0.429           0.883
+Uniform-noSVM    0.804         0.639           0.669           0.473     0.454          0.554     0.428           0.884
+Adaptive-AUC     0.799         0.639           0.666           0.474     0.452          0.553     0.430           0.883
+Adaptive-Excess  0.806         0.638           0.671           0.474     0.459          0.557     0.429           0.884
+Adaptive-LL      0.821         0.637           0.675           0.475     0.462          0.556     0.428           0.884
+Select-best      0.828         0.616           0.671           0.471     0.462          0.550     0.423           0.875
+Stacking         0.828         0.626           0.674           0.477     0.462          0.557     0.428           0.886
+
+== mean LogLoss, eight settings
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration  BankFull  CreditDefault  Diabetes  StudentDropout
+Method                                                                                                                 
+LR               0.394         0.568           0.357           0.517     0.557          0.604     0.526           0.346
+SVM              0.344         0.517           0.231           0.307     0.321          0.460     0.369           0.332
+RF               0.353         0.518           0.217           0.347     0.353          0.450     0.373           0.349
+ET               0.401         0.530           0.298           0.394     0.440          0.512     0.431           0.363
+XGB              0.278         0.544           0.171           0.271     0.283          0.431     0.315           0.320
+Uniform          0.327         0.498           0.218           0.327     0.349          0.460     0.361           0.321
+Uniform-noSVM    0.336         0.502           0.230           0.352     0.376          0.473     0.382           0.325
+Adaptive-AUC     0.326         0.498           0.217           0.328     0.349          0.460     0.362           0.321
+Adaptive-Excess  0.319         0.499           0.213           0.338     0.335          0.451     0.376           0.320
+Adaptive-LL      0.293         0.498           0.183           0.276     0.288          0.434     0.322           0.316
+Select-best      0.278         0.526           0.171           0.271     0.283          0.451     0.315           0.337
+Stacking         0.278         0.502           0.170           0.270     0.283          0.428     0.313           0.309
+
+== mean ECE, eight settings
+Dataset          Adult  GermanCredit  BankAdditional  BankNoDuration  BankFull  CreditDefault  Diabetes  StudentDropout
+Method                                                                                                                 
+LR               0.128         0.141           0.148           0.276     0.298          0.235     0.247           0.074
+SVM              0.039         0.073           0.041           0.033     0.038          0.021     0.019           0.031
+RF               0.104         0.101           0.075           0.130     0.129          0.074     0.117           0.070
+ET               0.130         0.107           0.131           0.166     0.206          0.167     0.178           0.086
+XGB              0.009         0.101           0.009           0.008     0.010          0.015     0.011           0.033
+Uniform          0.075         0.079           0.070           0.114     0.126          0.095     0.108           0.051
+Uniform-noSVM    0.093         0.087           0.088           0.143     0.158          0.119     0.135           0.059
+Adaptive-AUC     0.074         0.079           0.070           0.116     0.127          0.094     0.111           0.051
+Adaptive-Excess  0.070         0.079           0.068           0.128     0.111          0.083     0.129           0.050
+Adaptive-LL      0.033         0.075           0.025           0.029     0.034          0.039     0.033           0.042
+Select-best      0.009         0.096           0.009           0.008     0.010          0.057     0.011           0.053
+Stacking         0.009         0.069           0.008           0.008     0.009          0.012     0.009           0.027
+
+== shortfall ROC_AUC over the seven settings without call duration (mean, worst)
+                    mean   worst
+Method                         
+LR               0.0216  0.0603
+SVM              0.0613  0.1160
+RF               0.0091  0.0128
+ET               0.0184  0.0309
+XGB              0.0041  0.0154
+Uniform          0.0040  0.0106
+Uniform-noSVM    0.0039  0.0091
+Adaptive-AUC     0.0039  0.0105
+Adaptive-Excess  0.0027  0.0083
+Adaptive-LL      0.0016  0.0036
+Select-best      0.0044  0.0153
+Stacking         0.0016  0.0100
+
+== shortfall PR_AUC over the seven settings without call duration (mean, worst)
+                    mean   worst
+Method                         
+LR               0.0380  0.0664
+SVM              0.0594  0.0793
+RF               0.0176  0.0392
+ET               0.0360  0.0970
+XGB              0.0064  0.0191
+Uniform          0.0072  0.0297
+Uniform-noSVM    0.0062  0.0245
+Adaptive-AUC     0.0069  0.0292
+Adaptive-Excess  0.0047  0.0219
+Adaptive-LL      0.0023  0.0071
+Select-best      0.0076  0.0232
+Stacking         0.0022  0.0132
+
+== shortfall LogLoss over the seven settings without call duration (mean, worst)
+                    mean   worst
+Method                         
+LR               0.1619  0.2748
+SVM              0.0389  0.0663
+RF               0.0520  0.0767
+ET               0.0990  0.1577
+XGB              0.0092  0.0459
+Uniform          0.0376  0.0665
+Uniform-noSVM    0.0523  0.0931
+Adaptive-AUC     0.0379  0.0667
+Adaptive-Excess  0.0371  0.0678
+Adaptive-LL      0.0070  0.0151
+Select-best      0.0117  0.0280
+Stacking         0.0006  0.0042
+
+== paired differences on the added datasets: mean, 95% interval, p, share of splits where first is larger
+ROC_AUC  Adaptive-AUC - Uniform     BankFull        +0.0001 (+0.0001, +0.0002) p=0.0002 100%
+ROC_AUC  Adaptive-AUC - Uniform     CreditDefault   +0.0005 (+0.0003, +0.0007) p=0.0004 100%
+ROC_AUC  Adaptive-AUC - Uniform     Diabetes        +0.0001 (+0.0000, +0.0001) p=0.0480 100%
+ROC_AUC  Adaptive-AUC - Uniform     StudentDropout  -0.0000 (-0.0000, +0.0000) p=0.9114 40%
+ROC_AUC  Adaptive-LL - Uniform     BankFull        +0.0063 (+0.0046, +0.0080) p=0.0000 100%
+ROC_AUC  Adaptive-LL - Uniform     CreditDefault   +0.0032 (+0.0008, +0.0056) p=0.0135 100%
+ROC_AUC  Adaptive-LL - Uniform     Diabetes        -0.0005 (-0.0022, +0.0012) p=0.5137 40%
+ROC_AUC  Adaptive-LL - Uniform     StudentDropout  +0.0002 (-0.0007, +0.0010) p=0.6897 65%
+ROC_AUC  Adaptive-LL - XGB         BankFull        +0.0014 (-0.0008, +0.0035) p=0.1850 80%
+ROC_AUC  Adaptive-LL - XGB         CreditDefault   +0.0033 (+0.0011, +0.0054) p=0.0072 100%
+ROC_AUC  Adaptive-LL - XGB         Diabetes        +0.0003 (-0.0014, +0.0021) p=0.6969 60%
+ROC_AUC  Adaptive-LL - XGB         StudentDropout  +0.0046 (+0.0001, +0.0091) p=0.0463 95%
+ROC_AUC  Adaptive-LL - Stacking    BankFull        +0.0006 (-0.0010, +0.0022) p=0.4080 60%
+ROC_AUC  Adaptive-LL - Stacking    CreditDefault   -0.0002 (-0.0012, +0.0009) p=0.7352 40%
+ROC_AUC  Adaptive-LL - Stacking    Diabetes        -0.0021 (-0.0028, -0.0013) p=0.0001 0%
+ROC_AUC  Adaptive-LL - Stacking    StudentDropout  +0.0001 (-0.0025, +0.0027) p=0.9201 45%
+ROC_AUC  Adaptive-LL - Select-best BankFull        +0.0014 (-0.0008, +0.0035) p=0.1850 80%
+ROC_AUC  Adaptive-LL - Select-best CreditDefault   +0.0037 (+0.0007, +0.0067) p=0.0207 100%
+ROC_AUC  Adaptive-LL - Select-best Diabetes        +0.0003 (-0.0014, +0.0021) p=0.6969 60%
+ROC_AUC  Adaptive-LL - Select-best StudentDropout  +0.0065 (+0.0017, +0.0114) p=0.0113 100%
+PR_AUC   Adaptive-AUC - Uniform     BankFull        +0.0005 (+0.0000, +0.0010) p=0.0351 100%
+PR_AUC   Adaptive-AUC - Uniform     CreditDefault   +0.0005 (+0.0001, +0.0008) p=0.0183 100%
+PR_AUC   Adaptive-AUC - Uniform     Diabetes        +0.0003 (-0.0002, +0.0009) p=0.1650 80%
+PR_AUC   Adaptive-AUC - Uniform     StudentDropout  +0.0000 (-0.0000, +0.0001) p=0.8673 55%
+PR_AUC   Adaptive-LL - Uniform     BankFull        +0.0104 (+0.0066, +0.0142) p=0.0002 100%
+PR_AUC   Adaptive-LL - Uniform     CreditDefault   +0.0031 (+0.0012, +0.0050) p=0.0047 100%
+PR_AUC   Adaptive-LL - Uniform     Diabetes        -0.0018 (-0.0069, +0.0034) p=0.4621 40%
+PR_AUC   Adaptive-LL - Uniform     StudentDropout  +0.0006 (-0.0005, +0.0018) p=0.2710 75%
+PR_AUC   Adaptive-LL - XGB         BankFull        +0.0003 (-0.0051, +0.0057) p=0.8979 60%
+PR_AUC   Adaptive-LL - XGB         CreditDefault   +0.0050 (+0.0001, +0.0099) p=0.0452 90%
+PR_AUC   Adaptive-LL - XGB         Diabetes        +0.0048 (-0.0020, +0.0115) p=0.1458 70%
+PR_AUC   Adaptive-LL - XGB         StudentDropout  +0.0051 (+0.0008, +0.0094) p=0.0236 95%
+PR_AUC   Adaptive-LL - Stacking    BankFull        -0.0002 (-0.0068, +0.0064) p=0.9495 50%
+PR_AUC   Adaptive-LL - Stacking    CreditDefault   -0.0004 (-0.0045, +0.0036) p=0.8083 30%
+PR_AUC   Adaptive-LL - Stacking    Diabetes        -0.0006 (-0.0074, +0.0062) p=0.8495 50%
+PR_AUC   Adaptive-LL - Stacking    StudentDropout  -0.0017 (-0.0056, +0.0023) p=0.3836 30%
+PR_AUC   Adaptive-LL - Select-best BankFull        +0.0003 (-0.0051, +0.0057) p=0.8979 60%
+PR_AUC   Adaptive-LL - Select-best CreditDefault   +0.0062 (-0.0027, +0.0151) p=0.1489 90%
+PR_AUC   Adaptive-LL - Select-best Diabetes        +0.0048 (-0.0020, +0.0115) p=0.1458 70%
+PR_AUC   Adaptive-LL - Select-best StudentDropout  +0.0086 (-0.0004, +0.0177) p=0.0609 100%
+LogLoss  Adaptive-AUC - Uniform     BankFull        +0.0002 (-0.0001, +0.0005) p=0.2402 80%
+LogLoss  Adaptive-AUC - Uniform     CreditDefault   -0.0006 (-0.0010, -0.0003) p=0.0027 0%
+LogLoss  Adaptive-AUC - Uniform     Diabetes        +0.0017 (+0.0013, +0.0020) p=0.0000 100%
+LogLoss  Adaptive-AUC - Uniform     StudentDropout  -0.0000 (-0.0001, +0.0000) p=0.4769 40%
+LogLoss  Adaptive-LL - Uniform     BankFull        -0.0606 (-0.0630, -0.0583) p=0.0000 0%
+LogLoss  Adaptive-LL - Uniform     CreditDefault   -0.0265 (-0.0286, -0.0245) p=0.0000 0%
+LogLoss  Adaptive-LL - Uniform     Diabetes        -0.0387 (-0.0405, -0.0368) p=0.0000 0%
+LogLoss  Adaptive-LL - Uniform     StudentDropout  -0.0046 (-0.0068, -0.0024) p=0.0004 0%
+LogLoss  Adaptive-LL - XGB         BankFull        +0.0055 (+0.0044, +0.0065) p=0.0000 100%
+LogLoss  Adaptive-LL - XGB         CreditDefault   +0.0028 (+0.0003, +0.0054) p=0.0315 100%
+LogLoss  Adaptive-LL - XGB         Diabetes        +0.0068 (+0.0049, +0.0088) p=0.0000 100%
+LogLoss  Adaptive-LL - XGB         StudentDropout  -0.0043 (-0.0139, +0.0053) p=0.3633 30%
+LogLoss  Adaptive-LL - Stacking    BankFull        +0.0059 (+0.0044, +0.0073) p=0.0000 100%
+LogLoss  Adaptive-LL - Stacking    CreditDefault   +0.0057 (+0.0040, +0.0075) p=0.0000 100%
+LogLoss  Adaptive-LL - Stacking    Diabetes        +0.0087 (+0.0073, +0.0101) p=0.0000 100%
+LogLoss  Adaptive-LL - Stacking    StudentDropout  +0.0073 (-0.0002, +0.0148) p=0.0562 85%
+LogLoss  Adaptive-LL - Select-best BankFull        +0.0055 (+0.0044, +0.0065) p=0.0000 100%
+LogLoss  Adaptive-LL - Select-best CreditDefault   -0.0170 (-0.0668, +0.0329) p=0.4610 60%
+LogLoss  Adaptive-LL - Select-best Diabetes        +0.0068 (+0.0049, +0.0088) p=0.0000 100%
+LogLoss  Adaptive-LL - Select-best StudentDropout  -0.0204 (-0.0395, -0.0013) p=0.0377 5%
+
+== recalibration of the log-loss ensemble
+Adult ECE [0.0334, 0.0104] log loss change -0.0075 p=0.0000
+GermanCredit ECE [0.0755, 0.0653] log loss change -0.0045 p=0.5552
+BankAdditional ECE [0.0254, 0.0141] log loss change -0.0085 p=0.0000
+BankNoDuration ECE [0.0292, 0.0115] log loss change -0.0043 p=0.0001
+BankFull ECE [0.0338, 0.0152] log loss change -0.0047 p=0.0000
+CreditDefault ECE [0.0385, 0.0163] log loss change -0.0049 p=0.0001
+Diabetes ECE [0.033, 0.0124] log loss change -0.0064 p=0.0000
+StudentDropout ECE [0.0418, 0.0249] log loss change -0.0066 p=0.0210
+
+== mean weights
+                                    LR    SVM     RF     ET    XGB
+Scheme          Dataset                                          
+Adaptive-AUC    Adult           0.199  0.197  0.202  0.197  0.204
+                BankAdditional  0.201  0.196  0.203  0.197  0.204
+                BankFull        0.198  0.187  0.206  0.201  0.208
+                BankNoDuration  0.204  0.185  0.204  0.202  0.206
+                CreditDefault   0.192  0.191  0.206  0.205  0.206
+                Diabetes        0.206  0.178  0.205  0.204  0.207
+                GermanCredit    0.199  0.198  0.202  0.199  0.200
+                StudentDropout  0.201  0.199  0.200  0.200  0.201
+Adaptive-Excess Adult           0.186  0.153  0.223  0.155  0.282
+                BankAdditional  0.212  0.134  0.243  0.147  0.264
+                BankFull        0.129  0.029  0.292  0.172  0.377
+                BankNoDuration  0.239  0.024  0.242  0.188  0.307
+                CreditDefault   0.060  0.051  0.291  0.289  0.308
+                Diabetes        0.260  0.010  0.234  0.211  0.285
+                GermanCredit    0.186  0.176  0.249  0.181  0.208
+                StudentDropout  0.210  0.190  0.197  0.192  0.211
+Adaptive-LL     Adult           0.061  0.159  0.134  0.050  0.596
+                BankAdditional  0.013  0.168  0.218  0.043  0.559
+                BankFull        0.002  0.255  0.141  0.024  0.578
+                BankNoDuration  0.004  0.281  0.117  0.045  0.553
+                CreditDefault   0.013  0.242  0.269  0.079  0.398
+                Diabetes        0.008  0.183  0.182  0.056  0.572
+                GermanCredit    0.085  0.289  0.248  0.198  0.181
+                StudentDropout  0.186  0.235  0.165  0.129  0.285
+Uniform         Adult           0.200  0.200  0.200  0.200  0.200
+                BankAdditional  0.200  0.200  0.200  0.200  0.200
+                BankFull        0.200  0.200  0.200  0.200  0.200
+                BankNoDuration  0.200  0.200  0.200  0.200  0.200
+                CreditDefault   0.200  0.200  0.200  0.200  0.200
+                Diabetes        0.200  0.200  0.200  0.200  0.200
+                GermanCredit    0.200  0.200  0.200  0.200  0.200
+                StudentDropout  0.200  0.200  0.200  0.200  0.200
+
+== learner chosen on validation data
+ Dataset         Selected
+Adult           XGB         10
+BankAdditional  XGB         10
+BankFull        XGB         10
+BankNoDuration  XGB         10
+CreditDefault   XGB          6
+                RF           2
+                ET           2
+Diabetes        XGB         10
+GermanCredit    RF          15
+                SVM         14
+                XGB          9
+                LR           6
+                ET           6
+StudentDropout  XGB         10
+                LR           6
+                RF           2
+                SVM          1
+                ET           1
+
+== threshold policies (gap = TPR men - TPR women, points)
+                                      Acc  Sel_Female  Sel_Male  TPR_Female  TPR_Male  FPR_Female  FPR_Male      gap  gap_sd
+Dataset        Policy                                                                                                      
+Adult          equal-opportunity  0.8533      0.1351    0.3286      0.7421    0.7470      0.0617    0.1455   0.4921  3.9674
+               parity             0.8281      0.2635    0.2622      0.8973    0.6531      0.1869    0.0911 -24.4195  2.6961
+               single             0.8545      0.1022    0.3442      0.6509    0.7648      0.0359    0.1602  11.3891  4.0032
+CreditDefault  equal-opportunity  0.8164      0.1411    0.1575      0.4244    0.4105      0.0671    0.0763  -1.3864  5.1425
+               parity             0.8158      0.1502    0.1450      0.4422    0.3879      0.0740    0.0671  -5.4356  4.1176
+               single             0.8171      0.1332    0.1716      0.4097    0.4378      0.0610    0.0862   2.8097  3.5882
+Diabetes       equal-opportunity  0.8504      0.1088    0.1409      0.4046    0.4031      0.0657    0.0928  -0.1557  4.4595
+               parity             0.8507      0.1221    0.1231      0.4400    0.3663      0.0759    0.0784  -7.3661  3.2181
+               single             0.8506      0.1134    0.1346      0.4175    0.3900      0.0691    0.0876  -2.7541  3.3476
+StudentDropout equal-opportunity  0.8746      0.2401    0.3774      0.7693    0.7388      0.0608    0.0882  -3.0551  7.9964
+               parity             0.8476      0.2859    0.2810      0.8232    0.5838      0.1040    0.0388 -23.9388  8.1836
+               single             0.8776      0.2154    0.4303      0.7284    0.7995      0.0416    0.1345   7.1096  6.2453
+Adult equal-opportunity accuracy change -0.0011 p=0.4363 |gap| change -8.28 p=0.0147
+Adult parity accuracy change -0.0264 p=0.0000 |gap| change +13.03 p=0.0127
+CreditDefault equal-opportunity accuracy change -0.0007 p=0.3668 |gap| change +0.45 p=0.8814
+CreditDefault parity accuracy change -0.0012 p=0.3420 |gap| change +1.79 p=0.6710
+Diabetes equal-opportunity accuracy change -0.0002 p=0.6362 |gap| change +0.44 p=0.8326
+Diabetes parity accuracy change +0.0001 p=0.9380 |gap| change +4.24 p=0.0009
+StudentDropout equal-opportunity accuracy change -0.0030 p=0.5096 |gap| change -1.28 p=0.8095
+StudentDropout parity accuracy change -0.0299 p=0.0000 |gap| change +15.78 p=0.0411

@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "python_version": "3.13.18",
+  "models": [
+    "LogisticRegression",
+    "SVM_RBF",
+    "RandomForest",
+    "ExtraTrees",
+    "XGBoost"
+  ],
+  "datasets": [
+    {
+      "dataset": "Adult",
+      "uci_id": 2,
+      "target_column": "income",
+      "class_0": "<=50K",
+      "class_1": ">50K",
+      "rows": 48842,
+      "features": 14
+    },
+    {
+      "dataset": "GermanCredit",
+      "uci_id": 144,
+      "target_column": "class",
+      "class_0": "1",
+      "class_1": "2",
+      "rows": 1000,
+      "features": 20
+    },
+    {
+      "dataset": "BankMarketing",
+      "uci_id": 222,
+      "target_column": "y",
+      "class_0": "no",
+      "class_1": "yes",
+      "rows": 45211,
+      "features": 16
+    }
+  ],
+  "note": "All values are generated at runtime. Observational adjustment is not causal proof."
+}

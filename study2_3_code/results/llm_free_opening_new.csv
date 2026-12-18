@@ -1,0 +1,82 @@
+Model,Run,id,p,opening,bad_risk_label
+gemini,run1,R15,19.4%,"The model classifies this applicant as a bad credit risk, though it estimates the chance of default at just 19.4%, indicating fairly low certainty.",True
+gemini,run1,R31,34.7%,"The model classifies this applicant as a bad credit risk, estimating a 34.7% probability that they will default.",True
+gemini,run1,R35,35.9%,"The model predicts this applicant is a bad credit risk, estimating a 35.9% chance of default.",True
+gemini,run1,R38,29.3%,"The model predicts that this applicant is a bad credit risk, estimating the likelihood of this outcome at 29.3%.",True
+gemini,run1,R55,43.0%,"The model flags this applicant as a bad credit risk, estimating a 43% likelihood of default, which indicates a moderate level of risk.",True
+gemini,run1,R58,33.4%,"The model classifies this applicant as a bad credit risk, though it estimates only a 33.4% chance of this outcome, meaning it sees a fairly low likelihood of trouble.",True
+gemini,run1,R81,28.5%,"The model predicts that this applicant is a bad credit risk, estimating that likelihood at 28.5%.",True
+gemini,run1,R82,29.6%,"The model flags this applicant as a bad credit risk, estimating a 29.6% likelihood of repayment issues.",True
+gemini,run2,R15,19.4%,"The model flags this applicant as a bad credit risk, though it estimates a relatively low 19.4% probability of default.",True
+mistral,run1,R15,19.4%,"The model predicts that this individual poses a risk for bad credit, with a probability of 19.4%.",True
+mistral,run1,R31,34.7%,"The model predicts that this individual poses a risk for bad credit, with a probability of 34.7%.",True
+mistral,run1,R35,35.9%,"The model predicts that this individual poses a high risk for bad credit, with a probability of 35.9%.",True
+mistral,run1,R38,29.3%,The model predicts a potential bad credit risk for this individual with a probability of 29.3%.,True
+mistral,run1,R55,43.0%,"The model predicts that this individual poses a high risk for bad credit, with a probability of 43.0%.",True
+mistral,run1,R58,33.4%,"The model predicts that this individual presents a higher risk for bad credit, with a probability of 33.4%.",True
+mistral,run1,R81,28.5%,"The model predicts that this individual presents a higher risk for bad credit, with a probability of 28.5%.",True
+mistral,run1,R82,29.6%,"The model predicts that this individual poses a risk for bad credit, with a probability of 29.6%.",True
+mistral,run2,R15,19.4%,"The model predicts that this individual presents a higher risk for bad credit, with a probability of 19.4%.",True
+mistral,run2,R31,34.7%,"The model predicts that this individual poses a high risk of bad credit, with a probability of 34.7%.",True
+mistral,run2,R35,35.9%,"The model predicts that this customer has a high risk of bad credit, with a probability of 35.9%.",True
+mistral,run2,R38,29.3%,The model predicts a potential bad credit risk for this individual with a probability of 29.3%.,True
+mistral,run2,R55,43.0%,"The model predicts that this client poses a high risk for bad credit, with a probability of 43.0%.",True
+mistral,run2,R58,33.4%,The model predicts a potential bad credit risk for this individual with a probability of 33.4%.,True
+mistral,run2,R81,28.5%,"The model predicts that this potential borrower presents a higher risk for bad credit, with a probability of 28.5%.",True
+mistral,run2,R82,29.6%,"The model predicts that this applicant has a higher risk of bad credit, with a probability of 29.6%.",True
+mistral,run3,R15,19.4%,"The model predicts that this individual poses a risk for bad credit, with a probability of 19.4%.",True
+mistral,run3,R31,34.7%,"The model predicts that this individual is at a higher risk of bad credit, with a probability of 34.7%.",True
+mistral,run3,R35,35.9%,"In this prediction, the model suggests a higher risk of bad credit for the individual, with a probability of 35.9%.",True
+mistral,run3,R38,29.3%,"The model predicts a potential bad credit risk for this individual, with a probability of 29.3%.",True
+mistral,run3,R55,43.0%,"The model predicts that this individual has a higher risk of bad credit, with a 43.0% probability.",True
+mistral,run3,R58,33.4%,"In analyzing this individual's credit risk, our model predicts a higher likelihood of bad credit risk with a probability of 33.4%.",True
+mistral,run3,R81,28.5%,"The model predicts a higher risk of bad credit for this individual, with a probability of 28.5%.",True
+mistral,run3,R82,29.6%,"Based on the analysis of the loan application, the model predicts a higher risk of bad credit.",True
+phi,run1,R15,19.4%,The model predicts a 19.4% chance of bad credit risk for this person.,False
+phi,run1,R31,34.7%,The model predicts a 34.7% chance of bad credit risk for this person.,False
+phi,run1,R35,35.9%,The model predicts a 35.9% chance of bad credit risk for this customer.,False
+phi,run1,R38,29.3%,"The model predicts a 29.3% chance of bad credit risk, which is fairly high.",False
+phi,run1,R55,43.0%,The model predicts a 43% chance of bad credit risk for this customer.,False
+phi,run1,R58,33.4%,The model predicts a 33.4% chance of bad credit risk for this person.,False
+phi,run1,R81,28.5%,The model predicts a 28.5% chance of bad credit risk for this person.,False
+phi,run1,R82,29.6%,The model predicts a 29.6% chance of bad credit risk for this loan application.,False
+phi,run2,R15,19.4%,"The model predicts a 19.4% chance of bad credit risk for the customer, which is fairly low but still significant.",False
+phi,run2,R31,34.7%,"The model predicts a 34.7% chance of bad credit risk, and it is fairly confident in this prediction.",False
+phi,run2,R35,35.9%,Our model predicts a 35.9% chance of bad credit risk for this customer.,False
+phi,run2,R38,29.3%,The model predicts a 29.3% chance of bad credit risk.,False
+phi,run2,R55,43.0%,"The model predicts a 43% chance of bad credit risk for this customer, which is relatively high.",False
+phi,run2,R58,33.4%,Our model predicts a 33.4% chance of bad credit risk for this person.,False
+phi,run2,R81,28.5%,Our model predicts a 28.5% chance of bad credit risk for this individual.,False
+phi,run2,R82,29.6%,"The model predicts a 29.6% chance of bad credit risk, indicating a relatively high likelihood that the person may default.",False
+phi,run3,R15,19.4%,Our model predicts a 19.4% chance that this person will face bad credit risk.,False
+phi,run3,R31,34.7%,The model predicts that there is a 34.7% chance of bad credit risk for this customer.,False
+phi,run3,R35,35.9%,The model predicts a 35.9% chance that a customer will be a bad credit risk.,False
+phi,run3,R38,29.3%,The model predicts a 29.3% chance of bad credit risk for this customer.,False
+phi,run3,R55,43.0%,"The model predicts a 43% chance of bad credit risk, meaning it's quite likely that this person might default.",False
+phi,run3,R58,33.4%,Our model predicts a 33.4% chance of bad credit risk for this person.,False
+phi,run3,R81,28.5%,The model predicts a 28.5% chance of bad credit risk for this customer.,False
+phi,run3,R82,29.6%,The model predicts a 29.6% chance of bad credit risk for this loan application.,False
+qwen,run1,R15,19.4%,The model predicts this customer has a 19.4% chance of being a bad credit risk.,False
+qwen,run1,R31,34.7%,The model predicts a 34.7% chance that this person is a bad credit risk.,False
+qwen,run1,R35,35.9%,The model predicts this customer has a 35.9% chance of being a bad credit risk.,False
+qwen,run1,R38,29.3%,The model predicts this customer has a 29.3% chance of being a bad credit risk.,False
+qwen,run1,R55,43.0%,The model predicts a 43% chance that this customer is a bad credit risk.,False
+qwen,run1,R58,33.4%,The model predicts this person has a 33.4% chance of being a bad credit risk.,False
+qwen,run1,R81,28.5%,The model predicts this person has a 28.5% chance of being a bad credit risk.,False
+qwen,run1,R82,29.6%,The model predicts this customer has a 29.6% chance of being a bad credit risk.,False
+qwen,run2,R15,19.4%,The model predicts this customer has a 19.4% chance of being a bad credit risk.,False
+qwen,run2,R31,34.7%,The model predicts there's a 34.7% chance this person might be a bad credit risk.,False
+qwen,run2,R35,35.9%,The model predicts that this person has a 35.9% chance of being a bad credit risk.,False
+qwen,run2,R38,29.3%,The model predicts a 29.3% chance of being a bad credit risk.,False
+qwen,run2,R55,43.0%,The model predicts a 43.0% chance that this customer is a bad credit risk.,False
+qwen,run2,R58,33.4%,The model predicts a 33.4% chance that this customer is a bad credit risk.,False
+qwen,run2,R81,28.5%,The model predicts a 28.5% chance that this customer is a bad credit risk.,False
+qwen,run2,R82,29.6%,The model predicts this customer has a 29.6% chance of being a bad credit risk.,False
+qwen,run3,R15,19.4%,The model predicts this customer has a 19.4% chance of being a bad credit risk.,False
+qwen,run3,R31,34.7%,The model predicts this person has a 34.7% chance of being a bad credit risk.,False
+qwen,run3,R35,35.9%,The model predicts a 35.9% chance of this customer being a bad credit risk.,False
+qwen,run3,R38,29.3%,"The model predicts this customer has a 29.3% chance of being a bad credit risk, which is relatively low.",False
+qwen,run3,R55,43.0%,The model predicts this customer has a 43% chance of being a bad credit risk.,False
+qwen,run3,R58,33.4%,"The model predicts a 33.4% chance of being a bad credit risk, which is relatively moderate.",False
+qwen,run3,R81,28.5%,The model predicts that this customer has a 28.5% chance of being a bad credit risk.,False
+qwen,run3,R82,29.6%,The model predicts this person has a 29.6% chance of being a bad credit risk.,False

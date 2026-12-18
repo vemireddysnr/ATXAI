@@ -1,0 +1,4142 @@
+[
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "8.6%",
+  "evidence": [
+   {
+    "feature": "euribor3m",
+    "value": "1.281",
+    "typical": "4.857",
+    "change": "+0.1477"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.893",
+    "typical": "93.749",
+    "change": "-0.1344"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-46.2",
+    "typical": "-41.8",
+    "change": "-0.0521"
+   },
+   {
+    "feature": "poutcome",
+    "value": "failure",
+    "typical": "nonexistent",
+    "change": "-0.0457"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.0415"
+   },
+   {
+    "feature": "education",
+    "value": "high.school",
+    "typical": "university.degree",
+    "change": "-0.0281"
+   }
+  ],
+  "id": "R01"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "8.2%",
+  "evidence": [
+   {
+    "feature": "occupation",
+    "value": "Transport-moving",
+    "typical": "Prof-specialty",
+    "change": "+0.1442"
+   },
+   {
+    "feature": "marital-status",
+    "value": "Married-spouse-absent",
+    "typical": "Married-civ-spouse",
+    "change": "-0.1281"
+   },
+   {
+    "feature": "education-num",
+    "value": "4",
+    "typical": "10.0",
+    "change": "-0.0962"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0732"
+   },
+   {
+    "feature": "education",
+    "value": "7th-8th",
+    "typical": "HS-grad",
+    "change": "-0.0330"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "45",
+    "typical": "40.0",
+    "change": "+0.0206"
+   }
+  ],
+  "id": "R02"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "19.3%",
+  "evidence": [
+   {
+    "feature": "cons.price.idx",
+    "value": "93.2",
+    "typical": "93.749",
+    "change": "+0.0971"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-0.1",
+    "typical": "1.1",
+    "change": "+0.0761"
+   },
+   {
+    "feature": "pdays",
+    "value": "4",
+    "typical": "999.0",
+    "change": "+0.0719"
+   },
+   {
+    "feature": "poutcome",
+    "value": "success",
+    "typical": "nonexistent",
+    "change": "+0.0604"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "4.12",
+    "typical": "4.857",
+    "change": "-0.0579"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "wed",
+    "typical": "thu",
+    "change": "+0.0402"
+   }
+  ],
+  "id": "R03"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "47.5%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Divorced",
+    "typical": "Married-civ-spouse",
+    "change": "-0.2292"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.1797"
+   },
+   {
+    "feature": "occupation",
+    "value": "Exec-managerial",
+    "typical": "Prof-specialty",
+    "change": "+0.1166"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "45",
+    "typical": "40.0",
+    "change": "+0.1148"
+   },
+   {
+    "feature": "education",
+    "value": "Bachelors",
+    "typical": "HS-grad",
+    "change": "+0.1057"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.0265"
+   }
+  ],
+  "id": "R04"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "5.9%",
+  "evidence": [
+   {
+    "feature": "occupation",
+    "value": "Other-service",
+    "typical": "Prof-specialty",
+    "change": "-0.0729"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "70",
+    "typical": "40.0",
+    "change": "+0.0458"
+   },
+   {
+    "feature": "marital-status",
+    "value": "Widowed",
+    "typical": "Married-civ-spouse",
+    "change": "-0.0429"
+   },
+   {
+    "feature": "education-num",
+    "value": "3",
+    "typical": "10.0",
+    "change": "-0.0425"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.0190"
+   },
+   {
+    "feature": "native-country",
+    "value": "Mexico",
+    "typical": "United-States",
+    "change": "-0.0104"
+   }
+  ],
+  "id": "R05"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "6.0%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "+0.2655"
+   },
+   {
+    "feature": "occupation",
+    "value": "Machine-op-inspct",
+    "typical": "Prof-specialty",
+    "change": "-0.0552"
+   },
+   {
+    "feature": "age",
+    "value": "26",
+    "typical": "37.0",
+    "change": "-0.0522"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0401"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.0226"
+   },
+   {
+    "feature": "education",
+    "value": "Bachelors",
+    "typical": "HS-grad",
+    "change": "+0.0096"
+   }
+  ],
+  "id": "R06"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "10.2%",
+  "evidence": [
+   {
+    "feature": "occupation",
+    "value": "Other-service",
+    "typical": "Prof-specialty",
+    "change": "-0.1409"
+   },
+   {
+    "feature": "age",
+    "value": "18",
+    "typical": "37.0",
+    "change": "-0.0515"
+   },
+   {
+    "feature": "education-num",
+    "value": "7",
+    "typical": "10.0",
+    "change": "-0.0445"
+   },
+   {
+    "feature": "education",
+    "value": "11th",
+    "typical": "HS-grad",
+    "change": "-0.0139"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "278141",
+    "typical": "178506.0",
+    "change": "+0.0056"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "35",
+    "typical": "40.0",
+    "change": "-0.0021"
+   }
+  ],
+  "id": "R07"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "80.9%",
+  "evidence": [
+   {
+    "feature": "education-num",
+    "value": "14",
+    "typical": "10.0",
+    "change": "-0.1060"
+   },
+   {
+    "feature": "education",
+    "value": "Masters",
+    "typical": "HS-grad",
+    "change": "+0.0455"
+   },
+   {
+    "feature": "native-country",
+    "value": "Philippines",
+    "typical": "United-States",
+    "change": "-0.0437"
+   },
+   {
+    "feature": "occupation",
+    "value": "Tech-support",
+    "typical": "Prof-specialty",
+    "change": "-0.0426"
+   },
+   {
+    "feature": "age",
+    "value": "46",
+    "typical": "37.0",
+    "change": "+0.0271"
+   },
+   {
+    "feature": "race",
+    "value": "Asian-Pac-Islander",
+    "typical": "White",
+    "change": "+0.0030"
+   }
+  ],
+  "id": "R08"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "10.2%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "360",
+    "typical": "180.0",
+    "change": "+0.0687"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "wed",
+    "typical": "thu",
+    "change": "-0.0439"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "1.4",
+    "typical": "1.1",
+    "change": "-0.0409"
+   },
+   {
+    "feature": "education",
+    "value": "high.school",
+    "typical": "university.degree",
+    "change": "-0.0328"
+   },
+   {
+    "feature": "marital",
+    "value": "single",
+    "typical": "married",
+    "change": "-0.0215"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "5228.1",
+    "typical": "5191.0",
+    "change": "-0.0184"
+   }
+  ],
+  "id": "R09"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "39.4%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "+0.2135"
+   },
+   {
+    "feature": "other debtors",
+    "value": "guarantor",
+    "typical": "none",
+    "change": "-0.1396"
+   },
+   {
+    "feature": "age",
+    "value": "25",
+    "typical": "33.0",
+    "change": "+0.0522"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.0470"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.0349"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "4",
+    "typical": "3.0",
+    "change": "+0.0301"
+   }
+  ],
+  "id": "R10"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "55.2%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "-0.2241"
+   },
+   {
+    "feature": "other debtors",
+    "value": "guarantor",
+    "typical": "none",
+    "change": "-0.1560"
+   },
+   {
+    "feature": "credit history",
+    "value": "no credits taken",
+    "typical": "existing credits paid so far",
+    "change": "+0.0606"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "male, divorced",
+    "typical": "male, single",
+    "change": "+0.0576"
+   },
+   {
+    "feature": "number of existing credits",
+    "value": "2",
+    "typical": "1.0",
+    "change": "+0.0440"
+   },
+   {
+    "feature": "loan amount",
+    "value": "4583",
+    "typical": "2300.0",
+    "change": "+0.0426"
+   }
+  ],
+  "id": "R11"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "52.6%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "-0.2106"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "new car",
+    "typical": "radio or television",
+    "change": "+0.1499"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "1",
+    "typical": "3.0",
+    "change": "-0.0904"
+   },
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "-0.0839"
+   },
+   {
+    "feature": "age",
+    "value": "24",
+    "typical": "33.0",
+    "change": "+0.0782"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.0769"
+   }
+  ],
+  "id": "R12"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "33.6%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "200 DM or more",
+    "typical": "no checking account",
+    "change": "+0.1253"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "9",
+    "typical": "18.0",
+    "change": "-0.1236"
+   },
+   {
+    "feature": "credit history",
+    "value": "no credits taken",
+    "typical": "existing credits paid so far",
+    "change": "+0.0713"
+   },
+   {
+    "feature": "telephone",
+    "value": "yes",
+    "typical": "none",
+    "change": "-0.0489"
+   },
+   {
+    "feature": "number of existing credits",
+    "value": "2",
+    "typical": "1.0",
+    "change": "+0.0243"
+   },
+   {
+    "feature": "years in current job",
+    "value": "under 1",
+    "typical": "1 to 4",
+    "change": "+0.0219"
+   }
+  ],
+  "id": "R13"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "14.1%",
+  "evidence": [
+   {
+    "feature": "euribor3m",
+    "value": "1.453",
+    "typical": "4.857",
+    "change": "+0.1605"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.075",
+    "typical": "93.749",
+    "change": "-0.1040"
+   },
+   {
+    "feature": "default",
+    "value": "unknown",
+    "typical": "no",
+    "change": "-0.0955"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.0860"
+   },
+   {
+    "feature": "poutcome",
+    "value": "failure",
+    "typical": "nonexistent",
+    "change": "-0.0456"
+   },
+   {
+    "feature": "education",
+    "value": "high.school",
+    "typical": "university.degree",
+    "change": "-0.0381"
+   }
+  ],
+  "id": "R14"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "19.4%",
+  "evidence": [
+   {
+    "feature": "savings",
+    "value": "1000 DM or more",
+    "typical": "below 100 DM",
+    "change": "+0.1186"
+   },
+   {
+    "feature": "checking account status",
+    "value": "200 DM or more",
+    "typical": "no checking account",
+    "change": "+0.1069"
+   },
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "-0.0858"
+   },
+   {
+    "feature": "telephone",
+    "value": "yes",
+    "typical": "none",
+    "change": "-0.0427"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "male, divorced",
+    "typical": "male, single",
+    "change": "+0.0388"
+   },
+   {
+    "feature": "age",
+    "value": "36",
+    "typical": "33.0",
+    "change": "-0.0368"
+   }
+  ],
+  "id": "R15"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "3.8%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Divorced",
+    "typical": "Married-civ-spouse",
+    "change": "-0.1311"
+   },
+   {
+    "feature": "occupation",
+    "value": "Adm-clerical",
+    "typical": "Prof-specialty",
+    "change": "-0.0448"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0278"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.0221"
+   },
+   {
+    "feature": "age",
+    "value": "20",
+    "typical": "37.0",
+    "change": "-0.0182"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "334633",
+    "typical": "178506.0",
+    "change": "+0.0051"
+   }
+  ],
+  "id": "R16"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "86.7%",
+  "evidence": [
+   {
+    "feature": "capital-loss",
+    "value": "1848",
+    "typical": "0.0",
+    "change": "-0.1986"
+   },
+   {
+    "feature": "native-country",
+    "value": "Peru",
+    "typical": "United-States",
+    "change": "-0.0776"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.0656"
+   },
+   {
+    "feature": "age",
+    "value": "34",
+    "typical": "37.0",
+    "change": "-0.0126"
+   },
+   {
+    "feature": "education",
+    "value": "Bachelors",
+    "typical": "HS-grad",
+    "change": "+0.0097"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "223212",
+    "typical": "178506.0",
+    "change": "-0.0007"
+   }
+  ],
+  "id": "R17"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "8.9%",
+  "evidence": [
+   {
+    "feature": "education-num",
+    "value": "3",
+    "typical": "10.0",
+    "change": "-0.1882"
+   },
+   {
+    "feature": "occupation",
+    "value": "Craft-repair",
+    "typical": "Prof-specialty",
+    "change": "-0.1162"
+   },
+   {
+    "feature": "native-country",
+    "value": "Mexico",
+    "typical": "United-States",
+    "change": "-0.0570"
+   },
+   {
+    "feature": "education",
+    "value": "5th-6th",
+    "typical": "HS-grad",
+    "change": "-0.0424"
+   },
+   {
+    "feature": "age",
+    "value": "30",
+    "typical": "37.0",
+    "change": "-0.0158"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "136651",
+    "typical": "178506.0",
+    "change": "-0.0010"
+   }
+  ],
+  "id": "R18"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "53.0%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "+0.2956"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.1662"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "2",
+    "typical": "3.0",
+    "change": "-0.0523"
+   },
+   {
+    "feature": "loan amount",
+    "value": "1282",
+    "typical": "2300.0",
+    "change": "+0.0375"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.0291"
+   },
+   {
+    "feature": "years at current address",
+    "value": "4",
+    "typical": "3.0",
+    "change": "-0.0153"
+   }
+  ],
+  "id": "R19"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "22.0%",
+  "evidence": [
+   {
+    "feature": "cons.price.idx",
+    "value": "92.893",
+    "typical": "93.749",
+    "change": "-0.1533"
+   },
+   {
+    "feature": "poutcome",
+    "value": "failure",
+    "typical": "nonexistent",
+    "change": "-0.1382"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.266",
+    "typical": "4.857",
+    "change": "-0.1252"
+   },
+   {
+    "feature": "duration",
+    "value": "362",
+    "typical": "180.0",
+    "change": "+0.1173"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.1134"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-46.2",
+    "typical": "-41.8",
+    "change": "-0.0413"
+   }
+  ],
+  "id": "R20"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "69.2%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-2.9",
+    "typical": "1.1",
+    "change": "-0.3785"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "5076.2",
+    "typical": "5191.0",
+    "change": "+0.1736"
+   },
+   {
+    "feature": "month",
+    "value": "jun",
+    "typical": "may",
+    "change": "+0.1042"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.26",
+    "typical": "4.857",
+    "change": "+0.0929"
+   },
+   {
+    "feature": "duration",
+    "value": "209",
+    "typical": "180.0",
+    "change": "+0.0525"
+   },
+   {
+    "feature": "education",
+    "value": "professional.course",
+    "typical": "university.degree",
+    "change": "-0.0401"
+   }
+  ],
+  "id": "R21"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "83.4%",
+  "evidence": [
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "-0.0888"
+   },
+   {
+    "feature": "education",
+    "value": "Bachelors",
+    "typical": "HS-grad",
+    "change": "+0.0544"
+   },
+   {
+    "feature": "occupation",
+    "value": "Sales",
+    "typical": "Prof-specialty",
+    "change": "-0.0314"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "60",
+    "typical": "40.0",
+    "change": "+0.0212"
+   },
+   {
+    "feature": "age",
+    "value": "49",
+    "typical": "37.0",
+    "change": "+0.0109"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "124356",
+    "typical": "178506.0",
+    "change": "-0.0035"
+   }
+  ],
+  "id": "R22"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "88.8%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.7",
+    "typical": "1.1",
+    "change": "+0.2760"
+   },
+   {
+    "feature": "duration",
+    "value": "486",
+    "typical": "180.0",
+    "change": "+0.2084"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "0.861",
+    "typical": "4.857",
+    "change": "+0.1705"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "4991.6",
+    "typical": "5191.0",
+    "change": "+0.1679"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "fri",
+    "typical": "thu",
+    "change": "-0.0244"
+   },
+   {
+    "feature": "housing",
+    "value": "no",
+    "typical": "yes",
+    "change": "-0.0228"
+   }
+  ],
+  "id": "R23"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "10.8%",
+  "evidence": [
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "+0.0682"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "repairs",
+    "typical": "radio or television",
+    "change": "+0.0444"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.0438"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.0332"
+   },
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "-0.0320"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0320"
+   }
+  ],
+  "id": "R24"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "20.8%",
+  "evidence": [
+   {
+    "feature": "euribor3m",
+    "value": "1.334",
+    "typical": "4.857",
+    "change": "-0.1799"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.893",
+    "typical": "93.749",
+    "change": "-0.1707"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.0977"
+   },
+   {
+    "feature": "duration",
+    "value": "289",
+    "typical": "180.0",
+    "change": "+0.0634"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-46.2",
+    "typical": "-41.8",
+    "change": "-0.0477"
+   },
+   {
+    "feature": "education",
+    "value": "professional.course",
+    "typical": "university.degree",
+    "change": "-0.0471"
+   }
+  ],
+  "id": "R25"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "29.2%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "+0.2507"
+   },
+   {
+    "feature": "capital-loss",
+    "value": "2231",
+    "typical": "0.0",
+    "change": "+0.1683"
+   },
+   {
+    "feature": "age",
+    "value": "27",
+    "typical": "37.0",
+    "change": "-0.0785"
+   },
+   {
+    "feature": "education",
+    "value": "Some-college",
+    "typical": "HS-grad",
+    "change": "+0.0589"
+   },
+   {
+    "feature": "occupation",
+    "value": "Protective-serv",
+    "typical": "Prof-specialty",
+    "change": "+0.0318"
+   },
+   {
+    "feature": "workclass",
+    "value": "Local-gov",
+    "typical": "Private",
+    "change": "+0.0261"
+   }
+  ],
+  "id": "R26"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "23.6%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Divorced",
+    "typical": "Married-civ-spouse",
+    "change": "+0.2315"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "15",
+    "typical": "40.0",
+    "change": "-0.0749"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0636"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.0490"
+   },
+   {
+    "feature": "age",
+    "value": "29",
+    "typical": "37.0",
+    "change": "-0.0464"
+   },
+   {
+    "feature": "capital-gain",
+    "value": "2463",
+    "typical": "0.0",
+    "change": "+0.0315"
+   }
+  ],
+  "id": "R27"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "28.0%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "498",
+    "typical": "180.0",
+    "change": "+0.2165"
+   },
+   {
+    "feature": "month",
+    "value": "jul",
+    "typical": "may",
+    "change": "+0.0564"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "1.4",
+    "typical": "1.1",
+    "change": "-0.0420"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.918",
+    "typical": "93.749",
+    "change": "+0.0138"
+   },
+   {
+    "feature": "marital",
+    "value": "single",
+    "typical": "married",
+    "change": "-0.0103"
+   },
+   {
+    "feature": "campaign",
+    "value": "1",
+    "typical": "2.0",
+    "change": "+0.0046"
+   }
+  ],
+  "id": "R28"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "28.2%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "83",
+    "typical": "180.0",
+    "change": "-0.1404"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.893",
+    "typical": "93.749",
+    "change": "-0.1297"
+   },
+   {
+    "feature": "pdays",
+    "value": "1",
+    "typical": "999.0",
+    "change": "+0.1180"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.266",
+    "typical": "4.857",
+    "change": "-0.1043"
+   },
+   {
+    "feature": "poutcome",
+    "value": "success",
+    "typical": "nonexistent",
+    "change": "+0.1041"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.1011"
+   }
+  ],
+  "id": "R29"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "92.2%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "967",
+    "typical": "180.0",
+    "change": "-0.2435"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.7",
+    "typical": "1.1",
+    "change": "+0.1243"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "0.81",
+    "typical": "4.857",
+    "change": "+0.1207"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "4991.6",
+    "typical": "5191.0",
+    "change": "+0.0910"
+   },
+   {
+    "feature": "month",
+    "value": "jul",
+    "typical": "may",
+    "change": "+0.0190"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "94.215",
+    "typical": "93.749",
+    "change": "+0.0084"
+   }
+  ],
+  "id": "R30"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "34.7%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "+0.2618"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0614"
+   },
+   {
+    "feature": "savings",
+    "value": "500 to 1000 DM",
+    "typical": "below 100 DM",
+    "change": "-0.0614"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "male, married",
+    "typical": "male, single",
+    "change": "+0.0523"
+   },
+   {
+    "feature": "property",
+    "value": "real estate",
+    "typical": "car or other",
+    "change": "-0.0339"
+   },
+   {
+    "feature": "years in current job",
+    "value": "7 or more",
+    "typical": "1 to 4",
+    "change": "-0.0187"
+   }
+  ],
+  "id": "R31"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "3.6%",
+  "evidence": [
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "+0.0736"
+   },
+   {
+    "feature": "age",
+    "value": "52",
+    "typical": "33.0",
+    "change": "-0.0115"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0112"
+   },
+   {
+    "feature": "property",
+    "value": "real estate",
+    "typical": "car or other",
+    "change": "-0.0100"
+   },
+   {
+    "feature": "number of existing credits",
+    "value": "3",
+    "typical": "1.0",
+    "change": "+0.0081"
+   },
+   {
+    "feature": "years at current address",
+    "value": "4",
+    "typical": "3.0",
+    "change": "-0.0043"
+   }
+  ],
+  "id": "R32"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "3.9%",
+  "evidence": [
+   {
+    "feature": "marital",
+    "value": "single",
+    "typical": "married",
+    "change": "+0.0586"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "5228.1",
+    "typical": "5191.0",
+    "change": "-0.0303"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "mon",
+    "typical": "thu",
+    "change": "+0.0180"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "1.4",
+    "typical": "1.1",
+    "change": "-0.0161"
+   },
+   {
+    "feature": "housing",
+    "value": "no",
+    "typical": "yes",
+    "change": "+0.0138"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.918",
+    "typical": "93.749",
+    "change": "-0.0112"
+   }
+  ],
+  "id": "R33"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "11.7%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "445",
+    "typical": "180.0",
+    "change": "-0.0902"
+   },
+   {
+    "feature": "marital",
+    "value": "single",
+    "typical": "married",
+    "change": "-0.0390"
+   },
+   {
+    "feature": "education",
+    "value": "basic.9y",
+    "typical": "university.degree",
+    "change": "-0.0323"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "1.4",
+    "typical": "1.1",
+    "change": "-0.0323"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "4.96",
+    "typical": "4.857",
+    "change": "-0.0262"
+   },
+   {
+    "feature": "job",
+    "value": "blue-collar",
+    "typical": "admin.",
+    "change": "-0.0252"
+   }
+  ],
+  "id": "R34"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "35.9%",
+  "evidence": [
+   {
+    "feature": "loan duration in months",
+    "value": "6",
+    "typical": "18.0",
+    "change": "+0.2814"
+   },
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "+0.2224"
+   },
+   {
+    "feature": "property",
+    "value": "real estate",
+    "typical": "car or other",
+    "change": "-0.1421"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "new car",
+    "typical": "radio or television",
+    "change": "+0.0790"
+   },
+   {
+    "feature": "telephone",
+    "value": "yes",
+    "typical": "none",
+    "change": "-0.0491"
+   },
+   {
+    "feature": "years in current job",
+    "value": "under 1",
+    "typical": "1 to 4",
+    "change": "+0.0474"
+   }
+  ],
+  "id": "R35"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "33.4%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "-0.2397"
+   },
+   {
+    "feature": "job type",
+    "value": "unskilled resident",
+    "typical": "skilled",
+    "change": "-0.0707"
+   },
+   {
+    "feature": "telephone",
+    "value": "yes",
+    "typical": "none",
+    "change": "-0.0588"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0486"
+   },
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "-0.0449"
+   },
+   {
+    "feature": "years at current address",
+    "value": "4",
+    "typical": "3.0",
+    "change": "-0.0411"
+   }
+  ],
+  "id": "R36"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "11.4%",
+  "evidence": [
+   {
+    "feature": "euribor3m",
+    "value": "1.344",
+    "typical": "4.857",
+    "change": "-0.1671"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.893",
+    "typical": "93.749",
+    "change": "-0.1462"
+   },
+   {
+    "feature": "default",
+    "value": "unknown",
+    "typical": "no",
+    "change": "-0.0974"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.0562"
+   },
+   {
+    "feature": "duration",
+    "value": "325",
+    "typical": "180.0",
+    "change": "+0.0558"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-46.2",
+    "typical": "-41.8",
+    "change": "-0.0362"
+   }
+  ],
+  "id": "R37"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "29.3%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "+0.1877"
+   },
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "-0.1434"
+   },
+   {
+    "feature": "housing",
+    "value": "rent",
+    "typical": "own",
+    "change": "+0.0539"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0394"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "1",
+    "typical": "3.0",
+    "change": "-0.0365"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "furniture",
+    "typical": "radio or television",
+    "change": "+0.0363"
+   }
+  ],
+  "id": "R38"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "51.5%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-2.9",
+    "typical": "1.1",
+    "change": "+0.2907"
+   },
+   {
+    "feature": "duration",
+    "value": "96",
+    "typical": "180.0",
+    "change": "-0.2011"
+   },
+   {
+    "feature": "month",
+    "value": "jun",
+    "typical": "may",
+    "change": "+0.1085"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "5076.2",
+    "typical": "5191.0",
+    "change": "+0.0989"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.963",
+    "typical": "93.749",
+    "change": "-0.0434"
+   },
+   {
+    "feature": "age",
+    "value": "27",
+    "typical": "38.0",
+    "change": "+0.0340"
+   }
+  ],
+  "id": "R39"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "14.4%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "485",
+    "typical": "180.0",
+    "change": "+0.1188"
+   },
+   {
+    "feature": "contact",
+    "value": "telephone",
+    "typical": "cellular",
+    "change": "-0.1081"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-36.4",
+    "typical": "-41.8",
+    "change": "-0.0199"
+   },
+   {
+    "feature": "education",
+    "value": "professional.course",
+    "typical": "university.degree",
+    "change": "-0.0199"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.994",
+    "typical": "93.749",
+    "change": "-0.0192"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "tue",
+    "typical": "thu",
+    "change": "-0.0090"
+   }
+  ],
+  "id": "R40"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "27.9%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "-0.1356"
+   },
+   {
+    "feature": "education",
+    "value": "high.school",
+    "typical": "university.degree",
+    "change": "-0.1232"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.453",
+    "typical": "4.857",
+    "change": "-0.1118"
+   },
+   {
+    "feature": "month",
+    "value": "apr",
+    "typical": "may",
+    "change": "+0.1104"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.075",
+    "typical": "93.749",
+    "change": "-0.1066"
+   },
+   {
+    "feature": "job",
+    "value": "services",
+    "typical": "admin.",
+    "change": "-0.0484"
+   }
+  ],
+  "id": "R41"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "28.2%",
+  "evidence": [
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "-0.1355"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "new car",
+    "typical": "radio or television",
+    "change": "+0.1324"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.0565"
+   },
+   {
+    "feature": "loan amount",
+    "value": "1055",
+    "typical": "2300.0",
+    "change": "-0.0395"
+   },
+   {
+    "feature": "property",
+    "value": "savings agreement or insurance",
+    "typical": "car or other",
+    "change": "+0.0285"
+   },
+   {
+    "feature": "years in current job",
+    "value": "under 1",
+    "typical": "1 to 4",
+    "change": "+0.0218"
+   }
+  ],
+  "id": "R42"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "34.1%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "-0.1852"
+   },
+   {
+    "feature": "duration",
+    "value": "412",
+    "typical": "180.0",
+    "change": "+0.1837"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.405",
+    "typical": "4.857",
+    "change": "-0.0952"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.075",
+    "typical": "93.749",
+    "change": "-0.0824"
+   },
+   {
+    "feature": "month",
+    "value": "apr",
+    "typical": "may",
+    "change": "+0.0614"
+   },
+   {
+    "feature": "job",
+    "value": "blue-collar",
+    "typical": "admin.",
+    "change": "-0.0576"
+   }
+  ],
+  "id": "R43"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "6.3%",
+  "evidence": [
+   {
+    "feature": "contact",
+    "value": "telephone",
+    "typical": "cellular",
+    "change": "+0.0517"
+   },
+   {
+    "feature": "duration",
+    "value": "386",
+    "typical": "180.0",
+    "change": "+0.0396"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.994",
+    "typical": "93.749",
+    "change": "-0.0211"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-36.4",
+    "typical": "-41.8",
+    "change": "-0.0148"
+   },
+   {
+    "feature": "marital",
+    "value": "single",
+    "typical": "married",
+    "change": "+0.0112"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "tue",
+    "typical": "thu",
+    "change": "-0.0054"
+   }
+  ],
+  "id": "R44"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "13.7%",
+  "evidence": [
+   {
+    "feature": "euribor3m",
+    "value": "1.244",
+    "typical": "4.857",
+    "change": "-0.1816"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.893",
+    "typical": "93.749",
+    "change": "-0.1634"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "+0.0632"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-46.2",
+    "typical": "-41.8",
+    "change": "-0.0559"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "mon",
+    "typical": "thu",
+    "change": "+0.0292"
+   },
+   {
+    "feature": "housing",
+    "value": "no",
+    "typical": "yes",
+    "change": "+0.0178"
+   }
+  ],
+  "id": "R45"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "30.0%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Widowed",
+    "typical": "Married-civ-spouse",
+    "change": "+0.2114"
+   },
+   {
+    "feature": "age",
+    "value": "67",
+    "typical": "37.0",
+    "change": "+0.0832"
+   },
+   {
+    "feature": "relationship",
+    "value": "Unmarried",
+    "typical": "Husband",
+    "change": "-0.0787"
+   },
+   {
+    "feature": "education-num",
+    "value": "9",
+    "typical": "10.0",
+    "change": "-0.0289"
+   },
+   {
+    "feature": "occupation",
+    "value": "Exec-managerial",
+    "typical": "Prof-specialty",
+    "change": "+0.0166"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "38",
+    "typical": "40.0",
+    "change": "-0.0085"
+   }
+  ],
+  "id": "R46"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "9.7%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Married-spouse-absent",
+    "typical": "Married-civ-spouse",
+    "change": "-0.1891"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.0759"
+   },
+   {
+    "feature": "relationship",
+    "value": "Unmarried",
+    "typical": "Husband",
+    "change": "-0.0519"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "10",
+    "typical": "40.0",
+    "change": "-0.0380"
+   },
+   {
+    "feature": "occupation",
+    "value": "Exec-managerial",
+    "typical": "Prof-specialty",
+    "change": "-0.0155"
+   },
+   {
+    "feature": "age",
+    "value": "50",
+    "typical": "37.0",
+    "change": "+0.0125"
+   }
+  ],
+  "id": "R47"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "14.4%",
+  "evidence": [
+   {
+    "feature": "loan duration in months",
+    "value": "7",
+    "typical": "18.0",
+    "change": "-0.0917"
+   },
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "+0.0805"
+   },
+   {
+    "feature": "other debtors",
+    "value": "guarantor",
+    "typical": "none",
+    "change": "-0.0762"
+   },
+   {
+    "feature": "property",
+    "value": "real estate",
+    "typical": "car or other",
+    "change": "-0.0667"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "2",
+    "typical": "3.0",
+    "change": "-0.0081"
+   },
+   {
+    "feature": "years at current address",
+    "value": "2",
+    "typical": "3.0",
+    "change": "+0.0033"
+   }
+  ],
+  "id": "R48"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "81.1%",
+  "evidence": [
+   {
+    "feature": "capital-loss",
+    "value": "1887",
+    "typical": "0.0",
+    "change": "+0.2645"
+   },
+   {
+    "feature": "native-country",
+    "value": "Trinadad&Tobago",
+    "typical": "United-States",
+    "change": "-0.0466"
+   },
+   {
+    "feature": "age",
+    "value": "57",
+    "typical": "37.0",
+    "change": "+0.0384"
+   },
+   {
+    "feature": "race",
+    "value": "Black",
+    "typical": "White",
+    "change": "-0.0332"
+   },
+   {
+    "feature": "education-num",
+    "value": "9",
+    "typical": "10.0",
+    "change": "-0.0276"
+   },
+   {
+    "feature": "occupation",
+    "value": "Tech-support",
+    "typical": "Prof-specialty",
+    "change": "-0.0169"
+   }
+  ],
+  "id": "R49"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "72.0%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "1353",
+    "typical": "180.0",
+    "change": "-0.1681"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.379",
+    "typical": "93.749",
+    "change": "-0.0839"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-3.4",
+    "typical": "1.1",
+    "change": "+0.0720"
+   },
+   {
+    "feature": "cons.conf.idx",
+    "value": "-29.8",
+    "typical": "-41.8",
+    "change": "-0.0432"
+   },
+   {
+    "feature": "job",
+    "value": "technician",
+    "typical": "admin.",
+    "change": "-0.0256"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "wed",
+    "typical": "thu",
+    "change": "+0.0183"
+   }
+  ],
+  "id": "R50"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "79.2%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.1",
+    "typical": "1.1",
+    "change": "-0.3812"
+   },
+   {
+    "feature": "duration",
+    "value": "324",
+    "typical": "180.0",
+    "change": "+0.2271"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "4963.6",
+    "typical": "5191.0",
+    "change": "+0.1800"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.039",
+    "typical": "4.857",
+    "change": "+0.1362"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "94.767",
+    "typical": "93.749",
+    "change": "+0.1179"
+   },
+   {
+    "feature": "month",
+    "value": "nov",
+    "typical": "may",
+    "change": "+0.0573"
+   }
+  ],
+  "id": "R51"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "93.3%",
+  "evidence": [
+   {
+    "feature": "capital-gain",
+    "value": "5178",
+    "typical": "0.0",
+    "change": "-0.1816"
+   },
+   {
+    "feature": "workclass",
+    "value": "Self-emp-inc",
+    "typical": "Private",
+    "change": "+0.0162"
+   },
+   {
+    "feature": "education",
+    "value": "Assoc-acdm",
+    "typical": "HS-grad",
+    "change": "+0.0160"
+   },
+   {
+    "feature": "education-num",
+    "value": "12",
+    "typical": "10.0",
+    "change": "+0.0148"
+   },
+   {
+    "feature": "occupation",
+    "value": "Sales",
+    "typical": "Prof-specialty",
+    "change": "-0.0115"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "48",
+    "typical": "40.0",
+    "change": "+0.0083"
+   }
+  ],
+  "id": "R52"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "11.9%",
+  "evidence": [
+   {
+    "feature": "cons.price.idx",
+    "value": "93.2",
+    "typical": "93.749",
+    "change": "-0.0766"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "4.153",
+    "typical": "4.857",
+    "change": "-0.0570"
+   },
+   {
+    "feature": "duration",
+    "value": "331",
+    "typical": "180.0",
+    "change": "+0.0489"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-0.1",
+    "typical": "1.1",
+    "change": "+0.0489"
+   },
+   {
+    "feature": "default",
+    "value": "unknown",
+    "typical": "no",
+    "change": "+0.0267"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "tue",
+    "typical": "thu",
+    "change": "+0.0125"
+   }
+  ],
+  "id": "R53"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "46.6%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "+0.2111"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "used car",
+    "typical": "radio or television",
+    "change": "-0.1017"
+   },
+   {
+    "feature": "credit history",
+    "value": "all credits at this bank paid",
+    "typical": "existing credits paid so far",
+    "change": "+0.1010"
+   },
+   {
+    "feature": "housing",
+    "value": "rent",
+    "typical": "own",
+    "change": "+0.0829"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "1",
+    "typical": "3.0",
+    "change": "-0.0825"
+   },
+   {
+    "feature": "foreign worker",
+    "value": "no",
+    "typical": "yes",
+    "change": "-0.0822"
+   }
+  ],
+  "id": "R54"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "43.0%",
+  "evidence": [
+   {
+    "feature": "loan amount",
+    "value": "11590",
+    "typical": "2300.0",
+    "change": "+0.1418"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "48",
+    "typical": "18.0",
+    "change": "+0.1183"
+   },
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "-0.1073"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "used car",
+    "typical": "radio or television",
+    "change": "-0.0837"
+   },
+   {
+    "feature": "other instalment plans",
+    "value": "bank",
+    "typical": "none",
+    "change": "+0.0814"
+   },
+   {
+    "feature": "savings",
+    "value": "100 to 500 DM",
+    "typical": "below 100 DM",
+    "change": "-0.0810"
+   }
+  ],
+  "id": "R55"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "4.4%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "-0.2449"
+   },
+   {
+    "feature": "occupation",
+    "value": "Craft-repair",
+    "typical": "Prof-specialty",
+    "change": "-0.0783"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0519"
+   },
+   {
+    "feature": "age",
+    "value": "23",
+    "typical": "37.0",
+    "change": "-0.0446"
+   },
+   {
+    "feature": "education",
+    "value": "Some-college",
+    "typical": "HS-grad",
+    "change": "+0.0109"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "215395",
+    "typical": "178506.0",
+    "change": "-0.0031"
+   }
+  ],
+  "id": "R56"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "23.2%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "459",
+    "typical": "180.0",
+    "change": "-0.1919"
+   },
+   {
+    "feature": "default",
+    "value": "unknown",
+    "typical": "no",
+    "change": "-0.0545"
+   },
+   {
+    "feature": "age",
+    "value": "59",
+    "typical": "38.0",
+    "change": "+0.0519"
+   },
+   {
+    "feature": "month",
+    "value": "jul",
+    "typical": "may",
+    "change": "+0.0373"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "1.4",
+    "typical": "1.1",
+    "change": "-0.0350"
+   },
+   {
+    "feature": "campaign",
+    "value": "7",
+    "typical": "2.0",
+    "change": "+0.0320"
+   }
+  ],
+  "id": "R57"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "33.4%",
+  "evidence": [
+   {
+    "feature": "loan purpose",
+    "value": "new car",
+    "typical": "radio or television",
+    "change": "-0.1795"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.1420"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.0918"
+   },
+   {
+    "feature": "age",
+    "value": "25",
+    "typical": "33.0",
+    "change": "+0.0743"
+   },
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "-0.0714"
+   },
+   {
+    "feature": "property",
+    "value": "savings agreement or insurance",
+    "typical": "car or other",
+    "change": "+0.0666"
+   }
+  ],
+  "id": "R58"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "31.4%",
+  "evidence": [
+   {
+    "feature": "other debtors",
+    "value": "guarantor",
+    "typical": "none",
+    "change": "-0.1821"
+   },
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "+0.1521"
+   },
+   {
+    "feature": "property",
+    "value": "real estate",
+    "typical": "car or other",
+    "change": "-0.1281"
+   },
+   {
+    "feature": "job type",
+    "value": "unskilled resident",
+    "typical": "skilled",
+    "change": "-0.0396"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "male, married",
+    "typical": "male, single",
+    "change": "+0.0115"
+   },
+   {
+    "feature": "age",
+    "value": "25",
+    "typical": "33.0",
+    "change": "+0.0100"
+   }
+  ],
+  "id": "R59"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "4.0%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "-0.3521"
+   },
+   {
+    "feature": "relationship",
+    "value": "Other-relative",
+    "typical": "Husband",
+    "change": "-0.0830"
+   },
+   {
+    "feature": "occupation",
+    "value": "Adm-clerical",
+    "typical": "Prof-specialty",
+    "change": "-0.0576"
+   },
+   {
+    "feature": "capital-loss",
+    "value": "1974",
+    "typical": "0.0",
+    "change": "+0.0327"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.0199"
+   },
+   {
+    "feature": "age",
+    "value": "30",
+    "typical": "37.0",
+    "change": "-0.0119"
+   }
+  ],
+  "id": "R60"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "4.2%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "+0.1948"
+   },
+   {
+    "feature": "relationship",
+    "value": "Own-child",
+    "typical": "Husband",
+    "change": "-0.0833"
+   },
+   {
+    "feature": "occupation",
+    "value": "Machine-op-inspct",
+    "typical": "Prof-specialty",
+    "change": "-0.0451"
+   },
+   {
+    "feature": "capital-gain",
+    "value": "4416",
+    "typical": "0.0",
+    "change": "+0.0343"
+   },
+   {
+    "feature": "age",
+    "value": "25",
+    "typical": "37.0",
+    "change": "-0.0269"
+   },
+   {
+    "feature": "education-num",
+    "value": "9",
+    "typical": "10.0",
+    "change": "-0.0058"
+   }
+  ],
+  "id": "R61"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "16.8%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "-0.3847"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.0970"
+   },
+   {
+    "feature": "age",
+    "value": "29",
+    "typical": "37.0",
+    "change": "-0.0638"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0345"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.0313"
+   },
+   {
+    "feature": "education",
+    "value": "Bachelors",
+    "typical": "HS-grad",
+    "change": "+0.0220"
+   }
+  ],
+  "id": "R62"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "30.3%",
+  "evidence": [
+   {
+    "feature": "other instalment plans",
+    "value": "bank",
+    "typical": "none",
+    "change": "-0.1347"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "furniture",
+    "typical": "radio or television",
+    "change": "+0.0879"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.0819"
+   },
+   {
+    "feature": "other debtors",
+    "value": "co-applicant",
+    "typical": "none",
+    "change": "+0.0728"
+   },
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "-0.0726"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "15",
+    "typical": "18.0",
+    "change": "-0.0613"
+   }
+  ],
+  "id": "R63"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "32.0%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "+0.2107"
+   },
+   {
+    "feature": "credit history",
+    "value": "critical account",
+    "typical": "existing credits paid so far",
+    "change": "-0.1400"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "used car",
+    "typical": "radio or television",
+    "change": "-0.0774"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.0619"
+   },
+   {
+    "feature": "housing",
+    "value": "rent",
+    "typical": "own",
+    "change": "+0.0500"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "30",
+    "typical": "18.0",
+    "change": "+0.0464"
+   }
+  ],
+  "id": "R64"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "92.6%",
+  "evidence": [
+   {
+    "feature": "capital-gain",
+    "value": "20051",
+    "typical": "0.0",
+    "change": "+0.2740"
+   },
+   {
+    "feature": "age",
+    "value": "67",
+    "typical": "37.0",
+    "change": "-0.0231"
+   },
+   {
+    "feature": "occupation",
+    "value": "Sales",
+    "typical": "Prof-specialty",
+    "change": "+0.0133"
+   },
+   {
+    "feature": "education",
+    "value": "Some-college",
+    "typical": "HS-grad",
+    "change": "+0.0102"
+   },
+   {
+    "feature": "workclass",
+    "value": "Self-emp-inc",
+    "typical": "Private",
+    "change": "+0.0047"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "22313",
+    "typical": "178506.0",
+    "change": "-0.0028"
+   }
+  ],
+  "id": "R65"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "31.6%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-1.8",
+    "typical": "1.1",
+    "change": "-0.1918"
+   },
+   {
+    "feature": "duration",
+    "value": "376",
+    "typical": "180.0",
+    "change": "+0.1441"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.466",
+    "typical": "4.857",
+    "change": "-0.1046"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.075",
+    "typical": "93.749",
+    "change": "-0.0821"
+   },
+   {
+    "feature": "poutcome",
+    "value": "failure",
+    "typical": "nonexistent",
+    "change": "-0.0787"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "mon",
+    "typical": "thu",
+    "change": "-0.0774"
+   }
+  ],
+  "id": "R66"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "46.2%",
+  "evidence": [
+   {
+    "feature": "occupation",
+    "value": "Machine-op-inspct",
+    "typical": "Prof-specialty",
+    "change": "+0.1733"
+   },
+   {
+    "feature": "relationship",
+    "value": "Wife",
+    "typical": "Husband",
+    "change": "+0.1153"
+   },
+   {
+    "feature": "education-num",
+    "value": "9",
+    "typical": "10.0",
+    "change": "-0.0600"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "+0.0261"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "112181",
+    "typical": "178506.0",
+    "change": "-0.0170"
+   },
+   {
+    "feature": "age",
+    "value": "42",
+    "typical": "37.0",
+    "change": "+0.0113"
+   }
+  ],
+  "id": "R67"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "43.1%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "+0.2696"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "new car",
+    "typical": "radio or television",
+    "change": "+0.1398"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.1025"
+   },
+   {
+    "feature": "loan amount",
+    "value": "6078",
+    "typical": "2300.0",
+    "change": "+0.0377"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "2",
+    "typical": "3.0",
+    "change": "-0.0174"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0160"
+   }
+  ],
+  "id": "R68"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "70.5%",
+  "evidence": [
+   {
+    "feature": "workclass",
+    "value": "Federal-gov",
+    "typical": "Private",
+    "change": "-0.0960"
+   },
+   {
+    "feature": "occupation",
+    "value": "Adm-clerical",
+    "typical": "Prof-specialty",
+    "change": "-0.0510"
+   },
+   {
+    "feature": "age",
+    "value": "65",
+    "typical": "37.0",
+    "change": "+0.0337"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "44807",
+    "typical": "178506.0",
+    "change": "-0.0304"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "48",
+    "typical": "40.0",
+    "change": "+0.0171"
+   },
+   {
+    "feature": "education",
+    "value": "Some-college",
+    "typical": "HS-grad",
+    "change": "-0.0042"
+   }
+  ],
+  "id": "R69"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "67.4%",
+  "evidence": [
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "-0.1654"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.1333"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "appliances",
+    "typical": "radio or television",
+    "change": "+0.1154"
+   },
+   {
+    "feature": "credit history",
+    "value": "all credits at this bank paid",
+    "typical": "existing credits paid so far",
+    "change": "+0.0732"
+   },
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "+0.0721"
+   },
+   {
+    "feature": "property",
+    "value": "none or unknown",
+    "typical": "car or other",
+    "change": "+0.0468"
+   }
+  ],
+  "id": "R70"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "3.2%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "+0.2571"
+   },
+   {
+    "feature": "occupation",
+    "value": "Other-service",
+    "typical": "Prof-specialty",
+    "change": "-0.2104"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0793"
+   },
+   {
+    "feature": "age",
+    "value": "36",
+    "typical": "37.0",
+    "change": "-0.0048"
+   },
+   {
+    "feature": "education",
+    "value": "Some-college",
+    "typical": "HS-grad",
+    "change": "+0.0020"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "224531",
+    "typical": "178506.0",
+    "change": "-0.0008"
+   }
+  ],
+  "id": "R71"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "44.0%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Divorced",
+    "typical": "Married-civ-spouse",
+    "change": "-0.2371"
+   },
+   {
+    "feature": "education-num",
+    "value": "14",
+    "typical": "10.0",
+    "change": "+0.1520"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "50",
+    "typical": "40.0",
+    "change": "+0.1057"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0802"
+   },
+   {
+    "feature": "workclass",
+    "value": "State-gov",
+    "typical": "Private",
+    "change": "-0.0568"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "67544",
+    "typical": "178506.0",
+    "change": "-0.0545"
+   }
+  ],
+  "id": "R72"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "88.1%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "-0.3160"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "48",
+    "typical": "18.0",
+    "change": "+0.0575"
+   },
+   {
+    "feature": "credit history",
+    "value": "no credits taken",
+    "typical": "existing credits paid so far",
+    "change": "+0.0367"
+   },
+   {
+    "feature": "loan amount",
+    "value": "7119",
+    "typical": "2300.0",
+    "change": "+0.0328"
+   },
+   {
+    "feature": "housing",
+    "value": "free",
+    "typical": "own",
+    "change": "+0.0211"
+   },
+   {
+    "feature": "property",
+    "value": "none or unknown",
+    "typical": "car or other",
+    "change": "+0.0200"
+   }
+  ],
+  "id": "R73"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "19.5%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "508",
+    "typical": "180.0",
+    "change": "+0.1622"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.2",
+    "typical": "93.749",
+    "change": "-0.0907"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "4.191",
+    "typical": "4.857",
+    "change": "-0.0723"
+   },
+   {
+    "feature": "poutcome",
+    "value": "failure",
+    "typical": "nonexistent",
+    "change": "-0.0566"
+   },
+   {
+    "feature": "education",
+    "value": "basic.9y",
+    "typical": "university.degree",
+    "change": "-0.0562"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-0.1",
+    "typical": "1.1",
+    "change": "+0.0559"
+   }
+  ],
+  "id": "R74"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "81.5%",
+  "evidence": [
+   {
+    "feature": "education-num",
+    "value": "15",
+    "typical": "10.0",
+    "change": "+0.2128"
+   },
+   {
+    "feature": "education",
+    "value": "Prof-school",
+    "typical": "HS-grad",
+    "change": "+0.1350"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "30",
+    "typical": "40.0",
+    "change": "-0.0796"
+   },
+   {
+    "feature": "age",
+    "value": "63",
+    "typical": "37.0",
+    "change": "-0.0198"
+   },
+   {
+    "feature": "workclass",
+    "value": "Self-emp-not-inc",
+    "typical": "Private",
+    "change": "+0.0066"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "168048",
+    "typical": "178506.0",
+    "change": "+0.0040"
+   }
+  ],
+  "id": "R75"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "46.2%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "-0.1264"
+   },
+   {
+    "feature": "job type",
+    "value": "unskilled resident",
+    "typical": "skilled",
+    "change": "-0.0999"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "12",
+    "typical": "18.0",
+    "change": "-0.0808"
+   },
+   {
+    "feature": "other debtors",
+    "value": "co-applicant",
+    "typical": "none",
+    "change": "+0.0794"
+   },
+   {
+    "feature": "instalment rate",
+    "value": "2",
+    "typical": "3.0",
+    "change": "-0.0323"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "furniture",
+    "typical": "radio or television",
+    "change": "+0.0200"
+   }
+  ],
+  "id": "R76"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "84.3%",
+  "evidence": [
+   {
+    "feature": "education-num",
+    "value": "14",
+    "typical": "10.0",
+    "change": "-0.1093"
+   },
+   {
+    "feature": "education",
+    "value": "Masters",
+    "typical": "HS-grad",
+    "change": "+0.0449"
+   },
+   {
+    "feature": "occupation",
+    "value": "Sales",
+    "typical": "Prof-specialty",
+    "change": "-0.0351"
+   },
+   {
+    "feature": "workclass",
+    "value": "Self-emp-inc",
+    "typical": "Private",
+    "change": "+0.0218"
+   },
+   {
+    "feature": "age",
+    "value": "50",
+    "typical": "37.0",
+    "change": "+0.0211"
+   },
+   {
+    "feature": "fnlwgt",
+    "value": "251240",
+    "typical": "178506.0",
+    "change": "+0.0065"
+   }
+  ],
+  "id": "R77"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "53.2%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "-0.2752"
+   },
+   {
+    "feature": "housing",
+    "value": "rent",
+    "typical": "own",
+    "change": "+0.1246"
+   },
+   {
+    "feature": "savings",
+    "value": "100 to 500 DM",
+    "typical": "below 100 DM",
+    "change": "-0.0911"
+   },
+   {
+    "feature": "telephone",
+    "value": "yes",
+    "typical": "none",
+    "change": "-0.0696"
+   },
+   {
+    "feature": "years in current job",
+    "value": "under 1",
+    "typical": "1 to 4",
+    "change": "+0.0650"
+   },
+   {
+    "feature": "personal status and sex",
+    "value": "male, married",
+    "typical": "male, single",
+    "change": "+0.0587"
+   }
+  ],
+  "id": "R78"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "61.6%",
+  "evidence": [
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "+0.2444"
+   },
+   {
+    "feature": "loan amount",
+    "value": "12204",
+    "typical": "2300.0",
+    "change": "+0.1530"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "business",
+    "typical": "radio or television",
+    "change": "+0.0679"
+   },
+   {
+    "feature": "job type",
+    "value": "management",
+    "typical": "skilled",
+    "change": "+0.0277"
+   },
+   {
+    "feature": "checking account status",
+    "value": "0 to 200 DM",
+    "typical": "no checking account",
+    "change": "+0.0218"
+   },
+   {
+    "feature": "other instalment plans",
+    "value": "bank",
+    "typical": "none",
+    "change": "+0.0197"
+   }
+  ],
+  "id": "R79"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "60.8%",
+  "evidence": [
+   {
+    "feature": "checking account status",
+    "value": "below 0 DM",
+    "typical": "no checking account",
+    "change": "-0.2635"
+   },
+   {
+    "feature": "credit history",
+    "value": "all credits at this bank paid",
+    "typical": "existing credits paid so far",
+    "change": "+0.0995"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "furniture",
+    "typical": "radio or television",
+    "change": "+0.0617"
+   },
+   {
+    "feature": "loan amount",
+    "value": "3552",
+    "typical": "2300.0",
+    "change": "-0.0519"
+   },
+   {
+    "feature": "years in current job",
+    "value": "4 to 7",
+    "typical": "1 to 4",
+    "change": "-0.0460"
+   },
+   {
+    "feature": "age",
+    "value": "27",
+    "typical": "33.0",
+    "change": "-0.0304"
+   }
+  ],
+  "id": "R80"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "28.5%",
+  "evidence": [
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "+0.1038"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "appliances",
+    "typical": "radio or television",
+    "change": "+0.0966"
+   },
+   {
+    "feature": "savings",
+    "value": "unknown or none",
+    "typical": "below 100 DM",
+    "change": "-0.0762"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "15",
+    "typical": "18.0",
+    "change": "-0.0512"
+   },
+   {
+    "feature": "age",
+    "value": "24",
+    "typical": "33.0",
+    "change": "+0.0503"
+   },
+   {
+    "feature": "years in current job",
+    "value": "under 1",
+    "typical": "1 to 4",
+    "change": "+0.0356"
+   }
+  ],
+  "id": "R81"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "plain",
+  "flipped": false,
+  "outcome": "bad credit risk",
+  "p": "29.6%",
+  "evidence": [
+   {
+    "feature": "loan amount",
+    "value": "4151",
+    "typical": "2300.0",
+    "change": "+0.0593"
+   },
+   {
+    "feature": "credit history",
+    "value": "past payment delays",
+    "typical": "existing credits paid so far",
+    "change": "-0.0551"
+   },
+   {
+    "feature": "number of existing credits",
+    "value": "2",
+    "typical": "1.0",
+    "change": "+0.0477"
+   },
+   {
+    "feature": "loan purpose",
+    "value": "furniture",
+    "typical": "radio or television",
+    "change": "+0.0362"
+   },
+   {
+    "feature": "property",
+    "value": "savings agreement or insurance",
+    "typical": "car or other",
+    "change": "+0.0200"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "24",
+    "typical": "18.0",
+    "change": "-0.0066"
+   }
+  ],
+  "id": "R82"
+ },
+ {
+  "dataset": "GermanCredit",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "bad credit risk",
+  "p": "27.5%",
+  "evidence": [
+   {
+    "feature": "personal status and sex",
+    "value": "female, not single",
+    "typical": "male, single",
+    "change": "-0.0695"
+   },
+   {
+    "feature": "years in current job",
+    "value": "under 1",
+    "typical": "1 to 4",
+    "change": "+0.0693"
+   },
+   {
+    "feature": "telephone",
+    "value": "yes",
+    "typical": "none",
+    "change": "-0.0519"
+   },
+   {
+    "feature": "age",
+    "value": "26",
+    "typical": "33.0",
+    "change": "+0.0503"
+   },
+   {
+    "feature": "property",
+    "value": "savings agreement or insurance",
+    "typical": "car or other",
+    "change": "+0.0279"
+   },
+   {
+    "feature": "loan duration in months",
+    "value": "24",
+    "typical": "18.0",
+    "change": "+0.0175"
+   }
+  ],
+  "id": "R83"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "plain",
+  "flipped": true,
+  "outcome": "client subscribes to a term deposit",
+  "p": "59.0%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-2.9",
+    "typical": "1.1",
+    "change": "-0.3265"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "5076.2",
+    "typical": "5191.0",
+    "change": "+0.1614"
+   },
+   {
+    "feature": "month",
+    "value": "jun",
+    "typical": "may",
+    "change": "+0.1073"
+   },
+   {
+    "feature": "education",
+    "value": "high.school",
+    "typical": "university.degree",
+    "change": "-0.0625"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.963",
+    "typical": "93.749",
+    "change": "-0.0586"
+   },
+   {
+    "feature": "duration",
+    "value": "239",
+    "typical": "180.0",
+    "change": "+0.0454"
+   }
+  ],
+  "id": "R84"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "61.6%",
+  "evidence": [
+   {
+    "feature": "capital-gain",
+    "value": "4386",
+    "typical": "0.0",
+    "change": "+0.1709"
+   },
+   {
+    "feature": "occupation",
+    "value": "missing",
+    "typical": "Prof-specialty",
+    "change": "-0.1118"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "15",
+    "typical": "40.0",
+    "change": "-0.1096"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.0877"
+   },
+   {
+    "feature": "age",
+    "value": "61",
+    "typical": "37.0",
+    "change": "+0.0673"
+   },
+   {
+    "feature": "workclass",
+    "value": "missing",
+    "typical": "Private",
+    "change": "-0.0589"
+   }
+  ],
+  "id": "R85"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "74.4%",
+  "evidence": [
+   {
+    "feature": "emp.var.rate",
+    "value": "-2.9",
+    "typical": "1.1",
+    "change": "+0.3843"
+   },
+   {
+    "feature": "nr.employed",
+    "value": "5076.2",
+    "typical": "5191.0",
+    "change": "+0.1707"
+   },
+   {
+    "feature": "duration",
+    "value": "288",
+    "typical": "180.0",
+    "change": "+0.1025"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "1.26",
+    "typical": "4.857",
+    "change": "+0.0997"
+   },
+   {
+    "feature": "month",
+    "value": "jun",
+    "typical": "may",
+    "change": "+0.0726"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "92.963",
+    "typical": "93.749",
+    "change": "-0.0293"
+   }
+  ],
+  "id": "R86"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "5.3%",
+  "evidence": [
+   {
+    "feature": "euribor3m",
+    "value": "4.191",
+    "typical": "4.857",
+    "change": "-0.0584"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.2",
+    "typical": "93.749",
+    "change": "-0.0544"
+   },
+   {
+    "feature": "job",
+    "value": "entrepreneur",
+    "typical": "admin.",
+    "change": "+0.0248"
+   },
+   {
+    "feature": "month",
+    "value": "nov",
+    "typical": "may",
+    "change": "-0.0227"
+   },
+   {
+    "feature": "day_of_week",
+    "value": "mon",
+    "typical": "thu",
+    "change": "-0.0179"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-0.1",
+    "typical": "1.1",
+    "change": "+0.0163"
+   }
+  ],
+  "id": "R87"
+ },
+ {
+  "dataset": "BankAdditional",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "client subscribes to a term deposit",
+  "p": "57.5%",
+  "evidence": [
+   {
+    "feature": "duration",
+    "value": "1032",
+    "typical": "180.0",
+    "change": "+0.5448"
+   },
+   {
+    "feature": "emp.var.rate",
+    "value": "-0.1",
+    "typical": "1.1",
+    "change": "+0.1066"
+   },
+   {
+    "feature": "euribor3m",
+    "value": "4.021",
+    "typical": "4.857",
+    "change": "-0.0529"
+   },
+   {
+    "feature": "poutcome",
+    "value": "failure",
+    "typical": "nonexistent",
+    "change": "-0.0425"
+   },
+   {
+    "feature": "campaign",
+    "value": "10",
+    "typical": "2.0",
+    "change": "-0.0372"
+   },
+   {
+    "feature": "cons.price.idx",
+    "value": "93.2",
+    "typical": "93.749",
+    "change": "-0.0320"
+   }
+  ],
+  "id": "R88"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": false,
+  "outcome": "income above $50K a year",
+  "p": "37.2%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Divorced",
+    "typical": "Married-civ-spouse",
+    "change": "-0.2939"
+   },
+   {
+    "feature": "occupation",
+    "value": "Machine-op-inspct",
+    "typical": "Prof-specialty",
+    "change": "-0.1703"
+   },
+   {
+    "feature": "capital-loss",
+    "value": "2258",
+    "typical": "0.0",
+    "change": "+0.1471"
+   },
+   {
+    "feature": "relationship",
+    "value": "Other-relative",
+    "typical": "Husband",
+    "change": "-0.1355"
+   },
+   {
+    "feature": "hours-per-week",
+    "value": "50",
+    "typical": "40.0",
+    "change": "+0.0858"
+   },
+   {
+    "feature": "native-country",
+    "value": "Dominican-Republic",
+    "typical": "United-States",
+    "change": "-0.0743"
+   }
+  ],
+  "id": "R89"
+ },
+ {
+  "dataset": "Adult",
+  "cond": "strict",
+  "flipped": true,
+  "outcome": "income above $50K a year",
+  "p": "16.3%",
+  "evidence": [
+   {
+    "feature": "marital-status",
+    "value": "Never-married",
+    "typical": "Married-civ-spouse",
+    "change": "+0.3851"
+   },
+   {
+    "feature": "sex",
+    "value": "Female",
+    "typical": "Male",
+    "change": "-0.1181"
+   },
+   {
+    "feature": "education-num",
+    "value": "13",
+    "typical": "10.0",
+    "change": "+0.0627"
+   },
+   {
+    "feature": "occupation",
+    "value": "Sales",
+    "typical": "Prof-specialty",
+    "change": "-0.0459"
+   },
+   {
+    "feature": "relationship",
+    "value": "Not-in-family",
+    "typical": "Husband",
+    "change": "-0.0458"
+   },
+   {
+    "feature": "education",
+    "value": "Bachelors",
+    "typical": "HS-grad",
+    "change": "+0.0437"
+   }
+  ],
+  "id": "R90"
+ }
+]

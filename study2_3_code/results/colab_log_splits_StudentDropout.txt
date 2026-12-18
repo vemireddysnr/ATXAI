@@ -1,0 +1,22 @@
+StudentDropout 0 11.1
+StudentDropout 1 11.5
+StudentDropout 2 10.5
+StudentDropout 3 9.6
+StudentDropout 4 10.0
+StudentDropout 5 10.8
+StudentDropout 6 10.5
+StudentDropout 7 9.9
+StudentDropout 8 9.9
+StudentDropout 9 10.5
+StudentDropout 10 10.3
+StudentDropout 11 9.8
+StudentDropout 12 10.1
+StudentDropout 13 10.6
+StudentDropout 14 10.3
+StudentDropout 15 10.3
+StudentDropout 16 9.5
+StudentDropout 17 10.6
+StudentDropout 18 10.5
+StudentDropout 19 10.2
+
+exit code 0

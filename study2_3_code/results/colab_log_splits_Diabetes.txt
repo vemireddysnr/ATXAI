@@ -1,0 +1,12 @@
+Diabetes 0 24.3
+Diabetes 1 23.3
+Diabetes 2 23.9
+Diabetes 3 24.0
+Diabetes 4 23.8
+Diabetes 5 23.2
+Diabetes 6 24.4
+Diabetes 7 24.1
+Diabetes 8 24.2
+Diabetes 9 23.6
+
+exit code 0

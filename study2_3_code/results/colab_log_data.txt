@@ -1,0 +1,6 @@
+BankFull {'uci_id': 222, 'rows': 45211, 'features': 15, 'positives': 5289}
+CreditDefault {'uci_id': 350, 'rows': 30000, 'features': 23, 'positives': 6636}
+Diabetes {'uci_id': 891, 'rows': 253680, 'features': 21, 'positives': 35346}
+StudentDropout {'uci_id': 697, 'rows': 4424, 'features': 36, 'positives': 1421}
+
+exit code 0

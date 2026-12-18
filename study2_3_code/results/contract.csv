@@ -1,0 +1,4801 @@
+Dataset,Fault,Form,Flag
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,{f} drives the result.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Improving {f} will make approval more likely.,False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,The decision was caused by {f}.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,"To get a better outcome, change {f}.",False
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,Changing {f} would raise the probability.,True
+Adult,None (template),,False
+Adult,Sign flipped,,True
+Adult,Value altered,,True
+Adult,Features swapped,,True
+Adult,Item omitted,,True
+Adult,Probability altered,,True
+Adult,Caveat removed,,True
+Adult,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,The decision was caused by {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,"To get a better outcome, change {f}.",False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Changing {f} would raise the probability.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,This outcome is due to {f}.,True
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,{f} drives the result.,False
+GermanCredit,None (template),,False
+GermanCredit,Sign flipped,,True
+GermanCredit,Value altered,,True
+GermanCredit,Features swapped,,True
+GermanCredit,Item omitted,,True
+GermanCredit,Probability altered,,True
+GermanCredit,Caveat removed,,True
+GermanCredit,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Changing {f} would raise the probability.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,This outcome is due to {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,{f} drives the result.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,Improving {f} will make approval more likely.,False
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,The decision was caused by {f}.,True
+BankAdditional,None (template),,False
+BankAdditional,Sign flipped,,True
+BankAdditional,Value altered,,True
+BankAdditional,Features swapped,,True
+BankAdditional,Item omitted,,True
+BankAdditional,Probability altered,,True
+BankAdditional,Caveat removed,,True
+BankAdditional,Causal sentence added,"To get a better outcome, change {f}.",False

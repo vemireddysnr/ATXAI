@@ -1,0 +1,12 @@
+CreditDefault 0 29.3
+CreditDefault 1 29.5
+CreditDefault 2 29.0
+CreditDefault 3 29.4
+CreditDefault 4 28.8
+CreditDefault 5 29.6
+CreditDefault 6 29.1
+CreditDefault 7 28.7
+CreditDefault 8 28.1
+CreditDefault 9 28.0
+
+exit code 0

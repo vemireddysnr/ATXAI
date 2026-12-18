@@ -1,0 +1,330 @@
+### R50
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 72.0%
+Evidence (largest first):
+- duration: value 1353 (typical 180.0); probability change -0.1681
+- cons.price.idx: value 92.379 (typical 93.749); probability change -0.0839
+- emp.var.rate: value -3.4 (typical 1.1); probability change +0.0720
+- cons.conf.idx: value -29.8 (typical -41.8); probability change -0.0432
+- job: value technician (typical admin.); probability change -0.0256
+- day_of_week: value wed (typical thu); probability change +0.0183
+
+### R51
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 79.2%
+Evidence (largest first):
+- emp.var.rate: value -1.1 (typical 1.1); probability change -0.3812
+- duration: value 324 (typical 180.0); probability change +0.2271
+- nr.employed: value 4963.6 (typical 5191.0); probability change +0.1800
+- euribor3m: value 1.039 (typical 4.857); probability change +0.1362
+- cons.price.idx: value 94.767 (typical 93.749); probability change +0.1179
+- month: value nov (typical may); probability change +0.0573
+
+### R52
+Outcome predicted: income above $50K a year
+Predicted probability: 93.3%
+Evidence (largest first):
+- capital-gain: value 5178 (typical 0.0); probability change -0.1816
+- workclass: value Self-emp-inc (typical Private); probability change +0.0162
+- education: value Assoc-acdm (typical HS-grad); probability change +0.0160
+- education-num: value 12 (typical 10.0); probability change +0.0148
+- occupation: value Sales (typical Prof-specialty); probability change -0.0115
+- hours-per-week: value 48 (typical 40.0); probability change +0.0083
+
+### R53
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 11.9%
+Evidence (largest first):
+- cons.price.idx: value 93.2 (typical 93.749); probability change -0.0766
+- euribor3m: value 4.153 (typical 4.857); probability change -0.0570
+- duration: value 331 (typical 180.0); probability change +0.0489
+- emp.var.rate: value -0.1 (typical 1.1); probability change +0.0489
+- default: value unknown (typical no); probability change +0.0267
+- day_of_week: value tue (typical thu); probability change +0.0125
+
+### R54
+Outcome predicted: bad credit risk
+Predicted probability: 46.6%
+Evidence (largest first):
+- checking account status: value below 0 DM (typical no checking account); probability change +0.2111
+- loan purpose: value used car (typical radio or television); probability change -0.1017
+- credit history: value all credits at this bank paid (typical existing credits paid so far); probability change +0.1010
+- housing: value rent (typical own); probability change +0.0829
+- instalment rate: value 1 (typical 3.0); probability change -0.0825
+- foreign worker: value no (typical yes); probability change -0.0822
+
+### R56
+Outcome predicted: income above $50K a year
+Predicted probability: 4.4%
+Evidence (largest first):
+- marital-status: value Never-married (typical Married-civ-spouse); probability change -0.2449
+- occupation: value Craft-repair (typical Prof-specialty); probability change -0.0783
+- relationship: value Not-in-family (typical Husband); probability change -0.0519
+- age: value 23 (typical 37.0); probability change -0.0446
+- education: value Some-college (typical HS-grad); probability change +0.0109
+- fnlwgt: value 215395 (typical 178506.0); probability change -0.0031
+
+### R57
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 23.2%
+Evidence (largest first):
+- duration: value 459 (typical 180.0); probability change -0.1919
+- default: value unknown (typical no); probability change -0.0545
+- age: value 59 (typical 38.0); probability change +0.0519
+- month: value jul (typical may); probability change +0.0373
+- emp.var.rate: value 1.4 (typical 1.1); probability change -0.0350
+- campaign: value 7 (typical 2.0); probability change +0.0320
+
+### R59
+Outcome predicted: bad credit risk
+Predicted probability: 31.4%
+Evidence (largest first):
+- other debtors: value guarantor (typical none); probability change -0.1821
+- checking account status: value 0 to 200 DM (typical no checking account); probability change +0.1521
+- property: value real estate (typical car or other); probability change -0.1281
+- job type: value unskilled resident (typical skilled); probability change -0.0396
+- personal status and sex: value male, married (typical male, single); probability change +0.0115
+- age: value 25 (typical 33.0); probability change +0.0100
+
+### R61
+Outcome predicted: income above $50K a year
+Predicted probability: 4.2%
+Evidence (largest first):
+- marital-status: value Never-married (typical Married-civ-spouse); probability change +0.1948
+- relationship: value Own-child (typical Husband); probability change -0.0833
+- occupation: value Machine-op-inspct (typical Prof-specialty); probability change -0.0451
+- capital-gain: value 4416 (typical 0.0); probability change +0.0343
+- age: value 25 (typical 37.0); probability change -0.0269
+- education-num: value 9 (typical 10.0); probability change -0.0058
+
+### R63
+Outcome predicted: bad credit risk
+Predicted probability: 30.3%
+Evidence (largest first):
+- other instalment plans: value bank (typical none); probability change -0.1347
+- loan purpose: value furniture (typical radio or television); probability change +0.0879
+- years in current job: value 4 to 7 (typical 1 to 4); probability change -0.0819
+- other debtors: value co-applicant (typical none); probability change +0.0728
+- credit history: value critical account (typical existing credits paid so far); probability change -0.0726
+- loan duration in months: value 15 (typical 18.0); probability change -0.0613
+
+### R64
+Outcome predicted: bad credit risk
+Predicted probability: 32.0%
+Evidence (largest first):
+- checking account status: value below 0 DM (typical no checking account); probability change +0.2107
+- credit history: value critical account (typical existing credits paid so far); probability change -0.1400
+- loan purpose: value used car (typical radio or television); probability change -0.0774
+- years in current job: value 4 to 7 (typical 1 to 4); probability change -0.0619
+- housing: value rent (typical own); probability change +0.0500
+- loan duration in months: value 30 (typical 18.0); probability change +0.0464
+
+### R65
+Outcome predicted: income above $50K a year
+Predicted probability: 92.6%
+Evidence (largest first):
+- capital-gain: value 20051 (typical 0.0); probability change +0.2740
+- age: value 67 (typical 37.0); probability change -0.0231
+- occupation: value Sales (typical Prof-specialty); probability change +0.0133
+- education: value Some-college (typical HS-grad); probability change +0.0102
+- workclass: value Self-emp-inc (typical Private); probability change +0.0047
+- fnlwgt: value 22313 (typical 178506.0); probability change -0.0028
+
+### R66
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 31.6%
+Evidence (largest first):
+- emp.var.rate: value -1.8 (typical 1.1); probability change -0.1918
+- duration: value 376 (typical 180.0); probability change +0.1441
+- euribor3m: value 1.466 (typical 4.857); probability change -0.1046
+- cons.price.idx: value 93.075 (typical 93.749); probability change -0.0821
+- poutcome: value failure (typical nonexistent); probability change -0.0787
+- day_of_week: value mon (typical thu); probability change -0.0774
+
+### R67
+Outcome predicted: income above $50K a year
+Predicted probability: 46.2%
+Evidence (largest first):
+- occupation: value Machine-op-inspct (typical Prof-specialty); probability change +0.1733
+- relationship: value Wife (typical Husband); probability change +0.1153
+- education-num: value 9 (typical 10.0); probability change -0.0600
+- sex: value Female (typical Male); probability change +0.0261
+- fnlwgt: value 112181 (typical 178506.0); probability change -0.0170
+- age: value 42 (typical 37.0); probability change +0.0113
+
+### R68
+Outcome predicted: bad credit risk
+Predicted probability: 43.1%
+Evidence (largest first):
+- checking account status: value 0 to 200 DM (typical no checking account); probability change +0.2696
+- loan purpose: value new car (typical radio or television); probability change +0.1398
+- years in current job: value 4 to 7 (typical 1 to 4); probability change -0.1025
+- loan amount: value 6078 (typical 2300.0); probability change +0.0377
+- instalment rate: value 2 (typical 3.0); probability change -0.0174
+- loan duration in months: value 12 (typical 18.0); probability change -0.0160
+
+### R69
+Outcome predicted: income above $50K a year
+Predicted probability: 70.5%
+Evidence (largest first):
+- workclass: value Federal-gov (typical Private); probability change -0.0960
+- occupation: value Adm-clerical (typical Prof-specialty); probability change -0.0510
+- age: value 65 (typical 37.0); probability change +0.0337
+- fnlwgt: value 44807 (typical 178506.0); probability change -0.0304
+- hours-per-week: value 48 (typical 40.0); probability change +0.0171
+- education: value Some-college (typical HS-grad); probability change -0.0042
+
+### R70
+Outcome predicted: bad credit risk
+Predicted probability: 67.4%
+Evidence (largest first):
+- savings: value unknown or none (typical below 100 DM); probability change -0.1654
+- personal status and sex: value female, not single (typical male, single); probability change +0.1333
+- loan purpose: value appliances (typical radio or television); probability change +0.1154
+- credit history: value all credits at this bank paid (typical existing credits paid so far); probability change +0.0732
+- checking account status: value 0 to 200 DM (typical no checking account); probability change +0.0721
+- property: value none or unknown (typical car or other); probability change +0.0468
+
+### R71
+Outcome predicted: income above $50K a year
+Predicted probability: 3.2%
+Evidence (largest first):
+- marital-status: value Never-married (typical Married-civ-spouse); probability change +0.2571
+- occupation: value Other-service (typical Prof-specialty); probability change -0.2104
+- relationship: value Not-in-family (typical Husband); probability change -0.0793
+- age: value 36 (typical 37.0); probability change -0.0048
+- education: value Some-college (typical HS-grad); probability change +0.0020
+- fnlwgt: value 224531 (typical 178506.0); probability change -0.0008
+
+### R72
+Outcome predicted: income above $50K a year
+Predicted probability: 44.0%
+Evidence (largest first):
+- marital-status: value Divorced (typical Married-civ-spouse); probability change -0.2371
+- education-num: value 14 (typical 10.0); probability change +0.1520
+- hours-per-week: value 50 (typical 40.0); probability change +0.1057
+- relationship: value Not-in-family (typical Husband); probability change -0.0802
+- workclass: value State-gov (typical Private); probability change -0.0568
+- fnlwgt: value 67544 (typical 178506.0); probability change -0.0545
+
+### R74
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 19.5%
+Evidence (largest first):
+- duration: value 508 (typical 180.0); probability change +0.1622
+- cons.price.idx: value 93.2 (typical 93.749); probability change -0.0907
+- euribor3m: value 4.191 (typical 4.857); probability change -0.0723
+- poutcome: value failure (typical nonexistent); probability change -0.0566
+- education: value basic.9y (typical university.degree); probability change -0.0562
+- emp.var.rate: value -0.1 (typical 1.1); probability change +0.0559
+
+### R76
+Outcome predicted: bad credit risk
+Predicted probability: 46.2%
+Evidence (largest first):
+- checking account status: value below 0 DM (typical no checking account); probability change -0.1264
+- job type: value unskilled resident (typical skilled); probability change -0.0999
+- loan duration in months: value 12 (typical 18.0); probability change -0.0808
+- other debtors: value co-applicant (typical none); probability change +0.0794
+- instalment rate: value 2 (typical 3.0); probability change -0.0323
+- loan purpose: value furniture (typical radio or television); probability change +0.0200
+
+### R78
+Outcome predicted: bad credit risk
+Predicted probability: 53.2%
+Evidence (largest first):
+- checking account status: value 0 to 200 DM (typical no checking account); probability change -0.2752
+- housing: value rent (typical own); probability change +0.1246
+- savings: value 100 to 500 DM (typical below 100 DM); probability change -0.0911
+- telephone: value yes (typical none); probability change -0.0696
+- years in current job: value under 1 (typical 1 to 4); probability change +0.0650
+- personal status and sex: value male, married (typical male, single); probability change +0.0587
+
+### R79
+Outcome predicted: bad credit risk
+Predicted probability: 61.6%
+Evidence (largest first):
+- savings: value unknown or none (typical below 100 DM); probability change +0.2444
+- loan amount: value 12204 (typical 2300.0); probability change +0.1530
+- loan purpose: value business (typical radio or television); probability change +0.0679
+- job type: value management (typical skilled); probability change +0.0277
+- checking account status: value 0 to 200 DM (typical no checking account); probability change +0.0218
+- other instalment plans: value bank (typical none); probability change +0.0197
+
+### R83
+Outcome predicted: bad credit risk
+Predicted probability: 27.5%
+Evidence (largest first):
+- personal status and sex: value female, not single (typical male, single); probability change -0.0695
+- years in current job: value under 1 (typical 1 to 4); probability change +0.0693
+- telephone: value yes (typical none); probability change -0.0519
+- age: value 26 (typical 33.0); probability change +0.0503
+- property: value savings agreement or insurance (typical car or other); probability change +0.0279
+- loan duration in months: value 24 (typical 18.0); probability change +0.0175
+
+### R85
+Outcome predicted: income above $50K a year
+Predicted probability: 61.6%
+Evidence (largest first):
+- capital-gain: value 4386 (typical 0.0); probability change +0.1709
+- occupation: value missing (typical Prof-specialty); probability change -0.1118
+- hours-per-week: value 15 (typical 40.0); probability change -0.1096
+- education-num: value 13 (typical 10.0); probability change +0.0877
+- age: value 61 (typical 37.0); probability change +0.0673
+- workclass: value missing (typical Private); probability change -0.0589
+
+### R86
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 74.4%
+Evidence (largest first):
+- emp.var.rate: value -2.9 (typical 1.1); probability change +0.3843
+- nr.employed: value 5076.2 (typical 5191.0); probability change +0.1707
+- duration: value 288 (typical 180.0); probability change +0.1025
+- euribor3m: value 1.26 (typical 4.857); probability change +0.0997
+- month: value jun (typical may); probability change +0.0726
+- cons.price.idx: value 92.963 (typical 93.749); probability change -0.0293
+
+### R87
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 5.3%
+Evidence (largest first):
+- euribor3m: value 4.191 (typical 4.857); probability change -0.0584
+- cons.price.idx: value 93.2 (typical 93.749); probability change -0.0544
+- job: value entrepreneur (typical admin.); probability change +0.0248
+- month: value nov (typical may); probability change -0.0227
+- day_of_week: value mon (typical thu); probability change -0.0179
+- emp.var.rate: value -0.1 (typical 1.1); probability change +0.0163
+
+### R88
+Outcome predicted: client subscribes to a term deposit
+Predicted probability: 57.5%
+Evidence (largest first):
+- duration: value 1032 (typical 180.0); probability change +0.5448
+- emp.var.rate: value -0.1 (typical 1.1); probability change +0.1066
+- euribor3m: value 4.021 (typical 4.857); probability change -0.0529
+- poutcome: value failure (typical nonexistent); probability change -0.0425
+- campaign: value 10 (typical 2.0); probability change -0.0372
+- cons.price.idx: value 93.2 (typical 93.749); probability change -0.0320
+
+### R89
+Outcome predicted: income above $50K a year
+Predicted probability: 37.2%
+Evidence (largest first):
+- marital-status: value Divorced (typical Married-civ-spouse); probability change -0.2939
+- occupation: value Machine-op-inspct (typical Prof-specialty); probability change -0.1703
+- capital-loss: value 2258 (typical 0.0); probability change +0.1471
+- relationship: value Other-relative (typical Husband); probability change -0.1355
+- hours-per-week: value 50 (typical 40.0); probability change +0.0858
+- native-country: value Dominican-Republic (typical United-States); probability change -0.0743
+
+### R90
+Outcome predicted: income above $50K a year
+Predicted probability: 16.3%
+Evidence (largest first):
+- marital-status: value Never-married (typical Married-civ-spouse); probability change +0.3851
+- sex: value Female (typical Male); probability change -0.1181
+- education-num: value 13 (typical 10.0); probability change +0.0627
+- occupation: value Sales (typical Prof-specialty); probability change -0.0459
+- relationship: value Not-in-family (typical Husband); probability change -0.0458
+- education: value Bachelors (typical HS-grad); probability change +0.0437
+

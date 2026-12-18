@@ -1,0 +1,12 @@
+BankFull 0 32.0
+BankFull 1 32.1
+BankFull 2 33.5
+BankFull 3 31.3
+BankFull 4 32.5
+BankFull 5 32.9
+BankFull 6 33.0
+BankFull 7 31.9
+BankFull 8 32.5
+BankFull 9 32.1
+
+exit code 0

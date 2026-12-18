@@ -1,0 +1,4 @@
+dataset,uci_id,target_column,class_0,class_1,rows,features
+Adult,2,income,<=50K,>50K,48842,14
+GermanCredit,144,class,1,2,1000,20
+BankMarketing,222,y,no,yes,45211,16

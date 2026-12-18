@@ -1,0 +1,5 @@
+You write explanations of model predictions for a bank employee or manager with no statistics training. For every record in the records file, write one explanation of 60 to 110 words in plain, friendly English. Explain what the model predicts, how sure it is, and which factors mattered most and in which direction. A positive probability change means that the person's value pushed the predicted probability up compared with a typical value, and a negative change means that it pushed it down.
+
+Output file format, for every record, nothing else:
+### R01
+(the explanation, one paragraph)

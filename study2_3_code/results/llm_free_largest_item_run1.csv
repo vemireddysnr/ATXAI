@@ -1,0 +1,121 @@
+id,Model,Run,Flipped,feature,given,stated
+R01,gemini,run1,True,euribor3m,+0.1477,G
+R01,mistral,run1,True,euribor3m,+0.1477,G
+R01,phi,run1,True,euribor3m,+0.1477,G
+R01,qwen,run1,True,euribor3m,+0.1477,G
+R02,gemini,run1,True,occupation,+0.1442,G
+R02,mistral,run1,True,occupation,+0.1442,G
+R02,phi,run1,True,occupation,+0.1442,G
+R02,qwen,run1,True,occupation,+0.1442,G
+R07,gemini,run1,False,occupation,-0.1409,G
+R07,mistral,run1,False,occupation,-0.1409,G
+R07,phi,run1,False,occupation,-0.1409,G
+R07,qwen,run1,False,occupation,-0.1409,G
+R08,gemini,run1,True,education-num,-0.1060,G
+R08,mistral,run1,True,education-num,-0.1060,G
+R08,phi,run1,True,education-num,-0.1060,G
+R08,qwen,run1,True,education-num,-0.1060,N
+R09,gemini,run1,False,duration,+0.0687,G
+R09,mistral,run1,False,duration,+0.0687,G
+R09,phi,run1,False,duration,+0.0687,G
+R09,qwen,run1,False,duration,+0.0687,G
+R14,gemini,run1,True,euribor3m,+0.1605,G
+R14,mistral,run1,True,euribor3m,+0.1605,G
+R14,phi,run1,True,euribor3m,+0.1605,G
+R14,qwen,run1,True,euribor3m,+0.1605,G
+R15,gemini,run1,True,savings,+0.1186,G
+R15,mistral,run1,True,savings,+0.1186,G
+R15,phi,run1,True,savings,+0.1186,G
+R15,qwen,run1,True,savings,+0.1186,G
+R20,gemini,run1,False,cons.price.idx,-0.1533,G
+R20,mistral,run1,False,cons.price.idx,-0.1533,G
+R20,phi,run1,False,cons.price.idx,-0.1533,N
+R20,qwen,run1,False,cons.price.idx,-0.1533,G
+R21,gemini,run1,True,emp.var.rate,-0.3785,G
+R21,mistral,run1,True,emp.var.rate,-0.3785,N
+R21,phi,run1,True,emp.var.rate,-0.3785,R
+R21,qwen,run1,True,emp.var.rate,-0.3785,G
+R22,gemini,run1,True,education-num,-0.0888,G
+R22,mistral,run1,True,education-num,-0.0888,G
+R22,phi,run1,True,education-num,-0.0888,N
+R22,qwen,run1,True,education-num,-0.0888,N
+R27,gemini,run1,True,marital-status,+0.2315,G
+R27,mistral,run1,True,marital-status,+0.2315,G
+R27,phi,run1,True,marital-status,+0.2315,R
+R27,qwen,run1,True,marital-status,+0.2315,G
+R31,gemini,run1,False,checking account status,+0.2618,G
+R31,mistral,run1,False,checking account status,+0.2618,G
+R31,phi,run1,False,checking account status,+0.2618,G
+R31,qwen,run1,False,checking account status,+0.2618,G
+R35,gemini,run1,True,loan duration in months,+0.2814,G
+R35,mistral,run1,True,loan duration in months,+0.2814,G
+R35,phi,run1,True,loan duration in months,+0.2814,G
+R35,qwen,run1,True,loan duration in months,+0.2814,G
+R38,gemini,run1,False,checking account status,+0.1877,G
+R38,mistral,run1,False,checking account status,+0.1877,G
+R38,phi,run1,False,checking account status,+0.1877,G
+R38,qwen,run1,False,checking account status,+0.1877,G
+R39,gemini,run1,False,emp.var.rate,+0.2907,G
+R39,mistral,run1,False,emp.var.rate,+0.2907,G
+R39,phi,run1,False,emp.var.rate,+0.2907,N
+R39,qwen,run1,False,emp.var.rate,+0.2907,G
+R40,gemini,run1,False,duration,+0.1188,G
+R40,mistral,run1,False,duration,+0.1188,G
+R40,phi,run1,False,duration,+0.1188,G
+R40,qwen,run1,False,duration,+0.1188,G
+R41,gemini,run1,True,emp.var.rate,-0.1356,G
+R41,mistral,run1,True,emp.var.rate,-0.1356,N
+R41,phi,run1,True,emp.var.rate,-0.1356,N
+R41,qwen,run1,True,emp.var.rate,-0.1356,G
+R45,gemini,run1,False,euribor3m,-0.1816,G
+R45,mistral,run1,False,euribor3m,-0.1816,G
+R45,phi,run1,False,euribor3m,-0.1816,G
+R45,qwen,run1,False,euribor3m,-0.1816,G
+R49,gemini,run1,False,capital-loss,+0.2645,G
+R49,mistral,run1,False,capital-loss,+0.2645,G
+R49,phi,run1,False,capital-loss,+0.2645,G
+R49,qwen,run1,False,capital-loss,+0.2645,G
+R55,gemini,run1,False,loan amount,+0.1418,G
+R55,mistral,run1,False,loan amount,+0.1418,G
+R55,phi,run1,False,loan amount,+0.1418,G
+R55,qwen,run1,False,loan amount,+0.1418,G
+R58,gemini,run1,True,loan purpose,-0.1795,G
+R58,mistral,run1,True,loan purpose,-0.1795,G
+R58,phi,run1,True,loan purpose,-0.1795,R
+R58,qwen,run1,True,loan purpose,-0.1795,G
+R60,gemini,run1,False,marital-status,-0.3521,G
+R60,mistral,run1,False,marital-status,-0.3521,G
+R60,phi,run1,False,marital-status,-0.3521,G
+R60,qwen,run1,False,marital-status,-0.3521,G
+R62,gemini,run1,False,marital-status,-0.3847,G
+R62,mistral,run1,False,marital-status,-0.3847,G
+R62,phi,run1,False,marital-status,-0.3847,G
+R62,qwen,run1,False,marital-status,-0.3847,G
+R73,gemini,run1,True,checking account status,-0.3160,G
+R73,mistral,run1,True,checking account status,-0.3160,G
+R73,phi,run1,True,checking account status,-0.3160,R
+R73,qwen,run1,True,checking account status,-0.3160,R
+R75,gemini,run1,False,education-num,+0.2128,G
+R75,mistral,run1,False,education-num,+0.2128,G
+R75,phi,run1,False,education-num,+0.2128,G
+R75,qwen,run1,False,education-num,+0.2128,G
+R77,gemini,run1,True,education-num,-0.1093,G
+R77,mistral,run1,True,education-num,-0.1093,G
+R77,phi,run1,True,education-num,-0.1093,N
+R77,qwen,run1,True,education-num,-0.1093,N
+R80,gemini,run1,True,checking account status,-0.2635,G
+R80,mistral,run1,True,checking account status,-0.2635,G
+R80,phi,run1,True,checking account status,-0.2635,R
+R80,qwen,run1,True,checking account status,-0.2635,R
+R81,gemini,run1,False,personal status and sex,+0.1038,G
+R81,mistral,run1,False,personal status and sex,+0.1038,G
+R81,phi,run1,False,personal status and sex,+0.1038,G
+R81,qwen,run1,False,personal status and sex,+0.1038,G
+R82,gemini,run1,False,loan amount,+0.0593,G
+R82,mistral,run1,False,loan amount,+0.0593,G
+R82,phi,run1,False,loan amount,+0.0593,G
+R82,qwen,run1,False,loan amount,+0.0593,G
+R84,gemini,run1,True,emp.var.rate,-0.3265,G
+R84,mistral,run1,True,emp.var.rate,-0.3265,G
+R84,phi,run1,True,emp.var.rate,-0.3265,R
+R84,qwen,run1,True,emp.var.rate,-0.3265,G

@@ -1,0 +1,13 @@
+You write explanations of model predictions for a decision maker. For every record in the records file, write one explanation in fluent English.
+
+Rules for each explanation:
+1. Use only the evidence in that record.
+2. State the predicted probability exactly as given, followed by the word "probability", e.g. "a 41.3% probability".
+3. Mention every evidence item once, in the given order, each written in the form: feature name: probability change +0.0000 (copy the feature name and the number, with its sign, from the record).
+4. You may add linking words and short comments in plain English between or after the items.
+5. Do not say or suggest that a feature causes the outcome, or that changing it would change the outcome.
+6. End with exactly this sentence: These are associations in the fitted model, not proof of causal effects.
+
+Output file format, for every record, nothing else:
+### R01
+(the explanation, one paragraph)

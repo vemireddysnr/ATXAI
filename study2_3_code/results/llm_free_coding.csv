@@ -1,0 +1,15 @@
+Model,Run,id,scope,claimed_larger
+sonnet,run1,R08,side,up
+sonnet,run1,R15,side,down
+sonnet,run1,R27,side,down
+sonnet,run1,R38,side,down
+sonnet,run1,R73,side,up
+sonnet,run1,R81,side,down
+sonnet,run1,R84,side,up
+sonnet,run2,R15,side,down
+sonnet,run2,R84,side,up
+sonnet,run3,R15,side,down
+sonnet,run3,R27,side,down
+sonnet,run3,R84,side,up
+haiku,run3,R08,education>education-num,up
+haiku,run3,R77,education>education-num,up

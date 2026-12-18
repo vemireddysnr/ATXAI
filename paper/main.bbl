@@ -1,0 +1,804 @@
+%% BioMed_Central_Bib_Style_v1.01
+
+\begin{thebibliography}{51}
+% BibTex style file: bmc-mathphys.bst (version 2.1), 2014-07-24
+\ifx \bisbn   \undefined \def \bisbn  #1{ISBN #1}\fi
+\ifx \binits  \undefined \def \binits#1{#1}\fi
+\ifx \bauthor  \undefined \def \bauthor#1{#1}\fi
+\ifx \batitle  \undefined \def \batitle#1{#1}\fi
+\ifx \bjtitle  \undefined \def \bjtitle#1{#1}\fi
+\ifx \bvolume  \undefined \def \bvolume#1{\textbf{#1}}\fi
+\ifx \byear  \undefined \def \byear#1{#1}\fi
+\ifx \bissue  \undefined \def \bissue#1{#1}\fi
+\ifx \bfpage  \undefined \def \bfpage#1{#1}\fi
+\ifx \blpage  \undefined \def \blpage #1{#1}\fi
+\ifx \burl  \undefined \def \burl#1{\textsf{#1}}\fi
+\ifx \doiurl  \undefined \def \doiurl#1{\url{https://doi.org/#1}}\fi
+\ifx \betal  \undefined \def \betal{\textit{et al.}}\fi
+\ifx \binstitute  \undefined \def \binstitute#1{#1}\fi
+\ifx \binstitutionaled  \undefined \def \binstitutionaled#1{#1}\fi
+\ifx \bctitle  \undefined \def \bctitle#1{#1}\fi
+\ifx \beditor  \undefined \def \beditor#1{#1}\fi
+\ifx \bpublisher  \undefined \def \bpublisher#1{#1}\fi
+\ifx \bbtitle  \undefined \def \bbtitle#1{#1}\fi
+\ifx \bedition  \undefined \def \bedition#1{#1}\fi
+\ifx \bseriesno  \undefined \def \bseriesno#1{#1}\fi
+\ifx \blocation  \undefined \def \blocation#1{#1}\fi
+\ifx \bsertitle  \undefined \def \bsertitle#1{#1}\fi
+\ifx \bsnm \undefined \def \bsnm#1{#1}\fi
+\ifx \bsuffix \undefined \def \bsuffix#1{#1}\fi
+\ifx \bparticle \undefined \def \bparticle#1{#1}\fi
+\ifx \barticle \undefined \def \barticle#1{#1}\fi
+\bibcommenthead
+\ifx \bconfdate \undefined \def \bconfdate #1{#1}\fi
+\ifx \botherref \undefined \def \botherref #1{#1}\fi
+\ifx \url \undefined \def \url#1{\textsf{#1}}\fi
+\ifx \bchapter \undefined \def \bchapter#1{#1}\fi
+\ifx \bbook \undefined \def \bbook#1{#1}\fi
+\ifx \bcomment \undefined \def \bcomment#1{#1}\fi
+\ifx \oauthor \undefined \def \oauthor#1{#1}\fi
+\ifx \citeauthoryear \undefined \def \citeauthoryear#1{#1}\fi
+\ifx \endbibitem  \undefined \def \endbibitem {}\fi
+\ifx \bconflocation  \undefined \def \bconflocation#1{#1}\fi
+\ifx \arxivurl  \undefined \def \arxivurl#1{\textsf{#1}}\fi
+\csname PreBibitemsHook\endcsname
+
+%%% 1
+\bibitem[\protect\citeauthoryear{Grinsztajn et~al.}{2022}]{grinsztajn2022}
+\begin{botherref}
+\oauthor{\bsnm{Grinsztajn}, \binits{L.}},
+\oauthor{\bsnm{Oyallon}, \binits{E.}},
+\oauthor{\bsnm{Varoquaux}, \binits{G.}}:
+Why do tree-based models still outperform deep learning on tabular data?
+arXiv:2207.08815
+(2022)
+\end{botherref}
+\endbibitem
+
+%%% 2
+\bibitem[\protect\citeauthoryear{Erickson et~al.}{2025}]{erickson2025}
+\begin{botherref}
+\oauthor{\bsnm{Erickson}, \binits{N.}},
+\oauthor{\bsnm{Purucker}, \binits{L.}},
+\oauthor{\bsnm{Tschalzev}, \binits{A.}},
+\oauthor{\bsnm{Holzm{\"u}ller}, \binits{D.}},
+\oauthor{\bsnm{Desai}, \binits{P.M.}},
+\oauthor{\bsnm{Salinas}, \binits{D.}},
+\oauthor{\bsnm{Hutter}, \binits{F.}}:
+{TabArena}: A living benchmark for machine learning on tabular data.
+arXiv:2506.16791
+(2025)
+\end{botherref}
+\endbibitem
+
+%%% 3
+\bibitem[\protect\citeauthoryear{Ribeiro et~al.}{2016}]{ribeiro2016}
+\begin{bchapter}
+\bauthor{\bsnm{Ribeiro}, \binits{M.T.}},
+\bauthor{\bsnm{Singh}, \binits{S.}},
+\bauthor{\bsnm{Guestrin}, \binits{C.}}:
+\bctitle{"why should {I} trust you?": Explaining the predictions of any
+  classifier}.
+In: \bbtitle{Proceedings of the 22nd ACM SIGKDD International Conference on
+  Knowledge Discovery and Data Mining},
+pp. \bfpage{1135}--\blpage{1144}
+(\byear{2016}).
+\doiurl{10.1145/2939672.2939778}
+\end{bchapter}
+\endbibitem
+
+%%% 4
+\bibitem[\protect\citeauthoryear{Lundberg and Lee}{2017}]{lundberg2017}
+\begin{bchapter}
+\bauthor{\bsnm{Lundberg}, \binits{S.M.}},
+\bauthor{\bsnm{Lee}, \binits{S.-I.}}:
+\bctitle{A unified approach to interpreting model predictions}.
+In: \bbtitle{Advances in Neural Information Processing Systems},
+vol. \bseriesno{30}
+(\byear{2017}).
+\bcomment{arXiv:1705.07874}
+\end{bchapter}
+\endbibitem
+
+%%% 5
+\bibitem[\protect\citeauthoryear{Slack et~al.}{2020}]{slack2020}
+\begin{bchapter}
+\bauthor{\bsnm{Slack}, \binits{D.}},
+\bauthor{\bsnm{Hilgard}, \binits{S.}},
+\bauthor{\bsnm{Jia}, \binits{E.}},
+\bauthor{\bsnm{Singh}, \binits{S.}},
+\bauthor{\bsnm{Lakkaraju}, \binits{H.}}:
+\bctitle{Fooling {LIME} and {SHAP}: Adversarial attacks on post hoc explanation
+  methods}.
+In: \bbtitle{Proceedings of the AAAI/ACM Conference on AI, Ethics, and
+  Society},
+pp. \bfpage{180}--\blpage{186}
+(\byear{2020}).
+\doiurl{10.1145/3375627.3375830}
+\end{bchapter}
+\endbibitem
+
+%%% 6
+\bibitem[\protect\citeauthoryear{Rudin}{2019}]{rudin2019}
+\begin{barticle}
+\bauthor{\bsnm{Rudin}, \binits{C.}}:
+\batitle{Stop explaining black box machine learning models for high stakes
+  decisions and use interpretable models instead}.
+\bjtitle{Nature Machine Intelligence}
+\bvolume{1}(\bissue{5}),
+\bfpage{206}--\blpage{215}
+(\byear{2019})
+\doiurl{10.1038/s42256-019-0048-x}
+\end{barticle}
+\endbibitem
+
+%%% 7
+\bibitem[\protect\citeauthoryear{Zytek et~al.}{2024}]{zytek2024}
+\begin{botherref}
+\oauthor{\bsnm{Zytek}, \binits{A.}},
+\oauthor{\bsnm{Pido}, \binits{S.}},
+\oauthor{\bsnm{Alnegheimish}, \binits{S.}},
+\oauthor{\bsnm{Berti-{\'E}quille}, \binits{L.}},
+\oauthor{\bsnm{Veeramachaneni}, \binits{K.}}:
+Explingo: Explaining {AI} predictions using large language models.
+arXiv:2412.05145
+(2024)
+\end{botherref}
+\endbibitem
+
+%%% 8
+\bibitem[\protect\citeauthoryear{Ichmoukhamedov
+  et~al.}{2024}]{ichmoukhamedov2024}
+\begin{botherref}
+\oauthor{\bsnm{Ichmoukhamedov}, \binits{T.}},
+\oauthor{\bsnm{Hinns}, \binits{J.}},
+\oauthor{\bsnm{Martens}, \binits{D.}}:
+How good is my story? {T}owards quantitative metrics for evaluating
+  {LLM}-generated {XAI} narratives.
+arXiv:2412.10220
+(2024)
+\end{botherref}
+\endbibitem
+
+%%% 9
+\bibitem[\protect\citeauthoryear{Ji et~al.}{2023}]{ji2023}
+\begin{barticle}
+\bauthor{\bsnm{Ji}, \binits{Z.}},
+\bauthor{\bsnm{Lee}, \binits{N.}},
+\bauthor{\bsnm{Frieske}, \binits{R.}},
+\bauthor{\bsnm{Yu}, \binits{T.}},
+\bauthor{\bsnm{Su}, \binits{D.}},
+\bauthor{\bsnm{Xu}, \binits{Y.}},
+\bauthor{\bsnm{Ishii}, \binits{E.}},
+\bauthor{\bsnm{Bang}, \binits{Y.J.}},
+\bauthor{\bsnm{Madotto}, \binits{A.}},
+\bauthor{\bsnm{Fung}, \binits{P.}}:
+\batitle{Survey of hallucination in natural language generation}.
+\bjtitle{ACM Computing Surveys}
+\bvolume{55}(\bissue{12}),
+\bfpage{1}--\blpage{38}
+(\byear{2023})
+\doiurl{10.1145/3571730}
+\end{barticle}
+\endbibitem
+
+%%% 10
+\bibitem[\protect\citeauthoryear{Pearl}{2009}]{pearl2009}
+\begin{bbook}
+\bauthor{\bsnm{Pearl}, \binits{J.}}:
+\bbtitle{Causality: Models, Reasoning, and Inference},
+\bedition{2nd} edn.
+\bpublisher{Cambridge University Press},
+\blocation{Cambridge}
+(\byear{2009}).
+\doiurl{10.1017/CBO9780511803161}
+\end{bbook}
+\endbibitem
+
+%%% 11
+\bibitem[\protect\citeauthoryear{Guidotti et~al.}{2018}]{guidotti2018}
+\begin{barticle}
+\bauthor{\bsnm{Guidotti}, \binits{R.}},
+\bauthor{\bsnm{Monreale}, \binits{A.}},
+\bauthor{\bsnm{Ruggieri}, \binits{S.}},
+\bauthor{\bsnm{Turini}, \binits{F.}},
+\bauthor{\bsnm{Giannotti}, \binits{F.}},
+\bauthor{\bsnm{Pedreschi}, \binits{D.}}:
+\batitle{A survey of methods for explaining black box models}.
+\bjtitle{ACM Computing Surveys}
+\bvolume{51}(\bissue{5}),
+\bfpage{1}--\blpage{42}
+(\byear{2018})
+\doiurl{10.1145/3236009}
+\end{barticle}
+\endbibitem
+
+%%% 12
+\bibitem[\protect\citeauthoryear{Barredo~Arrieta et~al.}{2020}]{arrieta2020}
+\begin{barticle}
+\bauthor{\bsnm{Barredo~Arrieta}, \binits{A.}},
+\bauthor{\bsnm{D{\'\i}az-Rodr{\'\i}guez}, \binits{N.}},
+\bauthor{\bsnm{Del~Ser}, \binits{J.}},
+\bauthor{\bsnm{Bennetot}, \binits{A.}},
+\bauthor{\bsnm{Tabik}, \binits{S.}},
+\bauthor{\bsnm{Barbado}, \binits{A.}},
+\bauthor{\bsnm{Garcia}, \binits{S.}},
+\bauthor{\bsnm{Gil-Lopez}, \binits{S.}},
+\bauthor{\bsnm{Molina}, \binits{D.}},
+\bauthor{\bsnm{Benjamins}, \binits{R.}},
+\bauthor{\bsnm{Chatila}, \binits{R.}},
+\bauthor{\bsnm{Herrera}, \binits{F.}}:
+\batitle{Explainable artificial intelligence ({XAI}): Concepts, taxonomies,
+  opportunities and challenges toward responsible {AI}}.
+\bjtitle{Information Fusion}
+\bvolume{58},
+\bfpage{82}--\blpage{115}
+(\byear{2020})
+\doiurl{10.1016/j.inffus.2019.12.012}
+\end{barticle}
+\endbibitem
+
+%%% 13
+\bibitem[\protect\citeauthoryear{Lundberg et~al.}{2020}]{lundberg2020}
+\begin{barticle}
+\bauthor{\bsnm{Lundberg}, \binits{S.M.}},
+\bauthor{\bsnm{Erion}, \binits{G.}},
+\bauthor{\bsnm{Chen}, \binits{H.}},
+\bauthor{\bsnm{DeGrave}, \binits{A.}},
+\bauthor{\bsnm{Prutkin}, \binits{J.M.}},
+\bauthor{\bsnm{Nair}, \binits{B.}},
+\bauthor{\bsnm{Katz}, \binits{R.}},
+\bauthor{\bsnm{Himmelfarb}, \binits{J.}},
+\bauthor{\bsnm{Bansal}, \binits{N.}},
+\bauthor{\bsnm{Lee}, \binits{S.-I.}}:
+\batitle{From local explanations to global understanding with explainable {AI}
+  for trees}.
+\bjtitle{Nature Machine Intelligence}
+\bvolume{2}(\bissue{1}),
+\bfpage{56}--\blpage{67}
+(\byear{2020})
+\doiurl{10.1038/s42256-019-0138-9}
+\end{barticle}
+\endbibitem
+
+%%% 14
+\bibitem[\protect\citeauthoryear{Miller}{2019}]{miller2019}
+\begin{barticle}
+\bauthor{\bsnm{Miller}, \binits{T.}}:
+\batitle{Explanation in artificial intelligence: Insights from the social
+  sciences}.
+\bjtitle{Artificial Intelligence}
+\bvolume{267},
+\bfpage{1}--\blpage{38}
+(\byear{2019})
+\doiurl{10.1016/j.artint.2018.07.007}
+\end{barticle}
+\endbibitem
+
+%%% 15
+\bibitem[\protect\citeauthoryear{Wolpert}{1992}]{wolpert1992}
+\begin{barticle}
+\bauthor{\bsnm{Wolpert}, \binits{D.H.}}:
+\batitle{Stacked generalization}.
+\bjtitle{Neural Networks}
+\bvolume{5}(\bissue{2}),
+\bfpage{241}--\blpage{259}
+(\byear{1992})
+\doiurl{10.1016/S0893-6080(05)80023-1}
+\end{barticle}
+\endbibitem
+
+%%% 16
+\bibitem[\protect\citeauthoryear{Caruana et~al.}{2004}]{caruana2004}
+\begin{bchapter}
+\bauthor{\bsnm{Caruana}, \binits{R.}},
+\bauthor{\bsnm{Niculescu-Mizil}, \binits{A.}},
+\bauthor{\bsnm{Crew}, \binits{G.}},
+\bauthor{\bsnm{Ksikes}, \binits{A.}}:
+\bctitle{Ensemble selection from libraries of models}.
+In: \bbtitle{Proceedings of the 21st International Conference on Machine
+  Learning},
+p. \bfpage{18}
+(\byear{2004}).
+\doiurl{10.1145/1015330.1015432}
+\end{bchapter}
+\endbibitem
+
+%%% 17
+\bibitem[\protect\citeauthoryear{Niculescu-Mizil and
+  Caruana}{2005}]{niculescu2005}
+\begin{bchapter}
+\bauthor{\bsnm{Niculescu-Mizil}, \binits{A.}},
+\bauthor{\bsnm{Caruana}, \binits{R.}}:
+\bctitle{Predicting good probabilities with supervised learning}.
+In: \bbtitle{Proceedings of the 22nd International Conference on Machine
+  Learning},
+pp. \bfpage{625}--\blpage{632}
+(\byear{2005}).
+\doiurl{10.1145/1102351.1102430}
+\end{bchapter}
+\endbibitem
+
+%%% 18
+\bibitem[\protect\citeauthoryear{Brier}{1950}]{brier1950}
+\begin{barticle}
+\bauthor{\bsnm{Brier}, \binits{G.W.}}:
+\batitle{Verification of forecasts expressed in terms of probability}.
+\bjtitle{Monthly Weather Review}
+\bvolume{78}(\bissue{1}),
+\bfpage{1}--\blpage{3}
+(\byear{1950})
+\doiurl{10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2}
+\end{barticle}
+\endbibitem
+
+%%% 19
+\bibitem[\protect\citeauthoryear{Kroeger et~al.}{2023}]{kroeger2023}
+\begin{botherref}
+\oauthor{\bsnm{Kroeger}, \binits{N.}},
+\oauthor{\bsnm{Ley}, \binits{D.}},
+\oauthor{\bsnm{Krishna}, \binits{S.}},
+\oauthor{\bsnm{Agarwal}, \binits{C.}},
+\oauthor{\bsnm{Lakkaraju}, \binits{H.}}:
+In-context explainers: Harnessing {LLMs} for explaining black box models.
+arXiv:2310.05797
+(2023)
+\end{botherref}
+\endbibitem
+
+%%% 20
+\bibitem[\protect\citeauthoryear{Slack et~al.}{2023}]{slack2023}
+\begin{barticle}
+\bauthor{\bsnm{Slack}, \binits{D.}},
+\bauthor{\bsnm{Krishna}, \binits{S.}},
+\bauthor{\bsnm{Lakkaraju}, \binits{H.}},
+\bauthor{\bsnm{Singh}, \binits{S.}}:
+\batitle{Explaining machine learning models with interactive natural language
+  conversations using {TalkToModel}}.
+\bjtitle{Nature Machine Intelligence}
+\bvolume{5}(\bissue{8}),
+\bfpage{873}--\blpage{883}
+(\byear{2023})
+\doiurl{10.1038/s42256-023-00692-8}
+\end{barticle}
+\endbibitem
+
+%%% 21
+\bibitem[\protect\citeauthoryear{AlMarri et~al.}{2025}]{almarri2025}
+\begin{botherref}
+\oauthor{\bsnm{AlMarri}, \binits{S.}},
+\oauthor{\bsnm{Juhasz}, \binits{K.}},
+\oauthor{\bsnm{Ravaut}, \binits{M.}},
+\oauthor{\bsnm{Marti}, \binits{G.}},
+\oauthor{\bsnm{Al~Ahbabi}, \binits{H.}},
+\oauthor{\bsnm{Elfadel}, \binits{I.}}:
+Interpreting {LLMs} as credit risk classifiers: Do their feature explanations
+  align with classical {ML}?
+arXiv:2510.25701
+(2025)
+\end{botherref}
+\endbibitem
+
+%%% 22
+\bibitem[\protect\citeauthoryear{Rosenbaum and Rubin}{1983}]{rosenbaum1983}
+\begin{barticle}
+\bauthor{\bsnm{Rosenbaum}, \binits{P.R.}},
+\bauthor{\bsnm{Rubin}, \binits{D.B.}}:
+\batitle{The central role of the propensity score in observational studies for
+  causal effects}.
+\bjtitle{Biometrika}
+\bvolume{70}(\bissue{1}),
+\bfpage{41}--\blpage{55}
+(\byear{1983})
+\doiurl{10.1093/biomet/70.1.41}
+\end{barticle}
+\endbibitem
+
+%%% 23
+\bibitem[\protect\citeauthoryear{Bang and Robins}{2005}]{bang2005}
+\begin{barticle}
+\bauthor{\bsnm{Bang}, \binits{H.}},
+\bauthor{\bsnm{Robins}, \binits{J.M.}}:
+\batitle{Doubly robust estimation in missing data and causal inference models}.
+\bjtitle{Biometrics}
+\bvolume{61}(\bissue{4}),
+\bfpage{962}--\blpage{973}
+(\byear{2005})
+\doiurl{10.1111/j.1541-0420.2005.00377.x}
+\end{barticle}
+\endbibitem
+
+%%% 24
+\bibitem[\protect\citeauthoryear{Chernozhukov et~al.}{2018}]{chernozhukov2018}
+\begin{barticle}
+\bauthor{\bsnm{Chernozhukov}, \binits{V.}},
+\bauthor{\bsnm{Chetverikov}, \binits{D.}},
+\bauthor{\bsnm{Demirer}, \binits{M.}},
+\bauthor{\bsnm{Duflo}, \binits{E.}},
+\bauthor{\bsnm{Hansen}, \binits{C.}},
+\bauthor{\bsnm{Newey}, \binits{W.}},
+\bauthor{\bsnm{Robins}, \binits{J.}}:
+\batitle{Double/debiased machine learning for treatment and structural
+  parameters}.
+\bjtitle{The Econometrics Journal}
+\bvolume{21}(\bissue{1}),
+\bfpage{1}--\blpage{68}
+(\byear{2018})
+\doiurl{10.1111/ectj.12097}
+\end{barticle}
+\endbibitem
+
+%%% 25
+\bibitem[\protect\citeauthoryear{Hardt et~al.}{2016}]{hardt2016}
+\begin{botherref}
+\oauthor{\bsnm{Hardt}, \binits{M.}},
+\oauthor{\bsnm{Price}, \binits{E.}},
+\oauthor{\bsnm{Srebro}, \binits{N.}}:
+Equality of opportunity in supervised learning.
+arXiv:1610.02413
+(2016)
+\end{botherref}
+\endbibitem
+
+%%% 26
+\bibitem[\protect\citeauthoryear{Mehrabi et~al.}{2021}]{mehrabi2021}
+\begin{barticle}
+\bauthor{\bsnm{Mehrabi}, \binits{N.}},
+\bauthor{\bsnm{Morstatter}, \binits{F.}},
+\bauthor{\bsnm{Saxena}, \binits{N.}},
+\bauthor{\bsnm{Lerman}, \binits{K.}},
+\bauthor{\bsnm{Galstyan}, \binits{A.}}:
+\batitle{A survey on bias and fairness in machine learning}.
+\bjtitle{ACM Computing Surveys}
+\bvolume{54}(\bissue{6}),
+\bfpage{1}--\blpage{35}
+(\byear{2021})
+\doiurl{10.1145/3457607}
+\end{barticle}
+\endbibitem
+
+%%% 27
+\bibitem[\protect\citeauthoryear{Ding et~al.}{2021}]{ding2021}
+\begin{botherref}
+\oauthor{\bsnm{Ding}, \binits{F.}},
+\oauthor{\bsnm{Hardt}, \binits{M.}},
+\oauthor{\bsnm{Miller}, \binits{J.}},
+\oauthor{\bsnm{Schmidt}, \binits{L.}}:
+Retiring {Adult}: New datasets for fair machine learning.
+arXiv:2108.04884
+(2021)
+\end{botherref}
+\endbibitem
+
+%%% 28
+\bibitem[\protect\citeauthoryear{Mitchell et~al.}{2019}]{mitchell2019}
+\begin{bchapter}
+\bauthor{\bsnm{Mitchell}, \binits{M.}},
+\bauthor{\bsnm{Wu}, \binits{S.}},
+\bauthor{\bsnm{Zaldivar}, \binits{A.}},
+\bauthor{\bsnm{Barnes}, \binits{P.}},
+\bauthor{\bsnm{Vasserman}, \binits{L.}},
+\bauthor{\bsnm{Hutchinson}, \binits{B.}},
+\bauthor{\bsnm{Spitzer}, \binits{E.}},
+\bauthor{\bsnm{Raji}, \binits{I.D.}},
+\bauthor{\bsnm{Gebru}, \binits{T.}}:
+\bctitle{Model cards for model reporting}.
+In: \bbtitle{Proceedings of the Conference on Fairness, Accountability, and
+  Transparency},
+pp. \bfpage{220}--\blpage{229}
+(\byear{2019}).
+\doiurl{10.1145/3287560.3287596}
+\end{bchapter}
+\endbibitem
+
+%%% 29
+\bibitem[\protect\citeauthoryear{Cortes and Vapnik}{1995}]{cortes1995}
+\begin{barticle}
+\bauthor{\bsnm{Cortes}, \binits{C.}},
+\bauthor{\bsnm{Vapnik}, \binits{V.}}:
+\batitle{Support-vector networks}.
+\bjtitle{Machine Learning}
+\bvolume{20}(\bissue{3}),
+\bfpage{273}--\blpage{297}
+(\byear{1995})
+\doiurl{10.1007/BF00994018}
+\end{barticle}
+\endbibitem
+
+%%% 30
+\bibitem[\protect\citeauthoryear{Breiman}{2001}]{breiman2001}
+\begin{barticle}
+\bauthor{\bsnm{Breiman}, \binits{L.}}:
+\batitle{Random forests}.
+\bjtitle{Machine Learning}
+\bvolume{45}(\bissue{1}),
+\bfpage{5}--\blpage{32}
+(\byear{2001})
+\doiurl{10.1023/A:1010933404324}
+\end{barticle}
+\endbibitem
+
+%%% 31
+\bibitem[\protect\citeauthoryear{Geurts et~al.}{2006}]{geurts2006}
+\begin{barticle}
+\bauthor{\bsnm{Geurts}, \binits{P.}},
+\bauthor{\bsnm{Ernst}, \binits{D.}},
+\bauthor{\bsnm{Wehenkel}, \binits{L.}}:
+\batitle{Extremely randomized trees}.
+\bjtitle{Machine Learning}
+\bvolume{63}(\bissue{1}),
+\bfpage{3}--\blpage{42}
+(\byear{2006})
+\doiurl{10.1007/s10994-006-6226-1}
+\end{barticle}
+\endbibitem
+
+%%% 32
+\bibitem[\protect\citeauthoryear{Chen and Guestrin}{2016}]{chen2016}
+\begin{bchapter}
+\bauthor{\bsnm{Chen}, \binits{T.}},
+\bauthor{\bsnm{Guestrin}, \binits{C.}}:
+\bctitle{{XGBoost}: A scalable tree boosting system}.
+In: \bbtitle{Proceedings of the 22nd ACM SIGKDD International Conference on
+  Knowledge Discovery and Data Mining},
+pp. \bfpage{785}--\blpage{794}
+(\byear{2016}).
+\doiurl{10.1145/2939672.2939785}
+\end{bchapter}
+\endbibitem
+
+%%% 33
+\bibitem[\protect\citeauthoryear{Crump et~al.}{2009}]{crump2009}
+\begin{barticle}
+\bauthor{\bsnm{Crump}, \binits{R.K.}},
+\bauthor{\bsnm{Hotz}, \binits{V.J.}},
+\bauthor{\bsnm{Imbens}, \binits{G.W.}},
+\bauthor{\bsnm{Mitnik}, \binits{O.A.}}:
+\batitle{Dealing with limited overlap in estimation of average treatment
+  effects}.
+\bjtitle{Biometrika}
+\bvolume{96}(\bissue{1}),
+\bfpage{187}--\blpage{199}
+(\byear{2009})
+\doiurl{10.1093/biomet/asn055}
+\end{barticle}
+\endbibitem
+
+%%% 34
+\bibitem[\protect\citeauthoryear{VanderWeele and Ding}{2017}]{vanderweele2017}
+\begin{barticle}
+\bauthor{\bsnm{VanderWeele}, \binits{T.J.}},
+\bauthor{\bsnm{Ding}, \binits{P.}}:
+\batitle{Sensitivity analysis in observational research: Introducing the
+  {E}-value}.
+\bjtitle{Annals of Internal Medicine}
+\bvolume{167}(\bissue{4}),
+\bfpage{268}--\blpage{274}
+(\byear{2017})
+\doiurl{10.7326/M16-2607}
+\end{barticle}
+\endbibitem
+
+%%% 35
+\bibitem[\protect\citeauthoryear{Becker and Kohavi}{1996}]{uciadult}
+\begin{botherref}
+\oauthor{\bsnm{Becker}, \binits{B.}},
+\oauthor{\bsnm{Kohavi}, \binits{R.}}:
+Adult.
+UCI Machine Learning Repository
+(1996).
+\doiurl{10.24432/C5XW20}
+\end{botherref}
+\endbibitem
+
+%%% 36
+\bibitem[\protect\citeauthoryear{Hofmann}{1994}]{ucigerman}
+\begin{botherref}
+\oauthor{\bsnm{Hofmann}, \binits{H.}}:
+Statlog ({German} Credit Data).
+UCI Machine Learning Repository
+(1994).
+\doiurl{10.24432/C5NC77}
+\end{botherref}
+\endbibitem
+
+%%% 37
+\bibitem[\protect\citeauthoryear{Moro et~al.}{2014a}]{ucibank}
+\begin{botherref}
+\oauthor{\bsnm{Moro}, \binits{S.}},
+\oauthor{\bsnm{Rita}, \binits{P.}},
+\oauthor{\bsnm{Cortez}, \binits{P.}}:
+Bank Marketing.
+UCI Machine Learning Repository
+(2014).
+\doiurl{10.24432/C5K306}
+\end{botherref}
+\endbibitem
+
+%%% 38
+\bibitem[\protect\citeauthoryear{Moro et~al.}{2014b}]{moro2014}
+\begin{barticle}
+\bauthor{\bsnm{Moro}, \binits{S.}},
+\bauthor{\bsnm{Cortez}, \binits{P.}},
+\bauthor{\bsnm{Rita}, \binits{P.}}:
+\batitle{A data-driven approach to predict the success of bank telemarketing}.
+\bjtitle{Decision Support Systems}
+\bvolume{62},
+\bfpage{22}--\blpage{31}
+(\byear{2014})
+\doiurl{10.1016/j.dss.2014.03.001}
+\end{barticle}
+\endbibitem
+
+%%% 39
+\bibitem[\protect\citeauthoryear{Yeh}{2009}]{ucicredit}
+\begin{botherref}
+\oauthor{\bsnm{Yeh}, \binits{I.-C.}}:
+Default of Credit Card Clients.
+UCI Machine Learning Repository
+(2009).
+\doiurl{10.24432/C55S3H}
+\end{botherref}
+\endbibitem
+
+%%% 40
+\bibitem[\protect\citeauthoryear{Yeh and Lien}{2009}]{yeh2009}
+\begin{barticle}
+\bauthor{\bsnm{Yeh}, \binits{I.-C.}},
+\bauthor{\bsnm{Lien}, \binits{C.-h.}}:
+\batitle{The comparisons of data mining techniques for the predictive accuracy
+  of probability of default of credit card clients}.
+\bjtitle{Expert Systems with Applications}
+\bvolume{36}(\bissue{2}),
+\bfpage{2473}--\blpage{2480}
+(\byear{2009})
+\doiurl{10.1016/j.eswa.2007.12.020}
+\end{barticle}
+\endbibitem
+
+%%% 41
+\bibitem[\protect\citeauthoryear{{UCI Machine Learning
+  Repository}}{2017}]{ucidiabetes}
+\begin{botherref}
+\oauthor{\bsnm{{UCI Machine Learning Repository}}}:
+{CDC} Diabetes Health Indicators.
+UCI Machine Learning Repository
+(2017).
+\doiurl{10.24432/C53919}
+\end{botherref}
+\endbibitem
+
+%%% 42
+\bibitem[\protect\citeauthoryear{Realinho et~al.}{2021}]{ucistudent}
+\begin{botherref}
+\oauthor{\bsnm{Realinho}, \binits{V.}},
+\oauthor{\bsnm{Vieira~Martins}, \binits{M.}},
+\oauthor{\bsnm{Machado}, \binits{J.}},
+\oauthor{\bsnm{Baptista}, \binits{L.}}:
+Predict Students' Dropout and Academic Success.
+UCI Machine Learning Repository
+(2021).
+\doiurl{10.24432/C5MC89}
+\end{botherref}
+\endbibitem
+
+%%% 43
+\bibitem[\protect\citeauthoryear{Realinho et~al.}{2022}]{realinho2022}
+\begin{barticle}
+\bauthor{\bsnm{Realinho}, \binits{V.}},
+\bauthor{\bsnm{Machado}, \binits{J.}},
+\bauthor{\bsnm{Baptista}, \binits{L.}},
+\bauthor{\bsnm{Martins}, \binits{M.V.}}:
+\batitle{Predicting student dropout and academic success}.
+\bjtitle{Data}
+\bvolume{7}(\bissue{11}),
+\bfpage{146}
+(\byear{2022})
+\doiurl{10.3390/data7110146}
+\end{barticle}
+\endbibitem
+
+%%% 44
+\bibitem[\protect\citeauthoryear{Nadeau and Bengio}{2003}]{nadeau2003}
+\begin{barticle}
+\bauthor{\bsnm{Nadeau}, \binits{C.}},
+\bauthor{\bsnm{Bengio}, \binits{Y.}}:
+\batitle{Inference for the generalization error}.
+\bjtitle{Machine Learning}
+\bvolume{52}(\bissue{3}),
+\bfpage{239}--\blpage{281}
+(\byear{2003})
+\doiurl{10.1023/A:1024068626366}
+\end{barticle}
+\endbibitem
+
+%%% 45
+\bibitem[\protect\citeauthoryear{Dettmers et~al.}{2023}]{dettmers2023}
+\begin{botherref}
+\oauthor{\bsnm{Dettmers}, \binits{T.}},
+\oauthor{\bsnm{Pagnoni}, \binits{A.}},
+\oauthor{\bsnm{Holtzman}, \binits{A.}},
+\oauthor{\bsnm{Zettlemoyer}, \binits{L.}}:
+{QLoRA}: Efficient finetuning of quantized {LLMs}.
+arXiv:2305.14314
+(2023)
+\end{botherref}
+\endbibitem
+
+%%% 46
+\bibitem[\protect\citeauthoryear{{Qwen Team}}{2024}]{qwen2025}
+\begin{botherref}
+\oauthor{\bsnm{{Qwen Team}}}:
+Qwen2.5 Technical Report.
+arXiv:2412.15115
+(2024)
+\end{botherref}
+\endbibitem
+
+%%% 47
+\bibitem[\protect\citeauthoryear{Jiang et~al.}{2023}]{jiang2023}
+\begin{botherref}
+\oauthor{\bsnm{Jiang}, \binits{A.Q.}},
+\oauthor{\bsnm{Sablayrolles}, \binits{A.}},
+\oauthor{\bsnm{Mensch}, \binits{A.}}, et al.:
+Mistral {7B}.
+arXiv:2310.06825
+(2023)
+\end{botherref}
+\endbibitem
+
+%%% 48
+\bibitem[\protect\citeauthoryear{{Microsoft}}{2025}]{phi4mini2025}
+\begin{botherref}
+\oauthor{\bsnm{{Microsoft}}}:
+{Phi-4-Mini} Technical Report: Compact yet powerful multimodal language models
+  via mixture-of-{LoRAs}.
+arXiv:2503.01743
+(2025)
+\end{botherref}
+\endbibitem
+
+%%% 49
+\bibitem[\protect\citeauthoryear{Saito and Rehmsmeier}{2015}]{saito2015}
+\begin{barticle}
+\bauthor{\bsnm{Saito}, \binits{T.}},
+\bauthor{\bsnm{Rehmsmeier}, \binits{M.}}:
+\batitle{The precision-recall plot is more informative than the {ROC} plot when
+  evaluating binary classifiers on imbalanced datasets}.
+\bjtitle{PLOS ONE}
+\bvolume{10}(\bissue{3}),
+\bfpage{0118432}
+(\byear{2015})
+\doiurl{10.1371/journal.pone.0118432}
+\end{barticle}
+\endbibitem
+
+%%% 50
+\bibitem[\protect\citeauthoryear{Wilson}{1927}]{wilson1927}
+\begin{barticle}
+\bauthor{\bsnm{Wilson}, \binits{E.B.}}:
+\batitle{Probable inference, the law of succession, and statistical inference}.
+\bjtitle{Journal of the American Statistical Association}
+\bvolume{22}(\bissue{158}),
+\bfpage{209}--\blpage{212}
+(\byear{1927})
+\doiurl{10.1080/01621459.1927.10502953}
+\end{barticle}
+\endbibitem
+
+%%% 51
+\bibitem[\protect\citeauthoryear{Hanley and McNeil}{1982}]{hanley1982}
+\begin{barticle}
+\bauthor{\bsnm{Hanley}, \binits{J.A.}},
+\bauthor{\bsnm{McNeil}, \binits{B.J.}}:
+\batitle{The meaning and use of the area under a receiver operating
+  characteristic ({ROC}) curve}.
+\bjtitle{Radiology}
+\bvolume{143}(\bissue{1}),
+\bfpage{29}--\blpage{36}
+(\byear{1982})
+\doiurl{10.1148/radiology.143.1.7063747}
+\end{barticle}
+\endbibitem
+
+\end{thebibliography}

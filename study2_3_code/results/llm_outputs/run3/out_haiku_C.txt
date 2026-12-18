@@ -1,0 +1,89 @@
+### R01
+The model predicts this client is unlikely to subscribe to a term deposit, with an estimated chance of about 8.6 percent. The biggest factor is the market interest rate (euribor of 1.28, well below the typical 4.86), which pushed the chance up compared with a typical client. Several economic indicators, including the consumer price index and consumer confidence, pushed the chance down. A previous campaign failure and a high school education also pulled it down a little, while the recent employment variation rate of -1.8 pushed it up slightly. Overall the model is fairly confident the answer is no.
+
+### R02
+The model predicts this person is unlikely to earn more than $50K a year, with an estimated chance of about 8.2 percent. The strongest factor is the occupation, transport and moving work, which pushed the chance up compared with a typical professional specialty worker. Being married with a spouse absent pushed the chance down a lot, as did a very low education score of 4. Not being in a family husband role and having a 7th to 8th grade education also pushed it down. Working 45 hours a week nudged it up slightly. Overall the model is fairly confident the answer is no.
+
+### R07
+The model predicts this person is unlikely to earn more than $50K a year, with a chance of about 10.2 percent. The biggest factor is the occupation, other service work, which pushed the chance down compared with a typical professional. A young age of 18, a lower education score of 7, and an 11th grade education also pulled it down. The final weight value slightly raised the chance, and working 35 hours a week, a little below typical, had a very small downward effect. Overall the model is fairly confident the answer is no.
+
+### R08
+The model predicts this person very likely earns more than $50K a year, with a chance of about 80.9 percent. The education score of 14 pulled the chance down somewhat compared with a typical person, but holding a Masters degree pushed it up more. Being from the Philippines pulled it down a little, as did working in tech support. Being 46 years old, older than typical, pushed it up slightly, and race had only a tiny upward effect. Overall the model is quite confident the answer is yes, with education doing most of the work.
+
+### R09
+The model predicts this client is unlikely to subscribe to a term deposit, with a chance of about 10.2 percent. The biggest factor is a call length of 360 seconds, longer than typical, which pushed the chance up. A call on a Wednesday pulled it down a bit, as did a recent employment rate of 1.4 and a high school education. Being single rather than married pulled it down slightly, and the number of employed people, 5228, also had a small downward effect. Overall the model leans toward no.
+
+### R14
+The model predicts this client is unlikely to subscribe to a term deposit, with a chance of about 14.1 percent. The strongest factor is the market interest rate (euribor of 1.45, well below typical), which pushed the chance up. A consumer price index of 93.075, below typical, pushed it down. An unknown credit default status pulled it down, while a recent employment variation rate of -1.8 pushed it up. A previous campaign failure and a high school education also pulled it down slightly. Overall the model leans toward no.
+
+### R15
+The model predicts this applicant is a bad credit risk with a chance of about 19.4 percent, so it sees them as more likely to be a good credit outcome. A savings balance of 1000 DM or more and a checking account of 200 DM or more both pushed the estimate of risk up, which may look counterintuitive and is worth a check by a specialist. A critical account credit history pulled the estimate down strongly. Having a telephone pulled it down a little, and being a divorced male pushed it up slightly. An age of 36, slightly above typical, pulled it down a bit. Overall the model leans toward a good outcome.
+
+### R20
+The model predicts this client is unlikely to subscribe to a term deposit, with a chance of about 22 percent. A consumer price index of 92.893, below typical, pushed the chance down the most. A previous campaign failure and a low market interest rate of 1.27 also pulled it down. A call length of 362 seconds pushed it up, and a recent employment variation rate of -1.8 pushed it up as well. Consumer confidence pulled it down slightly. Overall the model leans toward no, though less strongly than in the clearer cases.
+
+### R21
+The model predicts this client is likely to subscribe to a term deposit, with a chance of about 69.2 percent. The biggest factor is a very low employment variation rate of -2.9, which pulled the chance down strongly compared with typical values. Even so, the model ends up high because other factors pushed it up. A low number of employed people at 5076 pushed the chance up, as did the June timing, a low interest rate of 1.26, and a call of 209 seconds. A professional course education pulled it down slightly. Overall the model is fairly confident the answer is yes.
+
+### R22
+The model predicts this person very likely earns more than $50K a year, with a chance of about 83.4 percent. An education score of 13 pulled the chance down compared with typical, but a Bachelors degree pushed it up. Working in sales pulled it down a little, while working 60 hours a week pushed it up. Being 49 years old pushed it up slightly, and a small fnlwgt weight had a tiny downward effect. Overall the model is quite confident the answer is yes, with several factors pulling in both directions.
+
+### R27
+The model predicts this person is unlikely to earn more than $50K a year, with a chance of about 23.6 percent. The biggest factor is being divorced, which pushed the chance up a lot compared with a typical married person. Working only 15 hours a week pulled it down, as did being a non-family member and being 29 years old. An education score of 13 and a capital gain of 2463 pushed it up. Overall the model leans toward no, but the divorced status raises the estimate higher than it otherwise would be.
+
+### R31
+The model predicts this applicant is a bad credit risk with a chance of about 34.7 percent, so it sees them as more likely to be a good credit outcome. The biggest factor is an overdrawn checking account below 0 DM, which pushed the estimate of risk up. A short loan of 12 months pulled it down, as did a savings balance of 500 to 1000 DM. Being a married male pushed it up slightly, while owning real estate pulled it down. Working in the current job for 7 or more years pulled it down a little. Overall the model leans toward a good outcome.
+
+### R35
+The model predicts this applicant is a bad credit risk with a chance of about 35.9 percent, so it leans toward a good credit outcome. A short 6-month loan, compared with a typical 18 months, pushed the estimate of risk up strongly, which may look counterintuitive and is worth a check. An overdrawn checking account below 0 DM also pushed it up. Owning real estate pulled the estimate down a lot, and a new car loan pushed it up. Having a telephone and being under one year in the current job had smaller effects. Overall the model is moderately confident the risk is lower.
+
+### R38
+The model predicts this applicant is a bad credit risk with a chance of about 29.3 percent, so it leans toward a good credit outcome. A checking balance of 0 to 200 DM pushed the estimate of risk up, as did renting a home and taking a furniture loan. A critical account credit history pulled the estimate down a lot, which may look surprising. A 12-month loan duration and a low instalment rate of 1 also pulled it down slightly. Overall the model is moderately confident in a lower-risk outcome, and the checking account and credit history matter most.
+
+### R39
+The model predicts this client is more likely than not to subscribe to a term deposit, with a chance of about 51.5 percent, so the result is close to a coin toss. A very low employment variation rate of -2.9 pushed the chance up strongly. A short call of 96 seconds, well below the typical 180, pulled it down a lot. The June timing pushed it up, as did a low employment count of 5076. A consumer price index of 92.963 pulled it down slightly, and an age of 27, younger than typical, pushed it up a little. Overall the model is uncertain and leans slightly toward yes.
+
+### R40
+The model predicts this client is unlikely to subscribe to a term deposit, with a chance of about 14.4 percent. A long call of 485 seconds, well above typical, pushed the chance up the most. Contacting the client by telephone rather than cellular pulled it down strongly. Consumer confidence, a professional course education, and the consumer price index each pulled it down a little. A call on a Tuesday had a very small downward effect. Overall the model leans toward no, and the long call is the main factor pulling the other way.
+
+### R41
+The model predicts this client is unlikely to subscribe to a term deposit, with a chance of about 27.9 percent. A low employment variation rate of -1.8 pulled the chance down the most, along with a high school education and a low interest rate of 1.45. An April contact, rather than the typical May, pushed the chance up. A low consumer price index pulled it down, and working in services pulled it down a little. Overall the model leans toward no, though it is less certain than in the strongest cases.
+
+### R45
+The model predicts this client is unlikely to subscribe to a term deposit, with a chance of about 13.7 percent. A low market interest rate of 1.24 pulled the chance down the most, and a low consumer price index of 92.893 also pulled it down. A low employment variation rate of -1.8 pushed the chance up somewhat, while low consumer confidence pulled it down a little. A call on a Monday pushed it up slightly, and not having a housing loan pushed it up a bit. Overall the model is fairly confident the answer is no.
+
+### R49
+The model predicts this person is very likely to earn more than $50K a year, with a chance of about 81.1 percent. The biggest factor is a capital loss of 1887, which pushed the chance up compared with a typical person who has no losses. An age of 57, older than typical, pushed it up slightly. Being from Trinidad and Tobago pulled it down a little, and the race record pulled it down slightly. A lower education score of 9 and working in tech support also pulled the chance down a bit. Overall the model is quite confident the answer is yes.
+
+### R55
+The model predicts this applicant is a bad credit risk with a chance of about 43 percent, so it leans toward a good credit outcome but is less certain. A large loan of 11590 pushed the estimate of risk up the most, and a long 48-month loan duration also pushed it up. Other installment plans through a bank pushed it up too. A critical account credit history pulled the estimate down, as did a used-car loan purpose and savings of 100 to 500 DM. Overall the model is moderately uncertain, with the loan amount and length as the main drivers of higher risk.
+
+### R58
+The model predicts this applicant is a bad credit risk with a chance of about 33.4 percent, so it leans toward a good credit outcome. A new car loan purpose pulled the estimate of risk down the most. Being in the current job for 4 to 7 years also pulled it down a lot. Being a female who is not single pushed it up, as did a younger age of 25. Having unknown or no savings pulled it down a little, and a savings agreement or insurance as property pushed it up slightly. Overall the model is moderately confident in a lower-risk outcome.
+
+### R60
+The model predicts this person is very unlikely to earn more than $50K a year, with a chance of only about 4 percent. The biggest factor is being never married, which pulled the chance down strongly compared with a typical married person. Being an other relative, working in administrative clerical roles, and being female each pulled it down as well. A capital loss of 1974 pushed it up a little, and an age of 30, younger than typical, pulled it down slightly. Overall the model is very confident the answer is no.
+
+### R62
+The model predicts this person is unlikely to earn more than $50K a year, with a chance of about 16.8 percent. Being never married is the strongest factor and pulled the chance down a lot. Being female pulled it down as well, and an age of 29, younger than typical, pulled it down further. Not being in a family husband role also pulled it down a little. An education score of 13 and a Bachelors degree pushed the chance up slightly. Overall the model leans toward no, mainly because of marital status and sex.
+
+### R73
+The model predicts this applicant is a bad credit risk with a chance of about 88.1 percent, so it is quite confident they are high risk. An overdrawn checking account below 0 DM pulled the estimate of risk down a lot, which may look surprising, and this should be checked by a specialist. A long 48-month loan, a loan of 7119, having no credits taken, and living rent-free each pushed the estimate of risk up. The overall high estimate comes from these upward factors together. Overall the model is confident the applicant is high risk.
+
+### R75
+The model predicts this person is very likely to earn more than $50K a year, with a chance of about 81.5 percent. The biggest factor is an education score of 15, which pushed the chance up strongly. Holding a professional school degree pushed it up as well. Working 30 hours a week, below the typical 40, pulled it down, and an age of 63 pulled it down a bit. Self-employed work, not incorporated, and the weight value had small upward effects. Overall the model is quite confident the answer is yes.
+
+### R77
+The model predicts this person is very likely to earn more than $50K a year, with a chance of about 84.3 percent. An education score of 14 pulled the chance down somewhat compared with typical values, but holding a Masters degree pushed it up more. Working in sales pulled it down a little. Being self-employed in an incorporated business pushed it up slightly, and an age of 50 pushed it up a little. Overall the model is quite confident the answer is yes, with the Masters degree as a major part of that.
+
+### R80
+The model predicts this applicant is a bad credit risk with a chance of about 60.8 percent, so it leans toward high risk. An overdrawn checking account below 0 DM pulled the estimate of risk down strongly, which may look surprising. A credit history of all credits at this bank paid pushed it up, and a furniture loan purpose also pushed it up. A loan of 3552 pulled it down slightly, as did 4 to 7 years in the current job and an age of 27. Overall the model leans toward high risk, with the credit history and loan purpose adding to that.
+
+### R81
+The model predicts this applicant is a bad credit risk with a chance of about 28.5 percent, so it leans toward a good credit outcome. Being a female who is not single pushed the estimate of risk up, as did an appliances loan purpose. Having unknown or no savings pulled it down, as did a short 15-month loan. An age of 24, younger than typical, pushed it up a little, and being under one year in the current job pushed it up slightly. Overall the model is moderately confident the risk is lower.
+
+### R82
+The model predicts this applicant is a bad credit risk with a chance of about 29.6 percent, so it leans toward a good credit outcome. A loan of 4151 pushed the estimate of risk up the most. Having two existing credits, above the typical one, pushed it up, as did a furniture loan purpose. A history of past payment delays pulled the estimate down, and a 24-month loan duration had a small downward effect. Overall the model is moderately confident in a lower-risk outcome, with loan size and existing credits as the main upward factors.
+
+### R84
+The model predicts this client is more likely than not to subscribe to a term deposit, with a chance of about 59 percent. A very low employment variation rate of -2.9 pulled the chance down strongly, which works against the prediction. A high employment count of 5076 pushed it up, as did a June timing. A high school education pulled it down, and a consumer price index of 92.963 pulled it down a little. A call of 239 seconds pushed it up slightly. Overall the model leans toward yes.
