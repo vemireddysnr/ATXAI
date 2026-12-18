@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "ATXAI: code and results for An Adaptive and Trustworthy Explainable AI Framework Integrating Large Language Models, Causal Reasoning, and Hybrid Machine Learning for Intelligent Decision Support"
 authors:
-  - family-names: "V"
+  - family-names: "Vemireddy"
     given-names: "Suryanarayana Reddy"
-  -
 license: Apache-2.0
 version: "1.0.1"
+doi: "10.5281/zenodo.25366717"
 date-released: "2026-12-18"
 repository-code: "https://github.com/vemireddysnr/ATXAI"
