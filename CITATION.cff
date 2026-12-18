@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "ATXAI: code and results for An Adaptive and Trustworthy Explainable AI Framework Integrating Large Language Models, Causal Reasoning, and Hybrid Machine Learning for Intelligent Decision Support"
+authors:
+  - family-names: "Author"
+    given-names: "First"
+  - family-names: "Author"
+    given-names: "Second"
+version: "7"
+date-released: "2026-12-18"
+repository-code: "https://github.com/USERNAME/ATXAI"
